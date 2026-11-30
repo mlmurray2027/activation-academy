@@ -40,4 +40,4 @@ npm run build
 
 When you are ready to add the button on notimetowastepodcast.com, point **100 Ways to Recognize Your Next** at this academy’s home page. This repo does not change the live podcast site.
 
-The two library images named in the brief (`100 Ways to Recognize Your Next.png` and `100 Ways to Recognize Your Next Leader.png`) and the virtual entrance HTML were not in this workspace. The boardroom is drawn to that brief: black and gold, a presenter screen, an hourglass, and a seated room. Replace the scene in `src/components/boardroom.tsx` when those files are available.
+The boardroom photograph in `public/boardroom.jpg` is both the entrance and the classroom. On a wide screen the lesson plays across the overhead displays. On a phone the photo is cropped toward those displays so the player stays large enough to watch.

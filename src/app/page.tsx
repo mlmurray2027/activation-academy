@@ -6,7 +6,7 @@ import { cn } from "@/lib/utils";
 export default function EntrancePage() {
   return (
     <main>
-      <Boardroom>
+      <Boardroom mode="entrance">
         <div className="flex h-full flex-col items-center justify-center bg-black px-6 text-center">
           <p className="text-[11px] tracking-[0.32em] text-primary uppercase">No Time to Waste</p>
           <h1 className="mt-3 max-w-xl font-heading text-3xl text-primary sm:text-5xl">

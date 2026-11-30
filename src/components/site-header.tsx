@@ -11,7 +11,7 @@ export function SiteHeader() {
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3">
         <Link href="/" className="min-w-0">
           <span className="block font-heading text-lg leading-none text-primary">Activation Academy</span>
-          <span className="mt-1 block truncate text-xs tracking-wide text-muted-foreground">
+          <span className="mt-1 hidden truncate text-xs tracking-wide text-muted-foreground sm:block">
             100 Ways to Recognize Your Next
           </span>
         </Link>

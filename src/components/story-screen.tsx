@@ -144,7 +144,7 @@ export function StoryScreen({
 
   return (
     <div className="relative h-full w-full bg-black">
-      <div ref={hostRef} className="h-full w-full" />
+          <div ref={hostRef} className="h-full w-full [&_iframe]:h-full [&_iframe]:w-full" />
       {failed ? (
         <div className="absolute inset-0 flex items-center justify-center bg-black px-6 text-center">
           <p className="max-w-sm text-sm text-primary/90">
