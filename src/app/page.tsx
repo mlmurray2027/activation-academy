@@ -1,0 +1,30 @@
+import Link from "next/link";
+import { Boardroom } from "@/components/boardroom";
+import { buttonVariants } from "@/components/ui/button";
+import { cn } from "@/lib/utils";
+
+export default function EntrancePage() {
+  return (
+    <main>
+      <Boardroom>
+        <div className="flex h-full flex-col items-center justify-center bg-black px-6 text-center">
+          <p className="text-[11px] tracking-[0.32em] text-primary uppercase">No Time to Waste</p>
+          <h1 className="mt-3 max-w-xl font-heading text-3xl text-primary sm:text-5xl">
+            100 Ways to Recognize Your Next
+          </h1>
+          <p className="mt-4 max-w-md text-sm text-zinc-300 sm:text-base">
+            Fifty lessons are open. Each one ends in a decision you can keep.
+          </p>
+          <Link href="/orientation" className={cn(buttonVariants({ size: "lg" }), "mt-6 h-11 px-6")}>
+            Enter the Activation Academy
+          </Link>
+        </div>
+      </Boardroom>
+      <div className="mx-auto flex max-w-3xl flex-col items-center px-4 py-8 text-center">
+        <p className="max-w-xl text-base leading-relaxed text-muted-foreground">
+          This is the boardroom. You will watch a short story, read the Activation takeaway, and write the move you will make before the next lesson unlocks.
+        </p>
+      </div>
+    </main>
+  );
+}
