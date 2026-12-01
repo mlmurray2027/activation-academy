@@ -55,7 +55,7 @@ export default function RecordPage() {
           .
         </p>
       ) : ready ? (
-        <p className="mt-4 text-sm text-primary">The first fifty actions are recorded.</p>
+        <p className="mt-4 text-sm text-primary">Every lesson on this device has a recorded action.</p>
       ) : null}
 
       <ol className="mt-8 space-y-4">
