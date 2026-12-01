@@ -50,4 +50,4 @@ npm run build
 
 When you are ready to add the button on notimetowastepodcast.com, point **100 Ways to Recognize Your Next** at this academy’s home page. This repo does not change the live podcast site.
 
-The boardroom photograph in `public/boardroom.jpg` is both the entrance and the classroom. On a wide screen the lesson plays across the overhead displays. On a phone the photo is cropped toward those displays so the player stays large enough to watch.
+The boardroom photograph in `public/boardroom.jpg` is both the entrance and the classroom. An hourglass of glowing gold sand stands in the center of the table. On a wide screen the lesson plays across the overhead displays. On a phone the photo is cropped toward those displays so the player stays large enough to watch.

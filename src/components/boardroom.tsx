@@ -3,10 +3,10 @@ import type { ReactNode } from "react";
 
 /** Both overhead displays in public/boardroom.jpg, outer bezel to outer bezel. */
 const overheadScreens = {
-  left: "31.6%",
-  top: "13.4%",
-  width: "37%",
-  height: "26%",
+  left: "29%",
+  top: "6.2%",
+  width: "50.2%",
+  height: "31.6%",
 };
 
 export function Boardroom({
@@ -26,10 +26,10 @@ export function Boardroom({
 
   return (
     <section>
-      <div className="relative hidden aspect-[1200/677] w-full overflow-hidden bg-black sm:block sm:rounded-xl">
+      <div className="relative hidden aspect-[16/9] w-full overflow-hidden bg-black sm:block sm:rounded-xl">
         <Image
           src="/boardroom.jpg"
-          alt="The Activation Academy boardroom, with the lesson screens above the table."
+          alt="The Activation Academy boardroom. An hourglass of glowing gold sand stands at the center of the table, under the lesson screens."
           fill
           priority={mode === "entrance"}
           sizes="100vw"
@@ -41,7 +41,7 @@ export function Boardroom({
           <div className="absolute overflow-hidden bg-black" style={overheadScreens}>
             {children}
             <div className="pointer-events-none absolute inset-0" aria-hidden>
-              <span className="absolute inset-y-0 left-1/2 w-[3px] -translate-x-1/2 bg-black" />
+              <span className="absolute inset-y-0 w-[3px] -translate-x-1/2 bg-black" style={{ left: "47%" }} />
               <span className="absolute top-0 left-0 h-4 w-4 border-t border-l border-primary/80" />
               <span className="absolute top-0 right-0 h-4 w-4 border-t border-r border-primary/80" />
               <span className="absolute bottom-0 left-0 h-4 w-4 border-b border-l border-primary/80" />
@@ -56,7 +56,7 @@ export function Boardroom({
           <div className="relative h-[78vh] overflow-hidden bg-black">
             <Image
               src="/boardroom.jpg"
-              alt="The Activation Academy boardroom, with the lesson screens above the table."
+              alt="The Activation Academy boardroom. An hourglass of glowing gold sand stands at the center of the table, under the lesson screens."
               fill
               priority
               sizes="100vw"

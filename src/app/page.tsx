@@ -22,7 +22,7 @@ export default function EntrancePage() {
       </Boardroom>
       <div className="mx-auto flex max-w-3xl flex-col items-center px-4 py-8 text-center">
         <p className="max-w-xl text-base leading-relaxed text-muted-foreground">
-          This room is the Academy. The story plays on the two screens above the table. The other instruments, including the Organizational Growth Simulator, stand outside this room.
+          This room is the Academy. The story plays on the two screens above the table. The hourglass at the center is the time already moving. The other instruments stand outside this room.
         </p>
         <Link href="/tools" className="mt-4 text-sm text-primary hover:underline">
           Open the independent tools
