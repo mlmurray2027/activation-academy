@@ -25,7 +25,7 @@ test("every lesson has a takeaway and a concrete action", () => {
 
 test("ready clips stay between 30 seconds and 3 minutes", () => {
   const clips = lessons.filter((lesson) => lesson.clip);
-  assert.equal(clips.length, 3);
+  assert.equal(clips.length, 50);
   for (const lesson of clips) {
     const length = clipLength(lesson.clip!.start, lesson.clip!.end);
     assert.ok(length >= 30 && length <= 180, `${lesson.slug} is ${length}s`);

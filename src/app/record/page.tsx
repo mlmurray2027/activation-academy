@@ -82,8 +82,8 @@ export default function RecordPage() {
       ) : ready ? (
         <p className="mt-8 text-sm text-muted-foreground">
           Lesson 1 is open.{" "}
-          <Link className="text-primary hover:underline" href="/lessons/the-inventory">
-            Start with the inventory.
+          <Link className="text-primary hover:underline" href={`/lessons/${lessons[0].slug}`}>
+            Start with {lessons[0].title}.
           </Link>
         </p>
       ) : null}

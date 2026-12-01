@@ -20,17 +20,17 @@ Each lesson asks for one recorded action before the next lesson opens. Progress 
 2. At the stop time the YouTube player is removed and the screen goes black. The takeaway is never placed on that screen.
 3. Under the screen: the Activation takeaway, the pillar, one best practice, and the action the participant writes down.
 
-Three stories are in the boardroom now:
+All fifty lessons play a clip. Each one uses the supplied review window, stays between 30 seconds and 3 minutes, and unloads the YouTube player at the stop time so the screen goes black. The takeaway and the action sit under the player.
+
+Three windows follow the editorial cut, not only the shorter review marker:
 
 | Lesson | Story | Window |
 | --- | --- | --- |
-| 6 · When the title is gone | Steve Jobs, Stanford 2005 | 6:27–8:20 |
-| 11 · The label that outlived its author | Les Brown | 17:21–19:51 |
-| 41 · Giving people can join | Tony Robbins | 16:31–18:56 |
+| Starting over after Apple | Steve Jobs, Stanford 2005 | 6:27–8:20, through the line about becoming a beginner |
+| The teacher who saw his potential | Les Brown | 17:21–19:16, ending as the next story begins |
+| How giving grew from a personal act | Tony Robbins | 16:31–17:30 |
 
-The Jobs window follows the public text of the commencement address from the public push-out through the line about a creative period. The Brown and Robbins windows use the start times from the editorial brief and run about two and a half minutes. Those two endings still need a frame check in playback. Change `start` and `end` in `src/lib/curriculum.ts`.
-
-The other forty-seven lessons have the commentary, the exercise, and the action. The screen says the story is still being cut. Drop a `clip` on the lesson when the in and out points are verified.
+The other forty-seven use the in and out points from the collection. A frame check in playback can still move `start` and `end` in `src/lib/curriculum.ts` if a sentence lands a moment later.
 
 ## Run it
 
