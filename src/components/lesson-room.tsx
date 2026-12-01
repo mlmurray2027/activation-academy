@@ -59,7 +59,7 @@ export function LessonRoom({ lesson }: { lesson: Lesson }) {
     <div className="py-6 sm:py-10">
       <div className="mx-auto max-w-5xl px-4">
         <p className="text-xs tracking-[0.2em] text-primary uppercase">
-          Module {track?.number} · {track?.title} · Lesson {lesson.number} of 50
+          Module {track?.number} · {track?.title} · Lesson {lesson.number} of {lessons.length}
         </p>
         <h1 className="mt-2 font-heading text-3xl sm:text-4xl">{lesson.title}</h1>
         <p className="mt-3 max-w-2xl text-lg text-foreground/90">{lesson.opening}</p>

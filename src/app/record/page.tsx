@@ -43,7 +43,7 @@ export default function RecordPage() {
       <p className="text-xs tracking-[0.22em] text-primary uppercase">My record</p>
       <h1 className="mt-2 font-heading text-4xl">What you said you would do</h1>
       <p className="mt-3 text-muted-foreground">
-        {ready ? `${count} of 50 lessons have a written action on this device.` : "Opening your record…"}{" "}
+        {ready ? `${count} of ${lessons.length} lessons have a written action on this device.` : "Opening your record…"}{" "}
         Nothing here is sent to a server. Clearing this browser clears the record.
       </p>
       {next ? (

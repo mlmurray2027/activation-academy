@@ -10,8 +10,8 @@ export function ModuleMap() {
   return (
     <div>
       <p className="text-sm text-muted-foreground">
-        {ready ? `${count} of 50 lessons recorded.` : "Loading your record…"}
-        {next ? ` Next open lesson: ${next.number}. ${next.title}.` : " The first fifty are recorded."}
+        {ready ? `${count} of ${lessons.length} lessons recorded.` : "Loading your record…"}
+        {next ? ` Next open lesson: ${next.number}. ${next.title}.` : " Every lesson has a recorded action."}
       </p>
       <div className="mt-6 grid gap-4 sm:grid-cols-2">
         {modules.map((track) => {

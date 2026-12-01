@@ -22,8 +22,11 @@ export default function EntrancePage() {
       </Boardroom>
       <div className="mx-auto flex max-w-3xl flex-col items-center px-4 py-8 text-center">
         <p className="max-w-xl text-base leading-relaxed text-muted-foreground">
-          This is the boardroom. You will watch a short story, read the Activation takeaway, and write the move you will make before the next lesson unlocks.
+          This room is the Academy. The story plays on the two screens above the table. The other instruments, including the Organizational Growth Simulator, stand outside this room.
         </p>
+        <Link href="/tools" className="mt-4 text-sm text-primary hover:underline">
+          Open the independent tools
+        </Link>
       </div>
     </main>
   );

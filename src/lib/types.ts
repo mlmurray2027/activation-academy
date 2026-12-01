@@ -25,11 +25,19 @@ export type Lesson = {
   action: string;
 };
 
+export type Level = {
+  number: number;
+  slug: string;
+  title: string;
+  focus: string;
+};
+
 export type Module = {
   number: number;
   slug: string;
   title: string;
   promise: string;
+  levelSlug?: string;
 };
 
 export type ProgressState = {

@@ -1,6 +1,6 @@
 import type { Lesson, ProgressState } from "./types";
 
-export const PROGRESS_KEY = "activation-academy.v1";
+export const PROGRESS_KEY = "activation-academy.v2";
 
 export const emptyProgress = (): ProgressState => ({
   commitments: {},

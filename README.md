@@ -1,3 +1,13 @@
+# Activating Your Next
+
+The Activation Academy is the boardroom: two overhead screens, a story, and one recorded action. The other instruments are separate pages.
+
+- `/` Academy entrance
+- `/tools` the five instruments, each able to stand alone
+- `/growth` Organizational Growth Simulator
+
+The simulator’s default scenario is 5 people, 2 new members per active builder, 40% active, 90% monthly retention, 12 months. It lands on 42, 349, and 2,913. That illustration is not a forecast and not an earnings claim.
+
 # Activation Academy
 
 A lesson library for [No Time to Waste](https://notimetowastepodcast.com). The entrance is **100 Ways to Recognize Your Next**. The first fifty lessons are the foundation of a hundred-lesson curriculum.

@@ -40,6 +40,13 @@ export function Boardroom({
         ) : (
           <div className="absolute overflow-hidden bg-black" style={overheadScreens}>
             {children}
+            <div className="pointer-events-none absolute inset-0" aria-hidden>
+              <span className="absolute inset-y-0 left-1/2 w-[3px] -translate-x-1/2 bg-black" />
+              <span className="absolute top-0 left-0 h-4 w-4 border-t border-l border-primary/80" />
+              <span className="absolute top-0 right-0 h-4 w-4 border-t border-r border-primary/80" />
+              <span className="absolute bottom-0 left-0 h-4 w-4 border-b border-l border-primary/80" />
+              <span className="absolute right-0 bottom-0 h-4 w-4 border-r border-b border-primary/80" />
+            </div>
           </div>
         )}
       </div>
