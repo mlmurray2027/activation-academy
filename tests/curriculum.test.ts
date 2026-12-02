@@ -23,13 +23,13 @@ test("every lesson has a takeaway and a concrete action", () => {
   }
 });
 
-test("ready clips stay between 30 seconds and 3 minutes", () => {
+test("ready clips run twice their review window, within 30 seconds and 6 minutes", () => {
   const clips = lessons.filter((lesson) => lesson.clip);
   assert.equal(clips.length, 43);
   assert.equal(lessons.filter((lesson) => lesson.clip === undefined).length, 7);
   for (const lesson of clips) {
     const length = clipLength(lesson.clip!.start, lesson.clip!.end);
-    assert.ok(length >= 30 && length <= 180, `${lesson.slug} is ${length}s`);
+    assert.ok(length >= 30 && length <= 360, `${lesson.slug} is ${length}s`);
     assert.ok(lesson.clip!.end > lesson.clip!.start);
   }
 });
@@ -41,4 +41,11 @@ test("lessons unlock only after the previous action is recorded", () => {
   progress = markComplete(progress, lessons[0].slug, "I will finish the four columns tonight.");
   assert.equal(isUnlocked(lessons, progress, lessons[1].slug), true);
   assert.equal(isUnlocked(lessons, progress, lessons[2].slug), false);
+});
+
+test("stretching doubles a window and stops at the end of the video", async () => {
+  const { stretchedEnd } = await import("../src/lib/curriculum.ts");
+  assert.equal(stretchedEnd("unknown-video", 100, 160), 220);
+  assert.equal(stretchedEnd("UF8uR6Z6KLc", 821, 888), 904);
+  assert.equal(stretchedEnd("sHNDQ9HW1eA", 0, 129), 129);
 });

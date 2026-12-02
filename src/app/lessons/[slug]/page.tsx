@@ -27,7 +27,7 @@ export default async function LessonPage({
   if (!lesson) redirect("/");
   return (
     <main>
-      <LessonRoom lesson={lesson} />
+      <LessonRoom key={lesson.slug} lesson={lesson} />
     </main>
   );
 }

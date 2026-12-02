@@ -69,16 +69,18 @@ export function LessonRoom({ lesson }: { lesson: Lesson }) {
         <Boardroom
           caption={
             lesson.clip
-              ? `${lesson.clip.speaker} · ${formatClock(lesson.clip.start)}–${formatClock(lesson.clip.end)} · press play, and the screen goes black when the story lands`
+              ? `${lesson.clip.speaker} · ${formatClock(lesson.clip.start)}–${formatClock(lesson.clip.end)} · press play, and the screens go black when the story lands`
               : "The source video for this story is not available right now. The principle and the action below are ready."
           }
-        >
-          <StoryScreen
-            clip={lesson.clip}
-            holding="The story is not on the screens today. The work under them still counts."
-            onCutToBlack={onCut}
-          />
-        </Boardroom>
+          screen={(layout) => (
+            <StoryScreen
+              clip={lesson.clip}
+              holding="The story is not on the screens today. The work under them still counts."
+              layout={layout}
+              onCutToBlack={onCut}
+            />
+          )}
+        />
       </div>
 
       <div className="mx-auto max-w-5xl px-4">

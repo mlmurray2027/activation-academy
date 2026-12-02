@@ -23,7 +23,7 @@ Each lesson asks for one recorded action before the next lesson opens. Progress 
 
 Forty-three lessons play a clip. The seven Zig Ziglar lessons have no clip because YouTube reports the supplied upload (`AbsGvYcL-Po`) as not found. They keep the takeaway and action. Add a verified replacement by removing it from `unavailableVideos` in `src/lib/curriculum.ts` once the start and stop times are checked against the new upload.
 
-The rest of this section describes the clips that play. Each one uses the supplied review window, stays between 30 seconds and 3 minutes, and unloads the YouTube player at the stop time so the screen goes black. The takeaway and the action sit under the player.
+The rest of this section describes the clips that play. Each one starts at the supplied review window and runs twice as long (`CLIP_STRETCH` in `src/lib/curriculum.ts`), capped at the end of the video, and unloads the YouTube player at the stop time so the screen goes black. The takeaway and the action sit under the player.
 
 Three windows follow the editorial cut, not only the shorter review marker:
 
@@ -53,4 +53,4 @@ npm run build
 
 When you are ready to add the button on notimetowastepodcast.com, point **100 Ways to Recognize Your Next** at this academy’s home page. This repo does not change the live podcast site.
 
-The boardroom photograph in `public/boardroom.jpg` is both the entrance and the classroom. An hourglass of glowing gold sand stands in the center of the table. On a wide screen the lesson plays across the overhead displays. On a phone the photo is cropped toward those displays so the player stays large enough to watch.
+The boardroom photograph in `public/boardroom.jpg` is both the entrance and the classroom. An hourglass of glowing gold sand stands in the center of the table. On a wide screen the same story plays on both overhead displays, each warped to its own angle in the photo (`src/lib/perspective.ts`). A muted twin of the video stays in step with the main player. On a phone the photo shrinks to a header and a single full-width player sits below it so the story stays large enough to watch.

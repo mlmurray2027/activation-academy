@@ -942,6 +942,24 @@ const drafts: Draft[] = [
 /** YouTube reports these uploads as not found, so no clip is played from them. */
 export const unavailableVideos = new Set(["AbsGvYcL-Po"]);
 
+/** Each story runs this many times longer than its review window, so the point has room to land. */
+export const CLIP_STRETCH = 2;
+
+/** Confirmed runtimes in seconds. A stretched clip never runs past the end of its video. */
+const videoLengths: Record<string, number> = {
+  UF8uR6Z6KLc: 904,
+  SuP9wLuzOFQ: 2508,
+  "BwFOwyoH-3g": 1393,
+  ccY2DaPEB9s: 4899,
+  sHNDQ9HW1eA: 129,
+};
+
+export function stretchedEnd(youtubeId: string, start: number, end: number) {
+  const stretched = start + (end - start) * CLIP_STRETCH;
+  const limit = videoLengths[youtubeId];
+  return limit ? Math.min(stretched, limit) : stretched;
+}
+
 export const lessons: Lesson[] = drafts.map((draft, index) => ({
   slug: draft.slug,
   number: index + 1,
@@ -954,7 +972,7 @@ export const lessons: Lesson[] = drafts.map((draft, index) => ({
     : {
         youtubeId: draft.youtubeId,
         start: draft.start,
-        end: draft.end,
+        end: stretchedEnd(draft.youtubeId, draft.start, draft.end),
         speaker: draft.speaker,
         source: draft.source,
         sourceUrl: `https://www.youtube.com/watch?v=${draft.youtubeId}&t=${draft.start}s`,

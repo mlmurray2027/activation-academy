@@ -1,11 +1,17 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useLayoutEffect, useRef, useState } from "react";
+import { IMAGE_SIZE, leftScreen, quadTransform, rightScreen } from "@/lib/perspective";
 import type { Clip } from "@/lib/types";
 
 type YTPlayer = {
   destroy: () => void;
   getCurrentTime: () => number;
+  getPlayerState: () => number;
+  playVideo: () => void;
+  pauseVideo: () => void;
+  mute: () => void;
+  seekTo: (seconds: number, allowSeekAhead: boolean) => void;
 };
 
 type YTNamespace = {
@@ -31,6 +37,11 @@ declare global {
   }
 }
 
+export type ScreenLayout = "single" | "dual";
+
+const PANEL = { width: 640, height: 480 };
+const VIDEO_HEIGHT = 360;
+
 function loadYouTube() {
   if (window.YT?.Player) return Promise.resolve();
   return new Promise<void>((resolve) => {
@@ -47,88 +58,177 @@ function loadYouTube() {
   });
 }
 
+function useStageScale(ref: React.RefObject<HTMLDivElement | null>) {
+  const [scale, setScale] = useState(0);
+  useLayoutEffect(() => {
+    const element = ref.current;
+    if (!element) return;
+    const measure = () => setScale(element.clientWidth / IMAGE_SIZE.width);
+    measure();
+    const observer = new ResizeObserver(measure);
+    observer.observe(element);
+    return () => observer.disconnect();
+  }, [ref]);
+  return scale;
+}
+
 export function StoryScreen({
   clip,
   holding,
+  layout,
   onCutToBlack,
 }: {
   clip?: Clip;
   holding: string;
+  layout: ScreenLayout;
   onCutToBlack: () => void;
 }) {
+  const dual = layout === "dual";
+  const frameRef = useRef<HTMLDivElement>(null);
   const hostRef = useRef<HTMLDivElement>(null);
+  const mirrorRef = useRef<HTMLDivElement>(null);
   const playerRef = useRef<YTPlayer | null>(null);
   const cutRef = useRef(false);
+  const scale = useStageScale(frameRef);
   const [black, setBlack] = useState(false);
   const [failed, setFailed] = useState(false);
+  const [playing, setPlaying] = useState(false);
 
   useEffect(() => {
     if (!clip) return;
     let timer = 0;
     let cancelled = false;
+    let mirror: YTPlayer | null = null;
+
+    const destroyAll = () => {
+      for (const player of [playerRef.current, mirror]) {
+        try {
+          player?.destroy();
+        } catch {
+          /* The iframe may already be gone. */
+        }
+      }
+      playerRef.current = null;
+      mirror = null;
+    };
 
     const finish = () => {
       if (cutRef.current || cancelled) return;
       cutRef.current = true;
       window.clearInterval(timer);
-      try {
-        playerRef.current?.destroy();
-      } catch {
-        /* The iframe may already be gone. */
-      }
-      playerRef.current = null;
+      destroyAll();
+      setPlaying(false);
       setBlack(true);
       onCutToBlack();
+    };
+
+    const fail = () => {
+      setFailed(true);
+      onCutToBlack();
+    };
+
+    const playerVars: Record<string, string | number> = {
+      start: clip.start,
+      rel: 0,
+      modestbranding: 1,
+      playsinline: 1,
+      origin: window.location.origin,
+      ...(dual ? { controls: 0, disablekb: 1, fs: 0, iv_load_policy: 3 } : {}),
     };
 
     loadYouTube()
       .then(() => {
         if (cancelled || !hostRef.current || !window.YT?.Player) return;
-        playerRef.current = new window.YT.Player(hostRef.current, {
+        const YT = window.YT;
+        playerRef.current = new YT.Player(hostRef.current, {
           videoId: clip.youtubeId,
           host: "https://www.youtube-nocookie.com",
-          playerVars: {
-            start: clip.start,
-            rel: 0,
-            modestbranding: 1,
-            playsinline: 1,
-            origin: window.location.origin,
-          },
+          playerVars,
           events: {
-            onError: () => {
-              setFailed(true);
-              onCutToBlack();
-            },
+            onError: fail,
             onStateChange: (event) => {
-              if (event.data === 0) finish();
+              if (event.data === 0) {
+                finish();
+                return;
+              }
+              if (event.data === 1) {
+                setPlaying(true);
+                try {
+                  mirror?.playVideo();
+                } catch {
+                  /* The twin is not ready yet. */
+                }
+              }
+              if (event.data === 2) {
+                setPlaying(false);
+                try {
+                  mirror?.pauseVideo();
+                } catch {
+                  /* The twin is not ready yet. */
+                }
+              }
             },
           },
         });
+
+        if (dual && mirrorRef.current) {
+          mirror = new YT.Player(mirrorRef.current, {
+            videoId: clip.youtubeId,
+            host: "https://www.youtube-nocookie.com",
+            playerVars,
+            events: {
+              onReady: () => {
+                try {
+                  mirror?.mute();
+                } catch {
+                  /* ignore */
+                }
+              },
+            },
+          });
+        }
+
         timer = window.setInterval(() => {
           const time = playerRef.current?.getCurrentTime?.();
-          if (typeof time === "number" && time >= clip.end - 0.15) finish();
+          if (typeof time !== "number") return;
+          if (time >= clip.end - 0.15) {
+            finish();
+            return;
+          }
+          if (mirror && playerRef.current?.getPlayerState?.() === 1) {
+            try {
+              const twin = mirror.getCurrentTime();
+              if (Math.abs(twin - time) > 0.6) mirror.seekTo(time, true);
+            } catch {
+              /* ignore */
+            }
+          }
         }, 200);
       })
-      .catch(() => setFailed(true));
+      .catch(fail);
 
     const giveUp = window.setTimeout(() => {
-      if (!playerRef.current && !cutRef.current) {
-        setFailed(true);
-        onCutToBlack();
-      }
+      if (!playerRef.current && !cutRef.current) fail();
     }, 12000);
 
     return () => {
       cancelled = true;
       window.clearInterval(timer);
       window.clearTimeout(giveUp);
-      try {
-        playerRef.current?.destroy();
-      } catch {
-        /* ignore */
-      }
+      destroyAll();
     };
-  }, [clip, onCutToBlack]);
+  }, [clip, dual, onCutToBlack]);
+
+  const toggle = useCallback(() => {
+    const player = playerRef.current;
+    if (!player) return;
+    try {
+      if (player.getPlayerState() === 1) player.pauseVideo();
+      else player.playVideo();
+    } catch {
+      /* The player is still loading. */
+    }
+  }, []);
 
   if (!clip) {
     return (
@@ -138,21 +238,95 @@ export function StoryScreen({
     );
   }
 
-  if (black) {
-    return <div className="h-full w-full bg-black" role="img" aria-label="End of the story" />;
+  const failure = (
+    <p className="max-w-sm px-6 text-center text-sm text-primary/90">
+      The story player could not open from here. You can still read the takeaway and record the action.
+      The full talk stays on YouTube.
+    </p>
+  );
+
+  if (!dual) {
+    if (black) return <div className="h-full w-full bg-black" role="img" aria-label="End of the story" />;
+    return (
+      <div className="relative h-full w-full bg-black">
+        <div ref={hostRef} className="h-full w-full [&_iframe]:h-full [&_iframe]:w-full" />
+        {failed ? <div className="absolute inset-0 flex items-center justify-center bg-black">{failure}</div> : null}
+      </div>
+    );
   }
 
+  const panel = (quad: typeof leftScreen, host: React.RefObject<HTMLDivElement | null>, label: string) => (
+    <div
+      className="absolute top-0 left-0 overflow-hidden bg-black"
+      style={{
+        width: PANEL.width,
+        height: PANEL.height,
+        transformOrigin: "0 0",
+        transform: quadTransform(PANEL.width, PANEL.height, quad),
+      }}
+      data-screen={label}
+    >
+      {black || failed ? (
+        <div className="h-full w-full bg-black" role={black ? "img" : undefined} aria-label={black ? "End of the story" : undefined} />
+      ) : (
+        <div
+          ref={host}
+          className="pointer-events-none absolute inset-x-0 [&_iframe]:h-full [&_iframe]:w-full"
+          style={{ top: (PANEL.height - VIDEO_HEIGHT) / 2, height: VIDEO_HEIGHT }}
+        />
+      )}
+      <div
+        className="pointer-events-none absolute inset-0"
+        style={{ boxShadow: "inset 0 0 60px rgba(0,0,0,0.55)" }}
+        aria-hidden
+      />
+    </div>
+  );
+
   return (
-    <div className="relative h-full w-full bg-black">
-          <div ref={hostRef} className="h-full w-full [&_iframe]:h-full [&_iframe]:w-full" />
-      {failed ? (
-        <div className="absolute inset-0 flex items-center justify-center bg-black px-6 text-center">
-          <p className="max-w-sm text-sm text-primary/90">
-            The story player could not open from here. You can still read the takeaway and record the action.
-            The full talk stays on YouTube.
-          </p>
-        </div>
-      ) : null}
+    <div ref={frameRef} className="absolute inset-0 overflow-hidden">
+      <div
+        className="absolute top-0 left-0"
+        style={{
+          width: IMAGE_SIZE.width,
+          height: IMAGE_SIZE.height,
+          transformOrigin: "0 0",
+          transform: `scale(${scale})`,
+          visibility: scale ? "visible" : "hidden",
+        }}
+      >
+        {panel(leftScreen, hostRef, "left")}
+        {panel(rightScreen, mirrorRef, "right")}
+        {failed ? (
+          <div
+            className="absolute flex items-center justify-center"
+            style={{ left: 370, top: 33, width: 506, height: 252 }}
+          >
+            {failure}
+          </div>
+        ) : null}
+        {!black && !failed ? (
+          <button
+            type="button"
+            onClick={toggle}
+            aria-label={playing ? "Pause the story" : "Play the story"}
+            className={`absolute flex h-16 w-16 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border border-primary bg-black/70 text-primary shadow-[0_0_30px_rgba(244,196,80,0.45)] transition-opacity hover:bg-black/85 focus-visible:opacity-100 ${playing ? "opacity-0 hover:opacity-100" : "opacity-100"}`}
+            style={{ left: 610, top: 160 }}
+          >
+            {playing ? (
+              <span className="flex gap-1.5" aria-hidden>
+                <span className="h-6 w-1.5 rounded-sm bg-primary" />
+                <span className="h-6 w-1.5 rounded-sm bg-primary" />
+              </span>
+            ) : (
+              <span
+                aria-hidden
+                className="ml-1 h-0 w-0 border-y-[13px] border-l-[22px] border-y-transparent border-l-primary"
+              />
+            )}
+          </button>
+        ) : null}
+      </div>
     </div>
   );
 }
