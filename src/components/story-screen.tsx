@@ -40,7 +40,7 @@ declare global {
 export type ScreenLayout = "single" | "dual";
 
 const PANEL = { width: 640, height: 480 };
-const VIDEO_HEIGHT = 360;
+const VIDEO_WIDTH = Math.round((PANEL.height * 16) / 9);
 
 function loadYouTube() {
   if (window.YT?.Player) return Promise.resolve();
@@ -88,6 +88,7 @@ export function StoryScreen({
   const hostRef = useRef<HTMLDivElement>(null);
   const mirrorRef = useRef<HTMLDivElement>(null);
   const playerRef = useRef<YTPlayer | null>(null);
+  const twinRef = useRef<YTPlayer | null>(null);
   const cutRef = useRef(false);
   const scale = useStageScale(frameRef);
   const [black, setBlack] = useState(false);
@@ -99,6 +100,7 @@ export function StoryScreen({
     let timer = 0;
     let cancelled = false;
     let mirror: YTPlayer | null = null;
+    let mirrorReady = false;
 
     const destroyAll = () => {
       for (const player of [playerRef.current, mirror]) {
@@ -109,6 +111,7 @@ export function StoryScreen({
         }
       }
       playerRef.current = null;
+      twinRef.current = null;
       mirror = null;
     };
 
@@ -178,14 +181,20 @@ export function StoryScreen({
             playerVars,
             events: {
               onReady: () => {
+                mirrorReady = true;
                 try {
                   mirror?.mute();
+                  if (playerRef.current?.getPlayerState?.() === 1) {
+                    mirror?.seekTo(playerRef.current.getCurrentTime(), true);
+                    mirror?.playVideo();
+                  }
                 } catch {
                   /* ignore */
                 }
               },
             },
           });
+          twinRef.current = mirror;
         }
 
         timer = window.setInterval(() => {
@@ -195,10 +204,11 @@ export function StoryScreen({
             finish();
             return;
           }
-          if (mirror && playerRef.current?.getPlayerState?.() === 1) {
+          if (mirror && mirrorReady && playerRef.current?.getPlayerState?.() === 1) {
             try {
-              const twin = mirror.getCurrentTime();
-              if (Math.abs(twin - time) > 0.6) mirror.seekTo(time, true);
+              const twinState = mirror.getPlayerState();
+              if (twinState !== 1 && twinState !== 3) mirror.playVideo();
+              if (Math.abs(mirror.getCurrentTime() - time) > 0.35) mirror.seekTo(time, true);
             } catch {
               /* ignore */
             }
@@ -223,8 +233,14 @@ export function StoryScreen({
     const player = playerRef.current;
     if (!player) return;
     try {
-      if (player.getPlayerState() === 1) player.pauseVideo();
-      else player.playVideo();
+      const twin = twinRef.current;
+      if (player.getPlayerState() === 1) {
+        player.pauseVideo();
+        twin?.pauseVideo();
+      } else {
+        player.playVideo();
+        twin?.playVideo();
+      }
     } catch {
       /* The player is still loading. */
     }
@@ -249,7 +265,9 @@ export function StoryScreen({
     if (black) return <div className="h-full w-full bg-black" role="img" aria-label="End of the story" />;
     return (
       <div className="relative h-full w-full bg-black">
-        <div ref={hostRef} className="h-full w-full [&_iframe]:h-full [&_iframe]:w-full" />
+        <div className="h-full w-full [&_iframe]:!h-full [&_iframe]:!w-full">
+          <div ref={hostRef} />
+        </div>
         {failed ? <div className="absolute inset-0 flex items-center justify-center bg-black">{failure}</div> : null}
       </div>
     );
@@ -270,10 +288,11 @@ export function StoryScreen({
         <div className="h-full w-full bg-black" role={black ? "img" : undefined} aria-label={black ? "End of the story" : undefined} />
       ) : (
         <div
-          ref={host}
-          className="pointer-events-none absolute inset-x-0 [&_iframe]:h-full [&_iframe]:w-full"
-          style={{ top: (PANEL.height - VIDEO_HEIGHT) / 2, height: VIDEO_HEIGHT }}
-        />
+          className="pointer-events-none absolute top-0 [&_iframe]:!h-full [&_iframe]:!w-full"
+          style={{ left: (PANEL.width - VIDEO_WIDTH) / 2, width: VIDEO_WIDTH, height: PANEL.height }}
+        >
+          <div ref={host} />
+        </div>
       )}
       <div
         className="pointer-events-none absolute inset-0"
