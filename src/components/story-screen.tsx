@@ -1,7 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useLayoutEffect, useRef, useState } from "react";
-import { IMAGE_SIZE, leftScreen, quadTransform, rightScreen } from "@/lib/perspective";
+import { IMAGE_SIZE, SEAM, leftScreen, quadTransform, rightScreen, screenBounds } from "@/lib/perspective";
 import type { Clip } from "@/lib/types";
 
 type YTPlayer = {
@@ -300,7 +300,12 @@ export function StoryScreen({
         {failed || !clip ? (
           <div
             className="absolute flex items-center justify-center"
-            style={{ left: 370, top: 33, width: 506, height: 252 }}
+            style={{
+              left: screenBounds.left,
+              top: screenBounds.top,
+              width: screenBounds.right - screenBounds.left,
+              height: screenBounds.bottom - screenBounds.top,
+            }}
           >
             {clip ? (
               failure
@@ -315,7 +320,7 @@ export function StoryScreen({
             onClick={toggle}
             aria-label={playing ? "Pause the story" : "Play the story"}
             className={`absolute flex h-16 w-16 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border border-primary bg-black/70 text-primary shadow-[0_0_30px_rgba(244,196,80,0.45)] transition-opacity hover:bg-black/85 focus-visible:opacity-100 ${playing ? "opacity-0 hover:opacity-100" : "opacity-100"}`}
-            style={{ left: 610, top: 160 }}
+            style={{ left: SEAM[0], top: SEAM[1] }}
           >
             {playing ? (
               <span className="flex gap-1.5" aria-hidden>

@@ -3,18 +3,37 @@ export type Quad = [Point, Point, Point, Point];
 
 /** Where each overhead display sits in public/boardroom.jpg (1280x720): top-left, top-right, bottom-right, bottom-left. */
 export const IMAGE_SIZE = { width: 1280, height: 720 };
-export const leftScreen: Quad = [
+const photoLeft: Quad = [
   [370, 102],
   [598, 33],
   [598, 285],
   [370, 275],
 ];
-export const rightScreen: Quad = [
+const photoRight: Quad = [
   [622, 33],
   [876, 102],
   [876, 273],
   [622, 285],
 ];
+
+/** The displays are drawn this much larger than the photo's own screens, grown outward from the seam between them. */
+export const SCREEN_SCALE = 1.1;
+export const SEAM: Point = [610, 159];
+
+export function enlarge(quad: Quad, factor: number, about: Point = SEAM): Quad {
+  return quad.map(([x, y]) => [about[0] + (x - about[0]) * factor, about[1] + (y - about[1]) * factor]) as Quad;
+}
+
+export const leftScreen = enlarge(photoLeft, SCREEN_SCALE);
+export const rightScreen = enlarge(photoRight, SCREEN_SCALE);
+
+/** Bounding box of both screens, used to place overlays. */
+export const screenBounds = {
+  left: leftScreen[0][0],
+  top: Math.min(leftScreen[1][1], rightScreen[0][1]),
+  right: rightScreen[1][0],
+  bottom: Math.max(leftScreen[2][1], rightScreen[3][1]),
+};
 
 /** Homography taking the rectangle (0,0)-(width,height) onto the quad, as nine numbers a..h,1 in row-major order. */
 export function homography(width: number, height: number, quad: Quad) {
