@@ -8,12 +8,11 @@ import type { Module } from "@/lib/types";
 
 export function ModuleLessons({ module }: { module: Module }) {
   const items = lessonsInModule(module.slug);
-  const { ready, unlocked, complete } = useProgress();
+  const { complete } = useProgress();
 
   return (
     <ol className="mt-8 space-y-3">
       {items.map((lesson) => {
-        const open = !ready || unlocked(lesson.slug);
         const done = complete(lesson.slug);
         const body = (
           <>
@@ -23,20 +22,13 @@ export function ModuleLessons({ module }: { module: Module }) {
                 {lesson.clip ? ` · ${formatClock(lesson.clip.end - lesson.clip.start)} story` : " · story in edit"}
               </p>
               <span className="text-xs text-muted-foreground">
-                {done ? "Recorded" : open ? "Open" : "Locked"}
+                {done ? "Recorded" : "Open"}
               </span>
             </div>
             <h2 className="mt-1 font-heading text-2xl">{lesson.title}</h2>
             <p className="mt-1 text-sm text-muted-foreground">{lesson.pillar}</p>
           </>
         );
-        if (!open) {
-          return (
-            <li key={lesson.slug} className="rounded-xl border border-border/70 bg-card/50 p-5 opacity-70">
-              {body}
-            </li>
-          );
-        }
         return (
           <li key={lesson.slug}>
             <Link href={`/lessons/${lesson.slug}`} className="block rounded-xl border border-border bg-card p-5 hover:border-primary/50">

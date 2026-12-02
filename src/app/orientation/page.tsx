@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 const steps = [
   {
     title: "Select a development module",
-    copy: "Twenty modules, five lessons each. They open in order, from noticing it is time to change through to a thirty-day plan.",
+    copy: "Twenty modules, five lessons each. All are open, so start anywhere. The suggested path runs from noticing it is time to change through to a thirty-day plan.",
   },
   {
     title: "Watch the story",
@@ -22,7 +22,7 @@ const steps = [
   },
   {
     title: "Activate your next",
-    copy: "Write the action in your own words. Recording it unlocks the following lesson on this device.",
+    copy: "Write the action in your own words. Recording it counts the lesson toward your 100 on this device.",
   },
 ];
 

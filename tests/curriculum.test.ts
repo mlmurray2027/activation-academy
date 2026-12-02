@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import test from "node:test";
 import { lessons, lessonsInModule, modules } from "../src/lib/curriculum.ts";
 import * as await_cuts from "../src/lib/cuts.ts";
-import { clipLength, emptyProgress, isUnlocked, markComplete } from "../src/lib/progress.ts";
+import { clipLength, emptyProgress, markComplete } from "../src/lib/progress.ts";
 
 test("one hundred lessons sit in twenty modules of five", () => {
   assert.equal(lessons.length, 100);
@@ -64,13 +64,14 @@ test("every requested voice anchors at least one lesson", () => {
   }
 });
 
-test("lessons unlock only after the previous action is recorded", () => {
+test("any lesson can be recorded first, in any order, and each counts once toward 100", () => {
   let progress = emptyProgress();
-  assert.equal(isUnlocked(lessons, progress, lessons[0].slug), true);
-  assert.equal(isUnlocked(lessons, progress, lessons[1].slug), false);
-  progress = markComplete(progress, lessons[0].slug, "I will finish the four columns tonight.");
-  assert.equal(isUnlocked(lessons, progress, lessons[1].slug), true);
-  assert.equal(isUnlocked(lessons, progress, lessons[2].slug), false);
+  progress = markComplete(progress, lessons[40].slug, "I will finish the four columns tonight.");
+  progress = markComplete(progress, lessons[2].slug, "I will call two people this week.");
+  progress = markComplete(progress, lessons[40].slug, "I will finish the four columns tomorrow.");
+  assert.equal(progress.completed.length, 2);
+  assert.deepEqual(progress.completed, [lessons[40].slug, lessons[2].slug]);
+  assert.equal(progress.commitments[lessons[40].slug], "I will finish the four columns tomorrow.");
 });
 
 test("stretching doubles a window and stops at the end of the video", async () => {

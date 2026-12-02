@@ -11,13 +11,6 @@ export function lessonIndex(lessons: Lesson[], slug: string) {
   return lessons.findIndex((lesson) => lesson.slug === slug);
 }
 
-export function isUnlocked(lessons: Lesson[], progress: ProgressState, slug: string) {
-  const index = lessonIndex(lessons, slug);
-  if (index < 0) return false;
-  if (index === 0) return true;
-  return progress.completed.includes(lessons[index - 1].slug);
-}
-
 export function isComplete(progress: ProgressState, slug: string) {
   return progress.completed.includes(slug);
 }

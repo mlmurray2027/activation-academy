@@ -13,7 +13,7 @@ The simulator’s default scenario is 5 people, 2 new members per active builder
 
 A lesson library for [No Time to Waste](https://notimetowastepodcast.com). The entrance is **100 Ways to Recognize Your Next**. The Academy now holds one hundred lessons. The first fifty are story clips. Lessons 51 to 100 each feature a named voice and a source talk, and play an excerpt once its cut is added to `src/lib/cuts.ts`.
 
-Each lesson asks for one recorded action before the next lesson opens. Progress stays in the browser.
+Every lesson is open from the start, so people can take the modules they choose in the order they choose. Recording an action counts the lesson toward the total of 100. Progress stays in the browser.
 
 ## How a lesson works
 

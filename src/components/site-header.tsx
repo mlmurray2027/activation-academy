@@ -29,6 +29,15 @@ export function SiteHeader() {
           </span>
         </Link>
         <nav className="flex items-center gap-4 text-sm">
+          {inAcademy ? (
+            <Link href="/modules" className="text-foreground/90 hover:text-primary">
+              Modules
+            </Link>
+          ) : (
+            <Link href="/" className="text-foreground/90 hover:text-primary">
+              Academy
+            </Link>
+          )}
           <Link href="/tools" className="text-foreground/90 hover:text-primary">
             Tools
           </Link>
@@ -41,15 +50,6 @@ export function SiteHeader() {
           <Link href="/voices" className="hidden text-foreground/90 hover:text-primary md:inline">
             Voices
           </Link>
-          {inAcademy ? (
-            <Link href="/modules" className="text-foreground/90 hover:text-primary">
-              Modules
-            </Link>
-          ) : (
-            <Link href="/" className="text-foreground/90 hover:text-primary">
-              Academy
-            </Link>
-          )}
           <Link href="/record" className="hidden text-foreground/90 hover:text-primary sm:inline">
             My record
             {ready ? (

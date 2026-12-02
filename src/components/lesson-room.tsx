@@ -13,10 +13,9 @@ import { useProgress } from "@/lib/use-progress";
 import type { Lesson } from "@/lib/types";
 
 export function LessonRoom({ lesson }: { lesson: Lesson }) {
-  const { ready, unlocked, complete, record, progress } = useProgress();
+  const { ready, complete, record, progress } = useProgress();
   const track = getModule(lesson.moduleSlug);
   const { next } = adjacentLessons(lesson.slug);
-  const open = ready && unlocked(lesson.slug);
   const already = complete(lesson.slug);
   const [cut, setCut] = useState(!lesson.clip);
   const [text, setText] = useState("");
@@ -29,24 +28,6 @@ export function LessonRoom({ lesson }: { lesson: Lesson }) {
 
   if (!ready) {
     return <p className="px-4 py-16 text-center text-muted-foreground">Opening the boardroom…</p>;
-  }
-
-  if (!open) {
-    const previous = lessons[lesson.number - 2];
-    return (
-      <div className="mx-auto max-w-xl px-4 py-16 text-center">
-        <p className="text-xs tracking-[0.22em] text-primary uppercase">Lesson {lesson.number} is locked</p>
-        <h1 className="mt-3 font-heading text-3xl">{lesson.title}</h1>
-        <p className="mt-4 text-muted-foreground">
-          Finish the lesson before this one and record the action. The Academy opens the next door only after you have written what you will do.
-        </p>
-        {previous ? (
-          <Link className={cn(buttonVariants(), "mt-6")} href={`/lessons/${previous.slug}`}>
-            Return to lesson {previous.number}
-          </Link>
-        ) : null}
-      </div>
-    );
   }
 
   function onRecord() {
@@ -140,19 +121,19 @@ export function LessonRoom({ lesson }: { lesson: Lesson }) {
           <p className="mt-2 text-xs text-muted-foreground">
             {lesson.clip
               ? cut
-                ? "The story has ended. Record the action to open the next lesson."
+                ? "The story has ended. Record the action to count this lesson."
                 : "Watch until the screen goes black. Then the action can be recorded."
-              : "Record the action to open the next lesson."}
+              : "Record the action to count this lesson."}
           </p>
           <Button className="mt-4 w-full" disabled={!cut || !longEnough} onClick={onRecord}>
-            {already ? "Update this commitment" : "Record this and open the next lesson"}
+            {already ? "Update this commitment" : "Record this action"}
           </Button>
           {saved || already ? (
             <div className="mt-4 text-sm">
               <p className="text-primary">Recorded on this device.</p>
               {next && (saved || already) ? (
                 <Link className="mt-2 inline-block text-foreground underline-offset-4 hover:underline" href={`/lessons/${next.slug}`}>
-                  Continue to lesson {next.number}: {next.title}
+                  Next in the suggested order: lesson {next.number}, {next.title}
                 </Link>
               ) : null}
               {!next && (saved || already) ? (
