@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { notFound } from "next/navigation";
+import { redirect } from "next/navigation";
 import { LessonRoom } from "@/components/lesson-room";
 import { getLesson, lessons } from "@/lib/curriculum";
 
@@ -24,7 +24,7 @@ export default async function LessonPage({
 }) {
   const { slug } = await params;
   const lesson = getLesson(slug);
-  if (!lesson) notFound();
+  if (!lesson) redirect("/");
   return (
     <main>
       <LessonRoom lesson={lesson} />
