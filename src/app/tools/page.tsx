@@ -36,6 +36,13 @@ const tools = [
     external: false,
   },
   {
+    href: "/mastery",
+    title: "Entrepreneurial Mastery Center",
+    role: "Mastery map",
+    copy: "Four levels and twenty pillars, from mastering yourself to mastering scale. One hundred lessons, each with a measurable action.",
+    external: false,
+  },
+  {
     href: "/",
     title: "Activation Academy",
     role: "Mastery",
@@ -48,7 +55,7 @@ export default function ToolsPage() {
   return (
     <main className="mx-auto max-w-5xl px-4 py-10">
       <p className="text-xs tracking-[0.22em] text-primary uppercase">Activating Your Next</p>
-      <h1 className="mt-2 font-heading text-4xl sm:text-5xl">Five instruments. None of them is a hallway.</h1>
+      <h1 className="mt-2 font-heading text-4xl sm:text-5xl">Six instruments. None of them is a hallway.</h1>
       <p className="mt-3 max-w-2xl text-muted-foreground">
         Inspiration, discovery, readiness, strategy, and mastery. The Academy is the gathering room. The simulator and the assessments open on their own.
       </p>

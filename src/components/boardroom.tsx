@@ -35,6 +35,15 @@ export function Boardroom({
           sizes="100vw"
           className="object-cover"
         />
+        <div
+          className="hourglass-glow pointer-events-none absolute -translate-x-1/2 -translate-y-1/2 rounded-full"
+          style={{ left: "50.8%", top: "55.5%", width: "13%", aspectRatio: "1" }}
+          aria-hidden
+        />
+        <div className="pointer-events-none absolute inset-x-0 top-0 flex justify-between px-4 pt-3 font-mono text-[10px] tracking-[0.3em] text-primary/80 uppercase" aria-hidden>
+          <span>Quantum room · live</span>
+          <span>Time in motion</span>
+        </div>
         {mode === "entrance" ? (
           titleCard
         ) : (

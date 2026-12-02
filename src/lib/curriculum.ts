@@ -939,6 +939,9 @@ const drafts: Draft[] = [
   },
 ];
 
+/** YouTube reports these uploads as not found, so no clip is played from them. */
+export const unavailableVideos = new Set(["AbsGvYcL-Po"]);
+
 export const lessons: Lesson[] = drafts.map((draft, index) => ({
   slug: draft.slug,
   number: index + 1,
@@ -946,14 +949,16 @@ export const lessons: Lesson[] = drafts.map((draft, index) => ({
   title: draft.title,
   opening: draft.opening,
   pillar: draft.pillar,
-  clip: {
-    youtubeId: draft.youtubeId,
-    start: draft.start,
-    end: draft.end,
-    speaker: draft.speaker,
-    source: draft.source,
-    sourceUrl: `https://www.youtube.com/watch?v=${draft.youtubeId}&t=${draft.start}s`,
-  },
+  clip: unavailableVideos.has(draft.youtubeId)
+    ? undefined
+    : {
+        youtubeId: draft.youtubeId,
+        start: draft.start,
+        end: draft.end,
+        speaker: draft.speaker,
+        source: draft.source,
+        sourceUrl: `https://www.youtube.com/watch?v=${draft.youtubeId}&t=${draft.start}s`,
+      },
   takeaway: draft.takeaway,
   practice: draft.practice,
   exercise: draft.exercise,

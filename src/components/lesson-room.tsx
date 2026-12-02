@@ -70,12 +70,12 @@ export function LessonRoom({ lesson }: { lesson: Lesson }) {
           caption={
             lesson.clip
               ? `${lesson.clip.speaker} · ${formatClock(lesson.clip.start)}–${formatClock(lesson.clip.end)} · press play, and the screen goes black when the story lands`
-              : "The story clip for this lesson is still being cut. The principle below is ready."
+              : "The source video for this story is not available right now. The principle and the action below are ready."
           }
         >
           <StoryScreen
             clip={lesson.clip}
-            holding="This story is in the editing room. Do the work under the screen."
+            holding="The story is not on the screens today. The work under them still counts."
             onCutToBlack={onCut}
           />
         </Boardroom>

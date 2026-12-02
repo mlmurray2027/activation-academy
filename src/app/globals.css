@@ -166,3 +166,27 @@
     0 24px 70px rgba(0, 0, 0, 0.55),
     inset 0 0 0 6px #120e09;
 }
+.hourglass-glow {
+  background: radial-gradient(circle, rgba(244, 196, 80, 0.55) 0%, rgba(244, 196, 80, 0.18) 38%, rgba(244, 196, 80, 0) 70%);
+  mix-blend-mode: screen;
+  animation: hourglass-pulse 4.5s ease-in-out infinite;
+}
+
+@keyframes hourglass-pulse {
+  0%,
+  100% {
+    opacity: 0.55;
+    transform: translate(-50%, -50%) scale(0.92);
+  }
+  50% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1.08);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hourglass-glow {
+    animation: none;
+    opacity: 0.8;
+  }
+}

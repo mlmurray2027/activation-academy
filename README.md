@@ -5,6 +5,7 @@ The Activation Academy is the boardroom: two overhead screens, a story, and one 
 - `/` Academy entrance
 - `/tools` the five instruments, each able to stand alone
 - `/growth` Organizational Growth Simulator
+- `/mastery` Entrepreneurial Mastery Center map: 4 levels, 20 pillars, 100 lessons with actions (the boardroom stories are the first fifty)
 
 The simulator’s default scenario is 5 people, 2 new members per active builder, 40% active, 90% monthly retention, 12 months. It lands on 42, 349, and 2,913. That illustration is not a forecast and not an earnings claim.
 
@@ -20,7 +21,9 @@ Each lesson asks for one recorded action before the next lesson opens. Progress 
 2. At the stop time the YouTube player is removed and the screen goes black. The takeaway is never placed on that screen.
 3. Under the screen: the Activation takeaway, the pillar, one best practice, and the action the participant writes down.
 
-All fifty lessons play a clip. Each one uses the supplied review window, stays between 30 seconds and 3 minutes, and unloads the YouTube player at the stop time so the screen goes black. The takeaway and the action sit under the player.
+Forty-three lessons play a clip. The seven Zig Ziglar lessons have no clip because YouTube reports the supplied upload (`AbsGvYcL-Po`) as not found. They keep the takeaway and action. Add a verified replacement by removing it from `unavailableVideos` in `src/lib/curriculum.ts` once the start and stop times are checked against the new upload.
+
+The rest of this section describes the clips that play. Each one uses the supplied review window, stays between 30 seconds and 3 minutes, and unloads the YouTube player at the stop time so the screen goes black. The takeaway and the action sit under the player.
 
 Three windows follow the editorial cut, not only the shorter review marker:
 
