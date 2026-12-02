@@ -230,7 +230,7 @@ export function StoryScreen({
     }
   }, []);
 
-  if (!clip) {
+  if (!clip && !dual) {
     return (
       <div className="flex h-full w-full items-center justify-center bg-black px-6 text-center">
         <p className="max-w-md text-sm leading-relaxed text-primary/90">{holding}</p>
@@ -266,7 +266,7 @@ export function StoryScreen({
       }}
       data-screen={label}
     >
-      {black || failed ? (
+      {black || failed || !clip ? (
         <div className="h-full w-full bg-black" role={black ? "img" : undefined} aria-label={black ? "End of the story" : undefined} />
       ) : (
         <div
@@ -297,15 +297,19 @@ export function StoryScreen({
       >
         {panel(leftScreen, hostRef, "left")}
         {panel(rightScreen, mirrorRef, "right")}
-        {failed ? (
+        {failed || !clip ? (
           <div
             className="absolute flex items-center justify-center"
             style={{ left: 370, top: 33, width: 506, height: 252 }}
           >
-            {failure}
+            {clip ? (
+              failure
+            ) : (
+              <p className="max-w-sm px-6 text-center text-sm text-primary/90">{holding}</p>
+            )}
           </div>
         ) : null}
-        {!black && !failed ? (
+        {clip && !black && !failed ? (
           <button
             type="button"
             onClick={toggle}

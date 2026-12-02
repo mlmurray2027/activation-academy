@@ -70,12 +70,18 @@ export function LessonRoom({ lesson }: { lesson: Lesson }) {
           caption={
             lesson.clip
               ? `${lesson.clip.speaker} · ${formatClock(lesson.clip.start)}–${formatClock(lesson.clip.end)} · press play, and the screens go black when the story lands`
-              : "The source video for this story is not available right now. The principle and the action below are ready."
+              : lesson.featured
+                ? `Featured voice · ${lesson.featured.name} · the excerpt is still being cut. The principle and the action below are ready.`
+                : "The source video for this story is not available right now. The principle and the action below are ready."
           }
           screen={(layout) => (
             <StoryScreen
               clip={lesson.clip}
-              holding="The story is not on the screens today. The work under them still counts."
+              holding={
+                lesson.featured
+                  ? `${lesson.featured.name} is the voice for this lesson. The excerpt is still being cut, so the screens stay dark while the work under them counts.`
+                  : "The story is not on the screens today. The work under them still counts."
+              }
               layout={layout}
               onCutToBlack={onCut}
             />
@@ -91,6 +97,14 @@ export function LessonRoom({ lesson }: { lesson: Lesson }) {
             Open the full talk
           </a>
           . The Academy stops the excerpt on purpose.
+        </p>
+      ) : lesson.featured ? (
+        <p className="mt-3 text-sm text-muted-foreground">
+          Featured voice: {lesson.featured.name}, {lesson.featured.role}. Full talk: {lesson.featured.source}.{" "}
+          <a className="text-primary underline-offset-4 hover:underline" href={lesson.featured.sourceUrl} target="_blank" rel="noreferrer">
+            Open the full talk
+          </a>
+          . The excerpt for this lesson is still being cut.
         </p>
       ) : null}
 
@@ -143,7 +157,7 @@ export function LessonRoom({ lesson }: { lesson: Lesson }) {
               ) : null}
               {!next && (saved || already) ? (
                 <p className="mt-2">
-                  The first fifty are in motion. The next fifty are still being built. Your record is on the{" "}
+                  You have finished all {lessons.length} lessons. Your record is on the{" "}
                   <Link className="underline-offset-4 hover:underline" href="/record">
                     My record
                   </Link>{" "}

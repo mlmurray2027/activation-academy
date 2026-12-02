@@ -13,7 +13,7 @@ export default function EntrancePage() {
             100 Ways to Recognize Your Next
           </h1>
           <p className="mt-4 max-w-md text-sm text-zinc-300 sm:text-base">
-            Fifty lessons are open. Each one ends in a decision you can keep.
+            One hundred lessons are open. Each one ends in a decision you can keep.
           </p>
           <Link href="/orientation" className={cn(buttonVariants({ size: "lg" }), "mt-6 h-11 px-6")}>
             Enter the Activation Academy

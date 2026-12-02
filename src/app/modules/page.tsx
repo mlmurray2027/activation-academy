@@ -7,9 +7,9 @@ export default function ModulesPage() {
   return (
     <main className="mx-auto max-w-5xl px-4 py-10">
       <p className="text-xs tracking-[0.22em] text-primary uppercase">Curriculum</p>
-      <h1 className="mt-2 font-heading text-4xl">Ten ways the next chapter gets recognized</h1>
+      <h1 className="mt-2 font-heading text-4xl">Twenty modules, one hundred lessons</h1>
       <p className="mt-3 max-w-2xl text-muted-foreground">
-        The first fifty lessons are the foundation. The path runs from awareness to a thirty-day activation. Work them in order.
+        The first fifty lessons are the foundation and run from awareness to a thirty-day activation. The next fifty put leading voices to work on opportunity, prospecting, persuasion, recruiting and leadership. Work them in order.
       </p>
       <div className="mt-8">
         <ModuleMap />

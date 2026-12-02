@@ -1,6 +1,8 @@
 import type { Lesson, Module } from "./types";
+import { voices } from "./voices.ts";
+import { buildVoiceLessons, voiceModules } from "./voice-lessons.ts";
 
-export const modules: Module[] = [
+const foundationModules: Module[] = [
   {
     number: 1,
     slug: "awareness",
@@ -62,6 +64,8 @@ export const modules: Module[] = [
     promise: "Activate the next chapter and leave something in motion.",
   },
 ];
+
+export const modules: Module[] = [...foundationModules, ...voiceModules];
 
 type Draft = {
   slug: string;
@@ -960,7 +964,7 @@ export function stretchedEnd(youtubeId: string, start: number, end: number) {
   return limit ? Math.min(stretched, limit) : stretched;
 }
 
-export const lessons: Lesson[] = drafts.map((draft, index) => ({
+const foundationLessons: Lesson[] = drafts.map((draft, index) => ({
   slug: draft.slug,
   number: index + 1,
   moduleSlug: draft.moduleSlug,
@@ -982,6 +986,29 @@ export const lessons: Lesson[] = drafts.map((draft, index) => ({
   exercise: draft.exercise,
   action: draft.action,
 }));
+
+export const lessons: Lesson[] = [...foundationLessons, ...buildVoiceLessons(foundationLessons.length + 1)];
+
+export type SpeakerEntry = { name: string; lessons: Lesson[]; videos: { id: string; title: string; channel: string }[]; role?: string };
+
+/** Everyone the Academy features, with the lessons they appear in. Story speakers and featured voices merge by name. */
+export function speakerIndex(): SpeakerEntry[] {
+  const byName = new Map<string, SpeakerEntry>();
+  const entry = (name: string) => {
+    if (!byName.has(name)) byName.set(name, { name, lessons: [], videos: [] });
+    return byName.get(name)!;
+  };
+  drafts.forEach((draft, index) => {
+    entry(draft.speaker).lessons.push(lessons[index]);
+  });
+  for (const voice of voices) {
+    const item = entry(voice.name);
+    item.role = voice.role;
+    item.videos = voice.videos;
+    item.lessons.push(...lessons.filter((lesson) => lesson.featured?.name === voice.name));
+  }
+  return [...byName.values()];
+}
 
 export function getModule(slug: string) {
   return modules.find((module) => module.slug === slug) ?? null;

@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { getLesson } from "@/lib/curriculum";
 import { masteryLessonCount, masteryLevels } from "@/lib/mastery";
+import { slugify } from "@/lib/slug";
 
 export const metadata: Metadata = {
   title: "Entrepreneurial Mastery Center",
@@ -13,7 +15,7 @@ export default function MasteryPage() {
       <p className="text-xs tracking-[0.22em] text-primary uppercase">Activation Academy</p>
       <h1 className="mt-2 font-heading text-4xl sm:text-5xl">Entrepreneurial Mastery Center</h1>
       <p className="mt-3 max-w-2xl text-muted-foreground">
-        The map for the full hundred lessons: {masteryLevels.length} levels, 20 pillars, {masteryLessonCount} lessons. Each lesson ends in one action you can measure. The first fifty stories are open in the boardroom. These are the lessons that follow.
+        The map for the full hundred lessons: {masteryLevels.length} levels, 20 pillars, {masteryLessonCount} lessons. Each lesson ends in one action you can measure. Pillars 6 to 15 are open in the boardroom as lessons 51 to 100. Pillars 1 to 5 and 16 to 20 are the map ahead.
       </p>
       <p className="mt-3 text-sm">
         <Link href="/modules" className="text-primary hover:underline">
@@ -51,7 +53,13 @@ export default function MasteryPage() {
                           <span className="text-primary">
                             {pillar.number}.{index + 1}
                           </span>{" "}
-                          {lesson.title}
+                          {getLesson(slugify(lesson.title))?.pillar === pillar.title ? (
+                            <Link className="underline-offset-4 hover:underline" href={`/lessons/${slugify(lesson.title)}`}>
+                              {lesson.title}
+                            </Link>
+                          ) : (
+                            lesson.title
+                          )}
                         </p>
                         <p className="mt-0.5 text-muted-foreground">Action: {lesson.action}</p>
                       </li>

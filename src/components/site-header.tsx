@@ -14,6 +14,7 @@ export function SiteHeader() {
     path.startsWith("/lessons") ||
     path.startsWith("/orientation") ||
     path.startsWith("/mastery") ||
+    path.startsWith("/voices") ||
     path.startsWith("/record");
 
   return (
@@ -36,6 +37,9 @@ export function SiteHeader() {
           </Link>
           <Link href="/mastery" className="hidden text-foreground/90 hover:text-primary md:inline">
             Mastery
+          </Link>
+          <Link href="/voices" className="hidden text-foreground/90 hover:text-primary md:inline">
+            Voices
           </Link>
           {inAcademy ? (
             <Link href="/modules" className="text-foreground/90 hover:text-primary">

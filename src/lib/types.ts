@@ -9,6 +9,15 @@ export type Clip = {
   sourceUrl: string;
 };
 
+/** The speaker a lesson is built around, and the talk to open while the excerpt is still being cut. */
+export type Featured = {
+  name: string;
+  role: string;
+  youtubeId: string;
+  source: string;
+  sourceUrl: string;
+};
+
 export type Lesson = {
   slug: string;
   number: number;
@@ -17,6 +26,7 @@ export type Lesson = {
   /** The first line a viewer needs before the story starts. */
   opening: string;
   clip?: Clip;
+  featured?: Featured;
   pillar: string;
   takeaway: string;
   practice: string;

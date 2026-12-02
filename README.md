@@ -5,13 +5,13 @@ The Activation Academy is the boardroom: two overhead screens, a story, and one 
 - `/` Academy entrance
 - `/tools` the five instruments, each able to stand alone
 - `/growth` Organizational Growth Simulator
-- `/mastery` Entrepreneurial Mastery Center map: 4 levels, 20 pillars, 100 lessons with actions (the boardroom stories are the first fifty)
+- `/mastery` Entrepreneurial Mastery Center map: 4 levels, 20 pillars, 100 lessons with actions (pillars 6 to 15 are open as Academy lessons 51 to 100)
 
 The simulator’s default scenario is 5 people, 2 new members per active builder, 40% active, 90% monthly retention, 12 months. It lands on 42, 349, and 2,913. That illustration is not a forecast and not an earnings claim.
 
 # Activation Academy
 
-A lesson library for [No Time to Waste](https://notimetowastepodcast.com). The entrance is **100 Ways to Recognize Your Next**. The first fifty lessons are the foundation of a hundred-lesson curriculum.
+A lesson library for [No Time to Waste](https://notimetowastepodcast.com). The entrance is **100 Ways to Recognize Your Next**. The Academy now holds one hundred lessons. The first fifty are story clips. Lessons 51 to 100 each feature a named voice and a source talk, and play an excerpt once its cut is added to `src/lib/cuts.ts`.
 
 Each lesson asks for one recorded action before the next lesson opens. Progress stays in the browser.
 
