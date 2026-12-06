@@ -1,0 +1,720 @@
+{
+  "family": {
+    "what_the_buyer_needs": "Someone who says they cannot afford it needs the tight month treated as real, a question about what the money is protecting, and a smallest honest option they can refuse without shame.",
+    "elim_playbook": {
+      "empathize": "Thank them for trusting you with a tight budget. Do not minimize the squeeze, and do not reach for a discount in the first sentence.",
+      "locate": "Ask whether the worry is the payment itself, or what happens if something unexpected lands on top of an already thin month.",
+      "illuminate": "A smaller version might ease one worry without adding a stressful bill. If even that does not fit, pausing is the right call. Never imply the purchase will earn its way back.",
+      "move_forward": "Offer to price the smallest honest option, and say there are no hard feelings if the answer is still no."
+    },
+    "coach_tip": "If they trusted you with a tight month, lower your voice. The smallest option is a question, not a close.",
+    "avoid": [
+      "Discounting before you understand the month they are actually living",
+      "Shaming the budget or comparing them with people who 'find a way'",
+      "Claiming the purchase will pay for itself or produce income"
+    ]
+  },
+  "objections": [
+    {
+      "seed": true,
+      "industries": [
+        "insurance"
+      ],
+      "difficulty": 2,
+      "objection": "We're living paycheck to paycheck right now.",
+      "hidden_concern": "The month is already spoken for, and another bill feels like it could tip the household.",
+      "best_response": "I really appreciate you trusting me with that. When things are that tight, what worries you most, the monthly squeeze, or what happens if something unexpected comes up? If even a small policy would ease that second worry without squeezing you, it may be worth a look. If not, we pause, no hard feelings. Want me to price the smallest option, and you can tell me if it still does not fit?",
+      "elim_beats": [
+        "I really appreciate you trusting me with that.",
+        "When things are that tight, what worries you most, the monthly squeeze, or what happens if something unexpected comes up?",
+        "If even a small policy would ease that second worry without squeezing you, it may be worth a look. If not, we pause, no hard feelings.",
+        "Want me to price the smallest option, and you can tell me if it still does not fit?"
+      ],
+      "follow_up_question": "What does a normal month look like for your budget right now?",
+      "coach_tip": "Say the thank-you like you mean it, then wait. The month they describe is the real objection.",
+      "best_rationale": "It honors the trust, locates squeeze versus surprise, illuminates a small policy only if it does not add stress, and offers a pause as a real answer.",
+      "wrong": [
+        {
+          "trap": "discounts",
+          "text": "I can probably find a cheaper plan if money is the only issue, and I would rather shave the premium than see you go uncovered. Tell me what you can swing and I will try to land on that number today.",
+          "rationale": "It discounts before learning whether the squeeze or the surprise is the worry. The best answer prices the smallest option only after that question, and allows a pause."
+        },
+        {
+          "trap": "guilt_shame",
+          "text": "A lot of families live paycheck to paycheck and still make room for this, because the ones who do not are the ones who get wiped out. I would hate to see you be the household that waited.",
+          "rationale": "It shames a tight month and predicts disaster. The best answer treats the budget as real and offers a pause with no hard feelings."
+        },
+        {
+          "trap": "overpromises",
+          "text": "Even a small policy can save you more than it costs the first time you use it, so it basically pays for itself. People in your spot tell me they do not know how they managed before.",
+          "rationale": "It claims the policy will pay for itself. The best answer refuses that story and lets the smallest option fail the budget test."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "travel"
+      ],
+      "difficulty": 1,
+      "objection": "We can't afford a trip like that this year.",
+      "hidden_concern": "The year feels closed financially, and they may still want the trip in a smaller form.",
+      "best_response": "Then this year should not be forced into a trip that does not fit. Is it the whole idea of going, or the way this version is priced? A year you cannot afford a big trip can still hold a smaller one, and it can also be a year you simply do not go. Both are respectable. Want me to sketch a version that stays inside the year you are having, or should we leave it for later?",
+      "elim_beats": [
+        "Then this year should not be forced into a trip that does not fit.",
+        "Is it the whole idea of going, or the way this version is priced?",
+        "A year you cannot afford a big trip can still hold a smaller one, and it can also be a year you simply do not go. Both are respectable.",
+        "Want me to sketch a version that stays inside the year you are having, or should we leave it for later?"
+      ],
+      "follow_up_question": "What would a trip have to cost to feel possible this year?",
+      "coach_tip": "Do not rescue the big trip. Ask if any trip fits the year.",
+      "best_rationale": "It accepts the year, locates the idea versus the version, illuminates that staying home is respectable, and offers a smaller sketch they can decline.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "This year is the year the dates work, and next year the same trip will not be this price. I would hate for a budget season to be the reason you miss it, so let us at least hold it.",
+          "rationale": "It turns a tight year into a deadline. The best answer lets the year say no and only sketches a smaller trip if they want one."
+        },
+        {
+          "trap": "discounts",
+          "text": "What if I trimmed the hotels and the tours until it fits? I can usually get a trip like this down far enough that a tight year can still say yes.",
+          "rationale": "It starts cutting before asking whether they want to go at all this year. The best answer separates the idea from the version."
+        },
+        {
+          "trap": "guilt_shame",
+          "text": "You work hard. You deserve to go, and people who wait for a perfect year never take the trip. I would not let a tight season talk you out of it.",
+          "rationale": "It shames the decision to wait. The best answer calls a year at home respectable."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "home"
+      ],
+      "difficulty": 1,
+      "objection": "We don't have that kind of money set aside.",
+      "hidden_concern": "They pay from savings, not from a monthly plan, and the cash is not sitting there.",
+      "best_response": "If the money is not set aside, we should not pretend it is. Are you hoping to pay from savings, or would a scheduled payment even be on the table? A job that only works if you drain savings can be the wrong job this month, even if the work is good. I can show you what a deposit and a later balance would look like, and what waiting until the savings exist would look like. You can pick neither.",
+      "elim_beats": [
+        "If the money is not set aside, we should not pretend it is.",
+        "Are you hoping to pay from savings, or would a scheduled payment even be on the table?",
+        "A job that only works if you drain savings can be the wrong job this month, even if the work is good.",
+        "I can show you what a deposit and a later balance would look like, and what waiting until the savings exist would look like. You can pick neither."
+      ],
+      "follow_up_question": "How do you usually pay for a repair this size?",
+      "coach_tip": "Ask how they pay before you offer terms. Savings and monthly are different fears.",
+      "best_rationale": "It respects the missing savings, locates savings versus a schedule, illuminates the risk of draining cash, and offers two pictures they can both refuse.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "Repairs do not wait for savings accounts. If you leave this, the repair gets more expensive, so I would get it on the calendar while the price is the one I quoted.",
+          "rationale": "It uses a worsening-repair threat. The best answer shows a deposit picture and a wait picture, including neither."
+        },
+        {
+          "trap": "ignores",
+          "text": "Most people do not have it sitting in cash. Let me show you the full project and we can talk about how to get there after you see the finish.",
+          "rationale": "It skips the money and returns to the project. The best answer stays with how they pay."
+        },
+        {
+          "trap": "discounts",
+          "text": "I can reduce the deposit so you do not have to have the whole amount set aside. A lot of households start that way and catch up.",
+          "rationale": "It cuts the deposit before asking whether a payment is even welcome. The best answer asks how they usually pay."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "auto"
+      ],
+      "difficulty": 1,
+      "objection": "The payment would squeeze us.",
+      "hidden_concern": "The monthly number collides with a budget that already feels full.",
+      "best_response": "A payment that squeezes is a bad payment, even if the car is right. What does squeeze mean in your month, a bill you could technically pay, or a bill that would make the rest of the month tense? The goal is a car you can live with on an ordinary Tuesday, not a car you survive. I can price a lower payment and tell you what changes to get there. If that version is not worth it, we stop.",
+      "elim_beats": [
+        "A payment that squeezes is a bad payment, even if the car is right.",
+        "What does squeeze mean in your month, a bill you could technically pay, or a bill that would make the rest of the month tense?",
+        "The goal is a car you can live with on an ordinary Tuesday, not a car you survive.",
+        "I can price a lower payment and tell you what changes to get there. If that version is not worth it, we stop."
+      ],
+      "follow_up_question": "What monthly number would feel calm, not just possible?",
+      "coach_tip": "Use their word, squeeze. Then ask what a calm month looks like.",
+      "best_rationale": "It agrees a squeeze is a bad deal, locates technical versus tense, illuminates an ordinary Tuesday, and offers a lower payment they can reject.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "A little squeeze at the start is normal, and once you settle in you will not notice the payment. I would take the car while this payment is still available.",
+          "rationale": "It normalizes a tense month and adds urgency. The best answer asks what a calm number is and allows a stop."
+        },
+        {
+          "trap": "generic",
+          "text": "We can find a payment that works. People say it will squeeze and then they adjust once the thing is in the house and the bill is just another bill. Let me show you some options before you decide the month cannot hold it. Most households find the room after they see a number that is close.",
+          "rationale": "It brushes the squeeze off and asks nothing specific. The best answer asks what squeeze means in their month."
+        },
+        {
+          "trap": "overpromises",
+          "text": "I can get you a payment that will not affect the rest of your bills. You will have the car and the same month you have now.",
+          "rationale": "It promises a payment with no tradeoff. The best answer says what changes to reach a lower payment."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "network"
+      ],
+      "difficulty": 1,
+      "objection": "I can't afford to start a business right now.",
+      "hidden_concern": "Starting sounds like a pile of costs, and they may be protecting rent and groceries.",
+      "best_response": "If the month cannot hold a new cost, you should not start. What would starting actually take from the month you are in, the kit, the time, or both? A business that only works if you spend money you need for the household is not a business to start. Nothing here is an income promise that fixes that. I can tell you the real first cost and nothing else. If that number does not fit, do not start.",
+      "elim_beats": [
+        "If the month cannot hold a new cost, you should not start.",
+        "What would starting actually take from the month you are in, the kit, the time, or both?",
+        "A business that only works if you spend money you need for the household is not a business to start. Nothing here is an income promise that fixes that.",
+        "I can tell you the real first cost and nothing else. If that number does not fit, do not start."
+      ],
+      "follow_up_question": "What bill already worries you before you add anything new?",
+      "coach_tip": "Agree they should not start. Then ask what the first cost really is, and do not mention earnings.",
+      "best_rationale": "It agrees the month comes first, locates kit versus time, refuses an income fix, and offers only the real first cost with a no.",
+      "wrong": [
+        {
+          "trap": "overpromises",
+          "text": "People start on a tight month all the time and the business pays them back. If you wait until you can afford it, you will wait forever, and the income is what makes the month easier.",
+          "rationale": "It promises the business will pay them back. The best answer says the household bill comes first and there is no income promise."
+        },
+        {
+          "trap": "guilt_shame",
+          "text": "The people who say they cannot afford to start are often the ones who most need a change. I would not let fear of the first cost make the decision.",
+          "rationale": "It shames the caution. The best answer says a month that cannot hold the cost should not start."
+        },
+        {
+          "trap": "pressure",
+          "text": "The starter price is lower this month than it will be, so waiting until you feel ready actually costs more. I would begin while the number is friendly.",
+          "rationale": "It invents a price cliff. The best answer offers the real first cost and a clean no."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "general"
+      ],
+      "difficulty": 1,
+      "objection": "Money is tight until payday.",
+      "hidden_concern": "The constraint is this week, not necessarily the purchase itself.",
+      "best_response": "Then we should not put a decision on this side of payday. Is the tightness this week only, or is that how the month usually feels? A purchase that can wait until payday should wait. One that cannot wait needs a reason bigger than my calendar. I can hold the details and talk after payday, or we can look at a smaller step now. Neither is a commitment.",
+      "elim_beats": [
+        "Then we should not put a decision on this side of payday.",
+        "Is the tightness this week only, or is that how the month usually feels?",
+        "A purchase that can wait until payday should wait. One that cannot wait needs a reason bigger than my calendar.",
+        "I can hold the details and talk after payday, or we can look at a smaller step now. Neither is a commitment."
+      ],
+      "follow_up_question": "What day does the tightness actually ease?",
+      "coach_tip": "Move the conversation to the far side of payday unless they ask to stay.",
+      "best_rationale": "It respects the week, locates a one-time gap versus a usual month, illuminates that waiting is legitimate, and offers two non-binding next steps.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "Payday is close enough that we should just finish this now and you will feel better when the check lands. Waiting a few days is how quotes go stale.",
+          "rationale": "It pulls the decision in front of payday. The best answer moves the talk until after they are paid."
+        },
+        {
+          "trap": "discounts",
+          "text": "If payday is the issue, I can take a little off so it hurts less this week. I would rather adjust the price than lose the timing you already have. A small cut now is easier than waiting a whole pay cycle and starting the conversation over. Tell me if a little off gets us to today.",
+          "rationale": "It discounts a timing problem. The best answer asks whether the tightness is this week or the usual month."
+        },
+        {
+          "trap": "ignores",
+          "text": "Payday comes around. Let me keep showing you the options so you are ready the moment the money is there, instead of pausing the whole search. The right one has a habit of disappearing between checks. Stay with the choices and we will move the day the deposit clears.",
+          "rationale": "It keeps pitching through the constraint. The best answer offers to hold the details."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "realestate"
+      ],
+      "difficulty": 1,
+      "objection": "We can't afford to sell and buy at the same time.",
+      "hidden_concern": "The overlap of two housing payments, or the cash to move, feels impossible.",
+      "best_response": "Carrying two houses, even for a month, is a real strain. Is the fear the overlap of payments, the cash to move, or both? A move that only works if you float two mortgages is a move to design carefully or not do yet. I can outline a sale-first path and a buy-first path, including the one where you stay put. You should see the ugly month before you pick.",
+      "elim_beats": [
+        "Carrying two houses, even for a month, is a real strain.",
+        "Is the fear the overlap of payments, the cash to move, or both?",
+        "A move that only works if you float two mortgages is a move to design carefully or not do yet.",
+        "I can outline a sale-first path and a buy-first path, including the one where you stay put. You should see the ugly month before you pick."
+      ],
+      "follow_up_question": "How many months of overlap would feel survivable, if any?",
+      "coach_tip": "Name the ugly month out loud. Do not smooth it into a slogan about equity.",
+      "best_rationale": "It respects the overlap, locates payments versus moving cash, illuminates that floating two houses may mean not moving, and shows paths including staying.",
+      "wrong": [
+        {
+          "trap": "overpromises",
+          "text": "Your equity will cover the overlap, so you will not really feel two payments. Sellers in your spot are usually surprised by how easy the bridge is.",
+          "rationale": "It promises the equity will erase the strain. The best answer shows the ugly month, including staying put."
+        },
+        {
+          "trap": "pressure",
+          "text": "The market will not wait while you save for a cleaner overlap. I would list now and solve the bridge as we go, before prices move away from you.",
+          "rationale": "It rushes the list date. The best answer asks how many months of overlap they could survive."
+        },
+        {
+          "trap": "generic",
+          "text": "People do this all the time. There are ways to make the money work, so do not let the overlap of the old bill and the new one scare you off. The overlap is a month or two, and then the old one is gone. I would not let a short double payment talk you out of the thing you already want.",
+          "rationale": "It offers reassurance with no question. The best answer asks whether the fear is payments, cash, or both."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "insurance"
+      ],
+      "difficulty": 1,
+      "objection": "I can barely cover the bills I already have.",
+      "hidden_concern": "Adding anything feels irresponsible because the current bills already scare them.",
+      "best_response": "If the bills you have are already heavy, another one needs a very good reason. Which bill worries you most when you look at the month? Insurance that adds stress to an already heavy month is the wrong buy, even if the coverage is good on paper. I can tell you the smallest premium in dollars, and you can say it does not belong on that list. That answer is allowed.",
+      "elim_beats": [
+        "If the bills you have are already heavy, another one needs a very good reason.",
+        "Which bill worries you most when you look at the month?",
+        "Insurance that adds stress to an already heavy month is the wrong buy, even if the coverage is good on paper.",
+        "I can tell you the smallest premium in dollars, and you can say it does not belong on that list. That answer is allowed."
+      ],
+      "follow_up_question": "Which bill do you protect first when the month gets tight?",
+      "coach_tip": "Ask which bill they protect. Do not compete with rent or food.",
+      "best_rationale": "It puts current bills first, locates the bill they protect, illuminates that added stress is a bad buy, and allows a no to the smallest premium.",
+      "wrong": [
+        {
+          "trap": "guilt_shame",
+          "text": "The bills you have will not help you if something serious happens, and people who say they are maxed out still find this money when they understand the risk. I would not leave you exposed.",
+          "rationale": "It shames the full list of bills. The best answer asks which bill they protect and allows the premium to lose."
+        },
+        {
+          "trap": "pressure",
+          "text": "Rates are not going to be kinder later, so the bill you add now is smaller than the bill you add after a scare. I would put at least something in place this week.",
+          "rationale": "It uses a future-rate threat. The best answer offers the smallest number and a clean refusal."
+        },
+        {
+          "trap": "ignores",
+          "text": "Let us not get stuck on the current bills. The plan design is what you will care about in a claim, so I want to show you the coverage.",
+          "rationale": "It leaves the bills they named. The best answer stays inside the month they already have."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "home"
+      ],
+      "difficulty": 2,
+      "objection": "We'll have to save up before we can do this.",
+      "hidden_concern": "They are not refusing the work. They are refusing the timing of the cash.",
+      "best_response": "Saving up is a solid plan if the work can wait. Is the saving about the whole project, or about not wanting a payment in the meantime? Some jobs can wait for savings. Some get worse while you save, and you should know which one this is without a scare tactic. I can tell you what waiting costs in plain repair terms, and what a staged version costs. Then you can still choose to save.",
+      "elim_beats": [
+        "Saving up is a solid plan if the work can wait.",
+        "Is the saving about the whole project, or about not wanting a payment in the meantime?",
+        "Some jobs can wait for savings. Some get worse while you save, and you should know which one this is without a scare tactic.",
+        "I can tell you what waiting costs in plain repair terms, and what a staged version costs. Then you can still choose to save."
+      ],
+      "follow_up_question": "How long were you thinking it would take to save for it?",
+      "coach_tip": "Bless the savings plan first. Facts about waiting come second, without a countdown.",
+      "best_rationale": "It respects saving, locates the whole project versus fear of payments, illuminates waiting without a scare, and still lets them choose to save.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "Every month you save is a month the problem gets more expensive. I would not wait on a savings plan when we could start a piece of it now.",
+          "rationale": "It turns saving into a mistake. The best answer says some jobs can wait and lets them keep the savings plan."
+        },
+        {
+          "trap": "discounts",
+          "text": "You may not need to save the whole amount. I can lower the starting price so you can begin before the savings account is full.",
+          "rationale": "It discounts to skip the saving they just chose. The best answer asks whether the saving is about the project or about avoiding a payment."
+        },
+        {
+          "trap": "incomplete",
+          "text": "Saving up is smart. Just do not wait so long that the repair gets bigger and the number you were saving toward is no longer the number. I have seen people do the responsible thing and still lose the window. Keep saving if you want, and let me show you what waiting has cost houses like yours.",
+          "rationale": "It is a decent caution with no question and no clear next step. The best answer asks how they want to save and still lets them do it."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "travel"
+      ],
+      "difficulty": 2,
+      "objection": "The kids' activities already eat the travel budget.",
+      "hidden_concern": "Travel is losing a priority fight with commitments they have already made for their children.",
+      "best_response": "Activities the kids are already in should not be casually bumped. Is the travel budget gone for the year, or is there a season when the activities quiet down? A trip that steals from a commitment you already love will feel expensive even if the price is fair. If you want, we can look at a window that does not touch the activities, or we can leave the year to the kids. Both are fine.",
+      "elim_beats": [
+        "Activities the kids are already in should not be casually bumped.",
+        "Is the travel budget gone for the year, or is there a season when the activities quiet down?",
+        "A trip that steals from a commitment you already love will feel expensive even if the price is fair.",
+        "If you want, we can look at a window that does not touch the activities, or we can leave the year to the kids. Both are fine."
+      ],
+      "follow_up_question": "Which activity would you refuse to disturb?",
+      "coach_tip": "Side with the activity they already chose. The trip has to fit around it, not the other way around.",
+      "best_rationale": "It protects the existing commitment, locates a dead year versus a quiet season, illuminates the cost of stealing from it, and offers a window or a pass.",
+      "wrong": [
+        {
+          "trap": "guilt_shame",
+          "text": "Kids remember trips more than another season of practice. I would not let a weekly activity spend the only budget that could become a memory.",
+          "rationale": "It shames the activities. The best answer asks which activity they refuse to disturb."
+        },
+        {
+          "trap": "argues",
+          "text": "There is always a little room if the trip matters. Families say the activities eat the budget and then they find it when the destination is right.",
+          "rationale": "It argues with their budget story. The best answer treats the activities as already chosen."
+        },
+        {
+          "trap": "pressure",
+          "text": "The school calendar only gives you a few windows, so if the activities win this year you may not get the dates again. I would grab the window.",
+          "rationale": "It pressures the school calendar. The best answer offers a quiet window or leaving the year alone."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "auto"
+      ],
+      "difficulty": 2,
+      "objection": "We'd have to skip other things to make this payment.",
+      "hidden_concern": "The payment has a visible cost in the rest of their life, and they can name what would be cut.",
+      "best_response": "If the payment means skipping something you care about, that belongs in the decision. What would you be skipping? A car that costs you the thing you just named may be the wrong car, even if the payment looks normal on paper. Tell me that thing and the payment you can make without skipping it. If no car here fits, I will say so.",
+      "elim_beats": [
+        "If the payment means skipping something you care about, that belongs in the decision.",
+        "What would you be skipping?",
+        "A car that costs you the thing you just named may be the wrong car, even if the payment looks normal on paper.",
+        "Tell me that thing and the payment you can make without skipping it. If no car here fits, I will say so."
+      ],
+      "follow_up_question": "What would you hate to give up for a car payment?",
+      "coach_tip": "Ask what they would skip, then stop talking. Their answer is the budget.",
+      "best_rationale": "It puts the skipped thing in the deal, locates what it is, illuminates that a normal-looking payment can still be wrong, and offers an honest no-fit.",
+      "wrong": [
+        {
+          "trap": "ignores",
+          "text": "Everyone shifts a few things for a car. Let me focus on the vehicle, because once you drive it the payment tends to feel worth the shuffle.",
+          "rationale": "It shrugs off the thing they would skip. The best answer asks what that thing is."
+        },
+        {
+          "trap": "guilt_shame",
+          "text": "You have to prioritize. If you keep saying yes to every small expense, you will never have the car, and that is a choice you might regret.",
+          "rationale": "It shames their other spending. The best answer treats the skipped thing as legitimate."
+        },
+        {
+          "trap": "overpromises",
+          "text": "I can structure this so you will not feel it in the rest of the month. The payment will sit there and the other things stay.",
+          "rationale": "It promises no tradeoff. The best answer asks for the payment that does not require a skip."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "general"
+      ],
+      "difficulty": 2,
+      "objection": "It's just not in the budget.",
+      "hidden_concern": "The phrase can mean a firm category, a feeling, or a number they have not said.",
+      "best_response": "A budget is there to protect you. I am not going to argue with the word. When you say it is not in the budget, is there a category for this at all, or is the number inside the category too high? If there is no category, the honest move may be to wait until there is one. If the category exists and this version blows it, we can look at a smaller fit. Which of those is it? I can work with either, including doing nothing.",
+      "elim_beats": [
+        "A budget is there to protect you. I am not going to argue with the word.",
+        "When you say it is not in the budget, is there a category for this at all, or is the number inside the category too high?",
+        "If there is no category, the honest move may be to wait until there is one. If the category exists and this version blows it, we can look at a smaller fit.",
+        "Which of those is it? I can work with either, including doing nothing."
+      ],
+      "follow_up_question": "Is this something the budget will ever have a line for?",
+      "coach_tip": "Do not treat 'not in the budget' as a negotiation opener. Ask whether the line exists.",
+      "best_rationale": "It respects the budget, locates a missing category versus a high number, illuminates waiting versus a smaller fit, and includes doing nothing.",
+      "wrong": [
+        {
+          "trap": "argues",
+          "text": "Budgets are choices, and this is one worth making room for. If you look at what you spend on smaller things, the money is usually there.",
+          "rationale": "It argues that their budget is fake. The best answer asks whether a line for this exists at all."
+        },
+        {
+          "trap": "discounts",
+          "text": "If I bring it inside the number you have, can we call it in the budget? I am willing to adjust so the category is not the problem.",
+          "rationale": "It tries to price its way into a category that may not exist. The best answer separates a missing line from a high number."
+        },
+        {
+          "trap": "generic",
+          "text": "I understand budgets. Let me show you the value and you can decide if it earns a place in the month. A lot of people think they cannot afford it until they see what they are actually getting for the payment. Give the value a fair look before you close the budget.",
+          "rationale": "It nods and returns to a pitch with no question. The best answer asks whether the line exists."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "network"
+      ],
+      "difficulty": 2,
+      "objection": "I don't have extra money to tie up in inventory.",
+      "hidden_concern": "Cash turned into product feels trapped, especially if they have seen people stuck with a garage full of it.",
+      "best_response": "Inventory you cannot afford to have sitting there is a real risk. Are you worried about the first order, or about being expected to keep buying? You should not hold product you would not be willing to own if you never sold it. And none of this is a promise that it will turn into income. I can show you the smallest order and whether you can start with samples instead. If both feel like tied-up cash, do not do it.",
+      "elim_beats": [
+        "Inventory you cannot afford to have sitting there is a real risk.",
+        "Are you worried about the first order, or about being expected to keep buying?",
+        "You should not hold product you would not be willing to own if you never sold it. And none of this is a promise that it will turn into income.",
+        "I can show you the smallest order and whether you can start with samples instead. If both feel like tied-up cash, do not do it."
+      ],
+      "follow_up_question": "What would happen to your month if the product sat for sixty days?",
+      "coach_tip": "Talk about product sitting unsold. Do not answer with a rank or a check.",
+      "best_rationale": "It names the stuck-cash risk, locates the first order versus ongoing buying, refuses an income promise, and offers a smallest order they can refuse.",
+      "wrong": [
+        {
+          "trap": "overpromises",
+          "text": "Inventory moves if you talk to people, so the money is not really tied up. Most new people are surprised how fast the first box turns back into cash.",
+          "rationale": "It promises the product will turn into cash. The best answer says they should be willing to own it even if it sits, and makes no income claim."
+        },
+        {
+          "trap": "pressure",
+          "text": "The smaller order is only available while you are enrolling, so waiting until you feel liquid means you miss the easy start. I would put in the minimum now.",
+          "rationale": "It pushes a minimum with a fake window. The best answer allows samples or a no."
+        },
+        {
+          "trap": "defensive",
+          "text": "We are not one of those companies that loads your garage and disappears. I wish people would stop assuming a starter inventory means a scam, because the careful ones use it. You can look at what other households keep on hand and judge us by that, not by a story you heard. I should not have to wear someone else's reputation.",
+          "rationale": "It defends the company instead of asking about a box that sits. The best answer asks what sixty days of product would do to the month."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "travel"
+      ],
+      "difficulty": 2,
+      "objection": "We can go, but not if we have to put it on a card.",
+      "hidden_concern": "The debt itself is the objection, not the desire for the trip.",
+      "best_response": "If the trip only works on a card, it may not be this trip. Is the rule no new card balance at all, or no balance you cannot clear quickly? A trip you pay off in resentment is an expensive trip, whatever the brochure says. I can price a version you could pay without a lingering balance, and I can also say this one should wait. Which do you want to see?",
+      "elim_beats": [
+        "If the trip only works on a card, it may not be this trip.",
+        "Is the rule no new card balance at all, or no balance you cannot clear quickly?",
+        "A trip you pay off in resentment is an expensive trip, whatever the brochure says.",
+        "I can price a version you could pay without a lingering balance, and I can also say this one should wait. Which do you want to see?"
+      ],
+      "follow_up_question": "What balance would you be unwilling to carry after the trip?",
+      "coach_tip": "Side with the no-card rule. Do not offer points or a payment trick around it.",
+      "best_rationale": "It respects the card rule, locates a hard no versus a short balance, illuminates resentment, and offers a pay-now version or a wait.",
+      "wrong": [
+        {
+          "trap": "ignores",
+          "text": "Almost everyone puts a trip on a card and pays it down. Let me show you the itinerary, and the payment is just how travel gets booked.",
+          "rationale": "It dismisses the rule. The best answer asks what balance they refuse to carry."
+        },
+        {
+          "trap": "pressure",
+          "text": "If you will not use a card, these dates will pass. I would rather you hold them with a card than lose the trip over a payment preference.",
+          "rationale": "It pressures them to break their rule. The best answer offers a version they can pay without a lingering balance, or a wait."
+        },
+        {
+          "trap": "discounts",
+          "text": "I can take enough off that you would only need the card for a short time. A lot of families do a small balance and clear it the next month.",
+          "rationale": "It bargains them onto a card. The best answer treats the card rule as the constraint."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "insurance"
+      ],
+      "difficulty": 2,
+      "objection": "Anything you add is money I don't have.",
+      "hidden_concern": "They hear every option as an add-on to a budget with no slack.",
+      "best_response": "Then I should not add a thing until we know there is slack. Is there any monthly amount that would not scare you, even twenty or thirty dollars, or is the answer truly zero? Zero is a complete answer. A tiny amount only helps if it would not make the month meaner. If zero is the truth, I will stop. If a very small number is possible, I will price only that and you can still say no.",
+      "elim_beats": [
+        "Then I should not add a thing until we know there is slack.",
+        "Is there any monthly amount that would not scare you, even twenty or thirty dollars, or is the answer truly zero?",
+        "Zero is a complete answer. A tiny amount only helps if it would not make the month meaner.",
+        "If zero is the truth, I will stop. If a very small number is possible, I will price only that and you can still say no."
+      ],
+      "follow_up_question": "What amount, if any, would not make the month worse?",
+      "coach_tip": "Ask if zero is the real number, and be willing to hear yes.",
+      "best_rationale": "It stops the adding, locates zero versus a tiny amount, illuminates that tiny is only useful if the month stays kind, and offers to stop.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "Zero coverage is the expensive choice, because one event costs more than years of a small premium. I would put something in place rather than stay at zero.",
+          "rationale": "It argues them out of zero with fear. The best answer treats zero as a complete answer."
+        },
+        {
+          "trap": "guilt_shame",
+          "text": "Saying you have nothing for this is how people stay stuck. Even a tight month can find a small number if it matters enough.",
+          "rationale": "It shames zero. The best answer asks whether any amount would not scare them and accepts no."
+        },
+        {
+          "trap": "generic",
+          "text": "We will find something that fits. Nobody has extra money, and we still get people covered every week on budgets that look like yours. The trick is picking the version that belongs in the month instead of the one you wish you could buy. Let me narrow it until the payment is boring.",
+          "rationale": "It claims a fit with no question. The best answer asks whether the number is zero."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "home"
+      ],
+      "difficulty": 3,
+      "objection": "If we do this, we won't make the mortgage comfortably.",
+      "hidden_concern": "The house payment is the non-negotiable, and this project is being judged against it.",
+      "best_response": "The mortgage comes first. I will not build a project that crowds it. When you say comfortably, what does the month look like after the mortgage is paid? A repair that makes the house payment feel unsafe is a repair to delay or shrink, even if the work is legitimate. I can price a version that leaves the mortgage feeling the way it does now, or I can tell you to wait. I will not guess which one you need.",
+      "elim_beats": [
+        "The mortgage comes first. I will not build a project that crowds it.",
+        "When you say comfortably, what does the month look like after the mortgage is paid?",
+        "A repair that makes the house payment feel unsafe is a repair to delay or shrink, even if the work is legitimate.",
+        "I can price a version that leaves the mortgage feeling the way it does now, or I can tell you to wait. I will not guess which one you need."
+      ],
+      "follow_up_question": "What has to stay easy after the mortgage is paid?",
+      "coach_tip": "Say the mortgage wins before you describe the project. Then ask what comfortable means.",
+      "best_rationale": "It puts the mortgage first, locates their picture of a comfortable month, illuminates delay or shrink, and offers a version or a wait.",
+      "wrong": [
+        {
+          "trap": "argues",
+          "text": "The mortgage is exactly why you should do the work. If the house slips, the payment gets harder, not easier. I would not trade a repair for a feeling of comfort.",
+          "rationale": "It argues with the mortgage priority. The best answer says the mortgage wins."
+        },
+        {
+          "trap": "overpromises",
+          "text": "This work protects the value, so it will not really threaten the mortgage. You will still be comfortable, and the house will be worth more.",
+          "rationale": "It promises comfort and value. The best answer prices a version that leaves the month alone or says to wait."
+        },
+        {
+          "trap": "pressure",
+          "text": "Waiting on a mortgage worry is how small repairs become expensive ones, and then the month is worse. I would start the essential piece now.",
+          "rationale": "It pushes the start with a fear of delay. The best answer asks what has to stay easy and allows a wait."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "travel"
+      ],
+      "difficulty": 3,
+      "objection": "We are helping our parents with bills. A trip would feel selfish.",
+      "hidden_concern": "The money is morally assigned to someone they love, and a trip feels like taking it back.",
+      "best_response": "Helping your parents is not a budget line I am going to compete with. Is the feeling that any trip is selfish right now, or that this size of trip is? A trip that violates a promise you made to yourself about your parents will not feel like a vacation. If a very small trip would still feel wrong, do not take it. If you want, we can name a future season that does not touch their bills.",
+      "elim_beats": [
+        "Helping your parents is not a budget line I am going to compete with.",
+        "Is the feeling that any trip is selfish right now, or that this size of trip is?",
+        "A trip that violates a promise you made to yourself about your parents will not feel like a vacation.",
+        "If a very small trip would still feel wrong, do not take it. If you want, we can name a future season that does not touch their bills."
+      ],
+      "follow_up_question": "What help have you promised them that you do not want to interrupt?",
+      "coach_tip": "Do not talk them into deserving a trip. Ask what promise the trip would break.",
+      "best_rationale": "It refuses to compete with the parents, locates any trip versus this size, illuminates a broken promise, and allows no trip or a later season.",
+      "wrong": [
+        {
+          "trap": "guilt_shame",
+          "text": "You cannot pour everything into your parents and never take a break. People who never travel burn out, and that does not help the people they are supporting.",
+          "rationale": "It shames the care. The best answer asks what help they refuse to interrupt."
+        },
+        {
+          "trap": "ignores",
+          "text": "You can help them and still travel. Let me show you a trip that is reasonable, and you will see it does not have to be either-or.",
+          "rationale": "It skips the moral weight. The best answer lets a trip be the wrong choice."
+        },
+        {
+          "trap": "pressure",
+          "text": "Your parents would want you to go, and these dates will not wait while you sort the guilt. I would book a modest version and keep helping them.",
+          "rationale": "It invents the parents' wishes and a deadline. The best answer offers a later season or no trip."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "auto"
+      ],
+      "difficulty": 3,
+      "objection": "We just took a pay cut. This is the wrong month to add a payment.",
+      "hidden_concern": "The income drop is fresh, and any new payment feels like denying reality.",
+      "best_response": "A pay cut changes the math. This may truly be the wrong month. Is the cut temporary, or is this the income you need to plan around now? A car payment built on the old paycheck is how people end up scared of the mailbox. If you want, I will only show numbers that fit the new pay, and I will also tell you if the honest answer is to keep the car you have.",
+      "elim_beats": [
+        "A pay cut changes the math. This may truly be the wrong month.",
+        "Is the cut temporary, or is this the income you need to plan around now?",
+        "A car payment built on the old paycheck is how people end up scared of the mailbox.",
+        "If you want, I will only show numbers that fit the new pay, and I will also tell you if the honest answer is to keep the car you have."
+      ],
+      "follow_up_question": "What did the paycheck used to cover that it does not cover now?",
+      "coach_tip": "Do not rush past the pay cut to 'when things stabilize.' Ask if the new number is the real number.",
+      "best_rationale": "It accepts the wrong month, locates temporary versus new normal, illuminates a payment on the old paycheck, and includes keeping the current car.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "Pay cuts are when people need a reliable car most, and waiting can mean the car you have fails at the worst time. I would lock a modest payment now.",
+          "rationale": "It uses the pay cut as a reason to buy. The best answer includes keeping the car they have."
+        },
+        {
+          "trap": "generic",
+          "text": "We can work with a tighter paycheck. Let me show you payments that are built for situations like yours, where the new check has to cover more than the old one did. I would rather shape the bill to the paycheck than tell you to wait for a raise that may not come. Look at the tighter options before you decide it is impossible.",
+          "rationale": "It offers generic reassurance and no question about whether the cut is the new normal. The best answer asks that."
+        },
+        {
+          "trap": "overpromises",
+          "text": "I will put you in a payment you will not feel, even on the new check. You will have room and a better car, and the bill will sit under what you think you can spare. I do this for people in the exact squeeze you are describing. Trust me to land the number, and you will not be watching the account.",
+          "rationale": "It promises an unfelt payment. The best answer only shows numbers that fit and may say to keep the old car."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "general"
+      ],
+      "difficulty": 3,
+      "objection": "Don't show me anything I can't pay cash for.",
+      "hidden_concern": "Debt is a hard line, not a negotiating position, and they want the conversation to obey it.",
+      "best_response": "Cash is a clean rule. I can work inside it. Is the cash already set aside, or is it a rule about how you are willing to buy? A cash rule protects you from a payment you would resent. I should not 'get creative' around it. Show me the cash number, if you want to, and I will only talk about what fits. If nothing fits, we are done.",
+      "elim_beats": [
+        "Cash is a clean rule. I can work inside it.",
+        "Is the cash already set aside, or is it a rule about how you are willing to buy?",
+        "A cash rule protects you from a payment you would resent. I should not 'get creative' around it.",
+        "Show me the cash number, if you want to, and I will only talk about what fits. If nothing fits, we are done."
+      ],
+      "follow_up_question": "What made cash the rule for you?",
+      "coach_tip": "Obey the cash rule in the first sentence. Curiosity about why can wait until they feel you will not route around it.",
+      "best_rationale": "It accepts the rule, locates saved cash versus a principle, illuminates the resentment a workaround would create, and stops if nothing fits.",
+      "wrong": [
+        {
+          "trap": "argues",
+          "text": "Cash is not always the smartest way to buy. You can keep your cash and use a payment that costs less than you think, and most people who insist on cash change their mind.",
+          "rationale": "It argues with the rule. The best answer says it will not get creative around it."
+        },
+        {
+          "trap": "discounts",
+          "text": "If I bring the price down to what you can pay cash, will you do it today? I can try to land on a cash number so the budget conversation is over. I would rather cut the price than send you home to think about a payment. Tell me the cash you actually have and I will see if I can meet it this afternoon.",
+          "rationale": "It turns the rule into a same-day haggle. The best answer asks whether the cash is saved or a principle, and allows being done."
+        },
+        {
+          "trap": "pressure",
+          "text": "Cash buyers miss good options while they wait to save the full amount. I would at least see the financed picture before you lock the rule.",
+          "rationale": "It pushes them off the rule. The best answer only discusses what fits in cash."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "realestate"
+      ],
+      "difficulty": 3,
+      "objection": "The down payment would wipe out our savings.",
+      "hidden_concern": "They can picture the house and also picture an empty emergency fund, and the empty fund is winning.",
+      "best_response": "An empty savings account is a high price for a house, even a house you love. After the down payment, what would you have left for a bad month? A house that leaves you scared of a broken furnace is a house to approach more slowly, or not yet. I can show a price that leaves a cushion, and I can say this one cleans you out. You should see both before you fall in love with a kitchen.",
+      "elim_beats": [
+        "An empty savings account is a high price for a house, even a house you love.",
+        "After the down payment, what would you have left for a bad month?",
+        "A house that leaves you scared of a broken furnace is a house to approach more slowly, or not yet.",
+        "I can show a price that leaves a cushion, and I can say this one cleans you out. You should see both before you fall in love with a kitchen."
+      ],
+      "follow_up_question": "How many months of expenses do you want left after you buy?",
+      "coach_tip": "Talk about the bad month, not the dream kitchen. Ask how many months they want left.",
+      "best_rationale": "It sides with the savings, locates the leftover bad-month fund, illuminates a house that creates fear, and shows a cushion price plus the wipeout price.",
+      "wrong": [
+        {
+          "trap": "overpromises",
+          "text": "The house will build the savings back, and owners are almost always glad they stretched on the down payment. Your equity replaces the cash.",
+          "rationale": "It promises the house will rebuild the fund. The best answer asks how many months they want left and shows the wipeout honestly."
+        },
+        {
+          "trap": "pressure",
+          "text": "If you wait to keep a fat savings account, the house you want will be gone. I would move while this one is available and rebuild the cash after closing.",
+          "rationale": "It pressures them to empty the account. The best answer treats an empty fund as a reason to slow down."
+        },
+        {
+          "trap": "guilt_shame",
+          "text": "Everyone who buys stretches savings. If you require a full cushion you may never buy, and that caution can become the thing you regret.",
+          "rationale": "It shames the cushion. The best answer asks how many months they want left and lets that number rule."
+        }
+      ]
+    }
+  ]
+}

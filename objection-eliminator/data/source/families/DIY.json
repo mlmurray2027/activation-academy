@@ -1,0 +1,720 @@
+{
+  "family": {
+    "what_the_buyer_needs": "A buyer who thinks they can do it themselves or cheaper online needs an honest comparison of the whole job, a clear picture of what a person adds, and full freedom to take the better deal.",
+    "elim_playbook": {
+      "empathize": "Agree that comparing, researching and doing it yourself are smart, legitimate moves. Say out loud that if it is truly the same, the cheaper choice wins.",
+      "locate": "Find out what the buyer is really weighing: price, control, speed, or distrust of a middleman. Ask something like, \"What would you need to see to feel you are comparing the same thing?\"",
+      "illuminate": "Shift the comparison from the sticker price to the whole outcome: what is included, what happens when plans change or something breaks, and who picks up the phone. Never claim the buyer cannot manage alone.",
+      "move_forward": "Offer to compare side by side, review their plan, or answer one question, and make it easy to walk away. A buyer who is free to leave is far more likely to stay and listen."
+    },
+    "coach_tip": "Give permission to take the better deal before you say anything else. When the buyer stops bracing for a pitch, they will compare details with you honestly instead of defending the price they found.",
+    "avoid": [
+      "Attacking booking sites, websites or other sellers instead of helping the buyer compare the whole picture",
+      "Cutting your price or fee before you know what the buyer is actually comparing",
+      "Making the buyer feel foolish or disloyal for researching or choosing to do it themselves"
+    ]
+  },
+  "objections": [
+    {
+      "seed": true,
+      "industries": [
+        "travel"
+      ],
+      "difficulty": 2,
+      "objection": "I found the same hotel cheaper on a booking site.",
+      "hidden_concern": "They assume the rooms are identical and price is the only difference, and may not see what the cheaper rate gives up.",
+      "best_response": "Thanks for showing me, and if it's truly the same, take the better price. Let's just check a couple of things first, like the room type, whether it's refundable, and whether breakfast or resort fees are included. Cheaper rates sometimes trade flexibility for price, which is fine if you're sure of your dates. If it all matches, book it. If not, you'll know what you're paying for.",
+      "elim_beats": [
+        "Thanks for showing me, and if it's truly the same, take the better price.",
+        "Let's just check a couple of things first, like the room type, whether it's refundable, and whether breakfast or resort fees are included.",
+        "Cheaper rates sometimes trade flexibility for price, which is fine if you're sure of your dates.",
+        "If it all matches, book it. If not, you'll know what you're paying for."
+      ],
+      "follow_up_question": "How sure are you about your dates on this trip?",
+      "coach_tip": "Say the first sentence like you mean it. Giving permission to take the better price is what makes the buyer willing to compare the details with you.",
+      "best_rationale": "It welcomes the comparison, locates the details behind the price, illuminates the trade of flexibility for price, and ends with a no-pressure choice either way.",
+      "wrong": [
+        {
+          "trap": "argues",
+          "text": "Those booking sites always add fees at checkout. I promise the final price won't be what you're seeing on that screen.",
+          "rationale": "It challenges what the buyer found without checking it. If the price is real, they lose trust in you. The best answer compares room type, refund terms and fees together."
+        },
+        {
+          "trap": "discounts",
+          "text": "Send me the link and I'll match it. I'd hate to lose you over a few dollars.",
+          "rationale": "It cuts price before learning whether the two offers are even the same. The best answer checks room type, refund terms and fees first, so any price talk is grounded in facts."
+        },
+        {
+          "trap": "over_explains",
+          "text": "Well, online travel sites are often reselling rooms through a third party, so when something goes wrong, you may have to deal with the site, then the hotel, and each points at the other. Rates can also be non-refundable, rooms get assigned at check-in, and resort fees get added later. We book direct with the property and add our amenities, so it's usually closer than it looks.",
+          "rationale": "It buries one question under a lecture. The buyer hears a sales pitch, not a comparison. The best answer picks three checks and lets the buyer discover the differences."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "travel"
+      ],
+      "difficulty": 1,
+      "objection": "It's just a flight and a hotel. I can book that myself in ten minutes.",
+      "hidden_concern": "They see a simple purchase and haven't thought about what happens if a flight changes, a room isn't ready, or plans shift.",
+      "best_response": "You're right, a simple flight and hotel is something plenty of people book on their own. Is anything about this trip a little tricky, like a tight connection, a big group, or a date that might move? I only ask because booking is the easy part, and the hard part is what happens when a flight changes and someone has to sort it out. If your trip is as simple as it sounds, go ahead and book it. If you'd like a second pair of eyes first, I'm glad to look over your plan for five minutes, no obligation.",
+      "elim_beats": [
+        "You're right, a simple flight and hotel is something plenty of people book on their own.",
+        "Is anything about this trip a little tricky, like a tight connection, a big group, or a date that might move?",
+        "I only ask because booking is the easy part, and the hard part is what happens when a flight changes and someone has to sort it out.",
+        "If your trip is as simple as it sounds, go ahead and book it. If you'd like a second pair of eyes first, I'm glad to look over your plan for five minutes, no obligation."
+      ],
+      "follow_up_question": "If a flight got canceled halfway through the trip, who would you want handling it?",
+      "coach_tip": "Keep your voice light on the first line. Then ask about tricky parts and listen closely, because a mention of a group or a date that might move is the real opening.",
+      "best_rationale": "It agrees without arguing, locates any tricky parts of the trip, illuminates the gap between booking and fixing, and offers a no-obligation look with a clear exit.",
+      "wrong": [
+        {
+          "trap": "generic",
+          "text": "I hear that a lot, but we really do offer a better experience than booking on your own.",
+          "rationale": "It is a canned claim with no question about the buyer's trip. The buyer learns nothing about why help would matter to them. The best answer asks what could make this trip tricky."
+        },
+        {
+          "trap": "ignores",
+          "text": "Sure thing! While you're here, let me show you a couple of packages we have for that destination.",
+          "rationale": "It skips past the concern and goes straight back to pitching. The buyer feels unheard. The best answer deals with the do-it-myself point first and offers a small next step."
+        },
+        {
+          "trap": "guilt_shame",
+          "text": "Sure, save your money. People who go it alone usually end up calling me when it all falls apart.",
+          "rationale": "It makes the buyer feel naive for trying and predicts failure. That breeds resentment. The best answer respects the choice and names the real risk calmly."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "insurance"
+      ],
+      "difficulty": 1,
+      "objection": "I'll just get quotes on a comparison site and pick the cheapest.",
+      "hidden_concern": "They assume coverage is interchangeable and the lowest premium wins, without seeing that limits, exclusions and claims service sit underneath.",
+      "best_response": "That's smart homework, and comparing prices is fair. When you line the quotes up, what will you be comparing besides the monthly price? Two policies can cost the same and cover very different things, and you usually find out which is which on the worst day. Run your quotes, and if you'd like, bring me the top two and I'll walk through the differences with you, no obligation.",
+      "elim_beats": [
+        "That's smart homework, and comparing prices is fair.",
+        "When you line the quotes up, what will you be comparing besides the monthly price?",
+        "Two policies can cost the same and cover very different things, and you usually find out which is which on the worst day.",
+        "Run your quotes, and if you'd like, bring me the top two and I'll walk through the differences with you, no obligation."
+      ],
+      "follow_up_question": "Besides price, what's one thing you'd want your policy to do when you actually file a claim?",
+      "coach_tip": "Ask the comparison question with real curiosity, then wait. If the buyer only names price, that tells you where to guide gently, not where to argue.",
+      "best_rationale": "It validates the research, locates what the buyer will compare, illuminates the hidden gap in coverage, and offers a free second look as a low-pressure step.",
+      "wrong": [
+        {
+          "trap": "defensive",
+          "text": "I've been doing this for [years in business] years, and honestly I take it personally when someone trusts a website over a licensed agent.",
+          "rationale": "It makes the conversation about the seller's pride instead of the buyer's goal. The best answer stays curious about what the buyer is comparing."
+        },
+        {
+          "trap": "incomplete",
+          "text": "Good idea. Just keep an eye on the coverage limits and deductibles when you compare.",
+          "rationale": "A decent tip, but it skips Locate, because it asks no question, and skips Move forward, because it offers no next step. The buyer gets advice and nothing else."
+        },
+        {
+          "trap": "pressure",
+          "text": "Rates move around, so the quote you like today might not be there next week. I'd decide soon.",
+          "rationale": "It adds a vague deadline to push a decision. The buyer feels cornered and trust drops. The best answer helps them compare and leaves the choice to them."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "home"
+      ],
+      "difficulty": 1,
+      "objection": "I watched a couple of videos. Replacing a water heater doesn't look that hard.",
+      "hidden_concern": "They are confident from what they watched and haven't weighed the permit, gas, safety and warranty risks against the labor savings.",
+      "best_response": "Those videos make it look easy, and plenty of handy people do take on jobs like this. Which part feels solid to you and which part feels uncertain, the lifting, the gas or water connections, or the permit and inspection? The labor is usually the smaller part of the cost, and the expensive part is one mistake behind a wall or a missed inspection. If you'd like, I'll walk you through what the job involves so you can decide with the full picture. Doing it yourself is a fine choice.",
+      "elim_beats": [
+        "Those videos make it look easy, and plenty of handy people do take on jobs like this.",
+        "Which part feels solid to you and which part feels uncertain, the lifting, the gas or water connections, or the permit and inspection?",
+        "The labor is usually the smaller part of the cost, and the expensive part is one mistake behind a wall or a missed inspection.",
+        "If you'd like, I'll walk you through what the job involves so you can decide with the full picture. Doing it yourself is a fine choice."
+      ],
+      "follow_up_question": "If something leaked a month from now, how would you want to handle the repair?",
+      "coach_tip": "Let the buyer say which part feels uncertain, and use their own words in your next sentence. Their uncertainty is a better reason than anything you could tell them.",
+      "best_rationale": "It respects the buyer's skill, locates the uncertain parts, illuminates the risk behind the labor savings, and offers a walk-through without pressure.",
+      "wrong": [
+        {
+          "trap": "overpromises",
+          "text": "If we handle it, nothing will ever go wrong with it. I guarantee it'll last twenty years.",
+          "rationale": "Nobody can guarantee that, and the buyer knows it. The best answer discusses the real risks of the job and offers information, not a sweeping promise."
+        },
+        {
+          "trap": "accepts_stall",
+          "text": "Sounds like you've got it handled. Give me a call if you change your mind.",
+          "rationale": "It accepts the claim at face value and leaves any hesitation unspoken. The best answer asks which parts feel uncertain and offers help the buyer can use."
+        },
+        {
+          "trap": "argues",
+          "text": "Videos leave out all the hard parts. Honestly, most people who try this end up calling a pro anyway.",
+          "rationale": "It challenges the buyer's confidence and generalizes about other people. The buyer defends their plan. The best answer asks which part feels shakiest."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "home"
+      ],
+      "difficulty": 1,
+      "objection": "The home center sells the same windows for less than your quote.",
+      "hidden_concern": "They compare a product price to a full installed job and may not have counted measuring, installation, haul-away and warranty.",
+      "best_response": "Good catch, and I'd want to know that too. Is that price for the window alone, or does it include measuring, installation, and hauling away the old ones? Sometimes the product is the same and the job around it is not, so it helps to compare the whole thing from start to finish. Bring me their quote and I'll go through both with you line by line. If theirs covers everything for less, you should take it.",
+      "elim_beats": [
+        "Good catch, and I'd want to know that too.",
+        "Is that price for the window alone, or does it include measuring, installation, and hauling away the old ones?",
+        "Sometimes the product is the same and the job around it is not, so it helps to compare the whole thing from start to finish.",
+        "Bring me their quote and I'll go through both with you line by line. If theirs covers everything for less, you should take it."
+      ],
+      "follow_up_question": "Who would handle it if a window didn't fit when it arrived?",
+      "coach_tip": "Treat the other quote as a gift. Asking to read it line by line shows you have nothing to hide, and it shows the buyer how to compare.",
+      "best_rationale": "It thanks the buyer, locates what the cheaper price covers, illuminates product versus whole job, and invites a side-by-side comparison with no pressure.",
+      "wrong": [
+        {
+          "trap": "over_explains",
+          "text": "Well, our windows use a better double-pane glass with a low-E coating and argon fill, the frames are a different grade of vinyl, we use our own trained installers instead of subcontractors, the warranty is transferable, and we handle disposal and permits. A big-box window usually has thinner frames and the installation is farmed out, so you can't compare them directly.",
+          "rationale": "It piles on features and assumes the other windows are worse without checking. The buyer tunes out. The best answer asks one question and compares the actual quotes."
+        },
+        {
+          "trap": "guilt_shame",
+          "text": "Honestly, it hurts a little when customers use our measurements and then go buy somewhere else.",
+          "rationale": "It makes the buyer feel guilty for shopping around. That kills goodwill. The best answer welcomes the comparison and focuses on what each quote includes."
+        },
+        {
+          "trap": "discounts",
+          "text": "I can take ten percent off right now to match it. Let's not lose the job over that.",
+          "rationale": "It drops price before knowing what the other quote covers. The buyer may learn your price was soft. The best answer finds out what is included first."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "network"
+      ],
+      "difficulty": 1,
+      "objection": "I can get something just like this on Amazon for half the price.",
+      "hidden_concern": "They see a commodity and may not have compared ingredients, size or quality, and price may truly be the main issue.",
+      "best_response": "Fair enough, and Amazon is a good place to compare. When you look at them side by side, what makes them seem the same to you, the ingredients, the size, or what you want it to do? If they're truly the same, the cheaper one wins and I'd tell you the same. If they're not, you'll want to know the difference before you buy. Want to read the two labels together right now? If it's the same, buy it there, and I'm still happy to answer any questions.",
+      "elim_beats": [
+        "Fair enough, and Amazon is a good place to compare.",
+        "When you look at them side by side, what makes them seem the same to you, the ingredients, the size, or what you want it to do?",
+        "If they're truly the same, the cheaper one wins and I'd tell you the same. If they're not, you'll want to know the difference before you buy.",
+        "Want to read the two labels together right now? If it's the same, buy it there, and I'm still happy to answer any questions."
+      ],
+      "follow_up_question": "What made you start looking at this product in the first place?",
+      "coach_tip": "Pick up the label and read it with the buyer. Actually doing the comparison together is far more convincing than telling them it's different.",
+      "best_rationale": "It accepts the comparison, locates what looks the same, illuminates that sameness has to be checked, and invites a label check with an easy exit.",
+      "wrong": [
+        {
+          "trap": "incomplete",
+          "text": "You're right, Amazon is a good place to compare. Let's look at the labels together.",
+          "rationale": "A friendly start and a next step, but it skips Locate, because it asks nothing about what looks the same, and skips Illuminate, because it never explains why the check matters."
+        },
+        {
+          "trap": "generic",
+          "text": "We stand behind our quality, and our customers keep coming back because it works.",
+          "rationale": "It is a canned line with no question and no look at the buyer's comparison. The buyer hears a brand slogan. The best answer compares the labels together."
+        },
+        {
+          "trap": "defensive",
+          "text": "That stings a little. I'm not out to overcharge anyone, and I work hard to offer you this.",
+          "rationale": "It takes the comment personally and turns it toward the seller's feelings. The best answer stays curious about the comparison."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "insurance"
+      ],
+      "difficulty": 1,
+      "objection": "My brother-in-law says I can buy the same policy online in ten minutes.",
+      "hidden_concern": "They trust a family member's quick fix and haven't considered who helps when a claim is disputed or life changes.",
+      "best_response": "It's good to have someone in your corner who knows his way around. Did he say what coverage he picked for himself, and whether your situation looks like his? Ten minutes is a fast way to buy something, and the question worth asking is how fast it is to fix when something goes wrong. Show me what he found and I'll compare it with what you have. If it fits you better, take it.",
+      "elim_beats": [
+        "It's good to have someone in your corner who knows his way around.",
+        "Did he say what coverage he picked for himself, and whether your situation looks like his?",
+        "Ten minutes is a fast way to buy something, and the question worth asking is how fast it is to fix when something goes wrong.",
+        "Show me what he found and I'll compare it with what you have. If it fits you better, take it."
+      ],
+      "follow_up_question": "What would you want to happen if you had a claim and the company disagreed?",
+      "coach_tip": "Mention the brother-in-law with warmth. If you treat him as a rival, the buyer feels they must take his side.",
+      "best_rationale": "It respects the relationship, locates whether his advice fits the buyer, illuminates buying speed versus fixing speed, and offers a fair comparison with a real exit.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "The longer you wait, the longer you're exposed. It's better to sign with me today and be covered.",
+          "rationale": "It uses fear of exposure as an artificial deadline. The buyer feels pushed. The best answer compares the policies and lets the buyer choose."
+        },
+        {
+          "trap": "argues",
+          "text": "Your brother-in-law isn't a licensed agent. He doesn't know what he's talking about.",
+          "rationale": "It attacks someone the buyer trusts and out-talks them. The buyer will defend him. The best answer takes his advice seriously and checks it."
+        },
+        {
+          "trap": "ignores",
+          "text": "That's great. Did you get a chance to look at the proposal I emailed you?",
+          "rationale": "It brushes aside what the buyer said and asks for progress. The best answer addresses the brother-in-law's advice before returning to the proposal."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "general"
+      ],
+      "difficulty": 1,
+      "objection": "I'm pretty good at researching things. I don't think I need someone to do it for me.",
+      "hidden_concern": "They value their independence and may hear a rep's help as a hint that they can't manage it themselves.",
+      "best_response": "I believe it, and people who research well tend to ask the best questions. What does your research look like so far, and is any part of it taking longer than you'd like? Even a good researcher has to sort through hundreds of opinions, and sometimes someone who handles this every week can narrow it to the few that matter. Keep going on your own, and if you hit a snag, send me the question. I'll give you an honest opinion either way.",
+      "elim_beats": [
+        "I believe it, and people who research well tend to ask the best questions.",
+        "What does your research look like so far, and is any part of it taking longer than you'd like?",
+        "Even a good researcher has to sort through hundreds of opinions, and sometimes someone who handles this every week can narrow it to the few that matter.",
+        "Keep going on your own, and if you hit a snag, send me the question. I'll give you an honest opinion either way."
+      ],
+      "follow_up_question": "What's the part of this decision you're least sure you've got right?",
+      "coach_tip": "Compliment the skill without flattery. Then ask what is slowing them down, because researchers almost always have one stuck spot.",
+      "best_rationale": "It credits the buyer's skill, locates where research is slow, illuminates how a person can narrow choices, and offers help on the buyer's terms.",
+      "wrong": [
+        {
+          "trap": "accepts_stall",
+          "text": "No problem at all. Let me know if you ever need anything.",
+          "rationale": "It takes the claim at face value and ends the conversation, so any real hesitation stays hidden. The best answer asks where the research is slow and leaves a door open."
+        },
+        {
+          "trap": "over_explains",
+          "text": "Of course, but researching takes a lot of time, and the information online is often outdated, written by people who are paid to sell, and hard to compare because every site uses different names and measures. That's where I come in: I know the market, the exceptions, the fine print and the people involved, which is hard to learn from any website.",
+          "rationale": "It lectures about the buyer's weakness and implies their research is poor. The best answer asks where the process is slow."
+        },
+        {
+          "trap": "overpromises",
+          "text": "With me, you'll never have to research anything again. I'll find the perfect option every time.",
+          "rationale": "Nobody finds a perfect option every time. The promise sounds hollow and sets up disappointment. The best answer offers honest, specific help."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "travel"
+      ],
+      "difficulty": 2,
+      "objection": "Your planning fee is a lot for something I can do for free online.",
+      "hidden_concern": "They compare a visible fee to a free option and don't yet see what the fee covers or how else the rep is paid.",
+      "best_response": "That's a fair thing to push on, and I'd rather you ask than quietly wonder. When you picture doing this on your own, what would you want to hand off, and what would you gladly do yourself? The fee pays for time: building the plan, watching your bookings, and being there if something changes. If you don't want that, you shouldn't pay for it. Let me show you exactly what [your planning fee] covers, and then you decide whether it fits. If it doesn't, no hard feelings.",
+      "elim_beats": [
+        "That's a fair thing to push on, and I'd rather you ask than quietly wonder.",
+        "When you picture doing this on your own, what would you want to hand off, and what would you gladly do yourself?",
+        "The fee pays for time: building the plan, watching your bookings, and being there if something changes. If you don't want that, you shouldn't pay for it.",
+        "Let me show you exactly what [your planning fee] covers, and then you decide whether it fits. If it doesn't, no hard feelings."
+      ],
+      "follow_up_question": "Which part of planning a trip do you enjoy least?",
+      "coach_tip": "Say the fee out loud without apologizing. Rushing past the number tells the buyer you doubt it too.",
+      "best_rationale": "It welcomes the challenge, locates what the buyer wants to hand off, illuminates what the fee actually buys, and gives a transparent next step with a free exit.",
+      "wrong": [
+        {
+          "trap": "discounts",
+          "text": "I can waive half the fee if that helps. I don't want money to be the reason we don't work together.",
+          "rationale": "It cuts the fee before knowing what the buyer values. That signals the fee was padded. The best answer shows what the fee covers first."
+        },
+        {
+          "trap": "defensive",
+          "text": "I've spent years building this expertise, and my time isn't free.",
+          "rationale": "It makes the buyer's question about the seller's worth. The buyer feels scolded. The best answer stays curious and explains the fee plainly."
+        },
+        {
+          "trap": "generic",
+          "text": "You get what you pay for, and our service is worth every dollar.",
+          "rationale": "It is a canned line without a question or detail. The buyer can't tell what they'd get. The best answer asks what they want help with."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "home"
+      ],
+      "difficulty": 2,
+      "objection": "A guy on a neighborhood app quoted me half of what you did for the same job.",
+      "hidden_concern": "They see price as the main gap but may not know whether the other quote includes licensing, insurance, permits and a warranty.",
+      "best_response": "Half is a big gap, and I'd be looking hard at it too. Do you know what his quote includes, like materials, permits and cleanup, and whether he's licensed and insured? Sometimes the gap is real savings, and sometimes it's the parts of the job that don't show up until something goes wrong, so it's worth putting the two side by side. If you'd like, send me his written quote and I'll compare them honestly with you. My [license and insurance details] are yours to check either way.",
+      "elim_beats": [
+        "Half is a big gap, and I'd be looking hard at it too.",
+        "Do you know what his quote includes, like materials, permits and cleanup, and whether he's licensed and insured?",
+        "Sometimes the gap is real savings, and sometimes it's the parts of the job that don't show up until something goes wrong, so it's worth putting the two side by side.",
+        "If you'd like, send me his written quote and I'll compare them honestly with you. My [license and insurance details] are yours to check either way."
+      ],
+      "follow_up_question": "What would you want in writing before anyone starts work at your house?",
+      "coach_tip": "Sound unbothered by the lower number. Calm curiosity about his quote shows confidence, and defensiveness would sound like you have something to protect.",
+      "best_rationale": "It acknowledges the gap, locates what the cheaper quote covers, illuminates hidden costs of a low bid, and opens a fair comparison with credentials offered.",
+      "wrong": [
+        {
+          "trap": "guilt_shame",
+          "text": "If something goes wrong with a cheap guy from an app, I'd hate to see your family stuck living with it.",
+          "rationale": "It uses fear and shame to push the buyer off the other bidder. The best answer asks what the other quote includes and compares honestly."
+        },
+        {
+          "trap": "incomplete",
+          "text": "Half is a big gap. Do you know if his quote includes materials, permits and insurance?",
+          "rationale": "A good empathy and a good question, but it skips Illuminate and Move forward. The buyer is left with a question and no direction on what to do."
+        },
+        {
+          "trap": "over_explains",
+          "text": "With an unlicensed guy, you have no recourse if the work is poor, the permit may not be pulled, there may be no workers' comp if someone gets hurt on your property, no warranty, and when you sell the house an inspector may flag unpermitted work, which can delay or cost you at closing. That is why a professional bid costs more.",
+          "rationale": "It assumes the other bidder is unlicensed and delivers a scary lecture. The buyer feels accused of a bad choice. The best answer checks the facts first."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "network"
+      ],
+      "difficulty": 2,
+      "objection": "I can just order straight from the company website. Why would I go through you?",
+      "hidden_concern": "They see the rep as a middleman and aren't sure what a person adds to an order, if anything.",
+      "best_response": "That's a fair question, and yes, you can order directly. What would make it worth buying through someone, help choosing, follow-up, or something else, or is it just about getting the product? If all you need is a reorder button, the website does that. What I can add is helping you pick what suits you and checking in after, and if that isn't useful to you, there's no reason to go through me. Tell me which of those you'd actually value, and I'll tell you honestly whether I'm the right person for it.",
+      "elim_beats": [
+        "That's a fair question, and yes, you can order directly.",
+        "What would make it worth buying through someone, help choosing, follow-up, or something else, or is it just about getting the product?",
+        "If all you need is a reorder button, the website does that. What I can add is helping you pick what suits you and checking in after, and if that isn't useful to you, there's no reason to go through me.",
+        "Tell me which of those you'd actually value, and I'll tell you honestly whether I'm the right person for it."
+      ],
+      "follow_up_question": "What would you want from the person you order from, if anything?",
+      "coach_tip": "Admit freely that they can order direct. Being the one to say it first removes the feeling that you're guarding a toll booth.",
+      "best_rationale": "It confirms the buyer's option, locates what value a person could add, illuminates what that value is and isn't, and ends with an honest fit check.",
+      "wrong": [
+        {
+          "trap": "argues",
+          "text": "Ordering direct doesn't give you any support or personal touch, so it's the worse option.",
+          "rationale": "It dismisses the buyer's option and states a conclusion before asking what they want. The best answer admits direct ordering is fine and asks what would be useful."
+        },
+        {
+          "trap": "accepts_stall",
+          "text": "Sure, go ahead and order directly. I'll be here if you have questions.",
+          "rationale": "It accepts the choice and leaves the real question, what a person would add, unspoken. The best answer asks what they'd value and gives an honest fit check."
+        },
+        {
+          "trap": "pressure",
+          "text": "If you order direct, I can't help with returns or questions later, so decide now.",
+          "rationale": "It threatens loss of support to force a decision. The buyer feels cornered. The best answer offers help without taking away the choice."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "realestate"
+      ],
+      "difficulty": 2,
+      "objection": "We're going to sell the house ourselves and save the commission.",
+      "hidden_concern": "They see the commission as the whole cost of an agent and may not have priced their own time, pricing risk and negotiation.",
+      "best_response": "That's a real option, and the commission is a big number, so I understand why you'd look at it. What does your plan look like for pricing the house, showing it, and handling offers and paperwork? The commission is easy to see, and the cost that's harder to see is a price set too low or a deal that falls apart, either of which can be bigger than the fee. If it helps, I can show you how I'd price your home and what I'd do, with no commitment, so you can compare it with your own plan.",
+      "elim_beats": [
+        "That's a real option, and the commission is a big number, so I understand why you'd look at it.",
+        "What does your plan look like for pricing the house, showing it, and handling offers and paperwork?",
+        "The commission is easy to see, and the cost that's harder to see is a price set too low or a deal that falls apart, either of which can be bigger than the fee.",
+        "If it helps, I can show you how I'd price your home and what I'd do, with no commitment, so you can compare it with your own plan."
+      ],
+      "follow_up_question": "What would you do if a buyer's offer fell through two days before closing?",
+      "coach_tip": "Ask about the plan with respect, not as a quiz. If they have a good one, say so, and mean it.",
+      "best_rationale": "It respects the option, locates the plan behind it, illuminates the less visible costs, and offers a no-commitment comparison.",
+      "wrong": [
+        {
+          "trap": "ignores",
+          "text": "A lot of people say that. Let's talk about my marketing plan and the homes I've sold recently.",
+          "rationale": "It skips their reasoning and returns to a pitch. The buyer feels unheard. The best answer asks about their selling plan first."
+        },
+        {
+          "trap": "overpromises",
+          "text": "I'll get you a higher price than you'd ever get alone, enough to cover my commission and more.",
+          "rationale": "No one can promise a sale price, and the buyer knows it. The best answer offers to show a pricing approach and lets them compare."
+        },
+        {
+          "trap": "defensive",
+          "text": "I earn every cent of that commission, and most for-sale-by-owner sellers end up calling me anyway.",
+          "rationale": "It defends the fee and predicts the buyer's failure. The buyer hears arrogance. The best answer asks about the plan and offers a fair comparison."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "auto"
+      ],
+      "difficulty": 2,
+      "objection": "I'll just use an online car-buying site and skip the dealership.",
+      "hidden_concern": "They want a fast, no-haggle process and may not know how financing, trade-in and service will be handled afterward.",
+      "best_response": "Those sites can make buying a lot less stressful, and I understand why that's appealing. What matters most to you about buying that way, the fixed price, skipping the negotiation, or not sitting in a showroom? If it's the price and the haggling, let me show you what I can offer in writing. If it's convenience, an online site may be the right call for you. Tell me what you'd want, and I'll give you [our out-the-door price] in writing. Compare it with the site and take whichever you trust more.",
+      "elim_beats": [
+        "Those sites can make buying a lot less stressful, and I understand why that's appealing.",
+        "What matters most to you about buying that way, the fixed price, skipping the negotiation, or not sitting in a showroom?",
+        "If it's the price and the haggling, let me show you what I can offer in writing. If it's convenience, an online site may be the right call for you.",
+        "Tell me what you'd want, and I'll give you [our out-the-door price] in writing. Compare it with the site and take whichever you trust more."
+      ],
+      "follow_up_question": "Who do you want to call if something's wrong with the car after you buy it?",
+      "coach_tip": "Ask what they like about the site. If they say no haggling, you can offer a clear written price and stop selling.",
+      "best_rationale": "It acknowledges the appeal, locates what draws the buyer, illuminates which parts the site does and doesn't solve, and offers a written price to compare.",
+      "wrong": [
+        {
+          "trap": "generic",
+          "text": "Buying from a dealership is a more personal experience, and you'll be glad you did.",
+          "rationale": "It is a canned line with no question about why the buyer prefers online. The best answer asks what matters most and responds to that."
+        },
+        {
+          "trap": "discounts",
+          "text": "I'll take another five hundred off right now if that keeps you here.",
+          "rationale": "It drops price before learning what the buyer wants. If the issue is haggling, a discount won't fix it. The best answer finds the concern first."
+        },
+        {
+          "trap": "incomplete",
+          "text": "I get it, those sites are convenient. What matters most to you about buying online?",
+          "rationale": "Good empathy and a good Locate question, but it skips Illuminate and Move forward. The buyer is left without a reason or a next step."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "insurance"
+      ],
+      "difficulty": 2,
+      "objection": "I bought a policy online last year and it was fine, so I'll do that again.",
+      "hidden_concern": "Nothing has gone wrong yet, so they equate no problems with good coverage and haven't tested the policy against a real claim.",
+      "best_response": "I'm glad it's gone smoothly, and that counts for something. Has anything changed since then, like a new home, a new driver, or a business on the side, that the policy should reflect? A policy that's fine until you use it is hard to judge, and the only real test is a claim, so it helps to know what yours covers before you need it. I can do a quick review of your current coverage and tell you plainly if it's right. If it is, keep it.",
+      "elim_beats": [
+        "I'm glad it's gone smoothly, and that counts for something.",
+        "Has anything changed since then, like a new home, a new driver, or a business on the side, that the policy should reflect?",
+        "A policy that's fine until you use it is hard to judge, and the only real test is a claim, so it helps to know what yours covers before you need it.",
+        "I can do a quick review of your current coverage and tell you plainly if it's right. If it is, keep it."
+      ],
+      "follow_up_question": "What would make you feel sure your policy would hold up when you needed it?",
+      "coach_tip": "Congratulate the smooth year before anything else. Then let a change in the buyer's life lead the conversation instead of a gap you found.",
+      "best_rationale": "It credits the good experience, locates changes since purchase, illuminates that fine so far is untested, and offers a quick review with a fair exit.",
+      "wrong": [
+        {
+          "trap": "over_explains",
+          "text": "The thing about online policies is that the sites sell on price, so the coverage is often the minimum, with low limits, high deductibles and exclusions for things like water backup, identity theft, or business use from home. Most people don't read these until they file a claim, and by then it's too late. A review would catch these in about thirty minutes.",
+          "rationale": "It lectures and assumes the buyer's policy is poor without looking. The buyer feels criticized. The best answer asks what has changed and offers a quick review."
+        },
+        {
+          "trap": "argues",
+          "text": "Fine so far isn't the same as covered. You've probably got gaps and don't know it.",
+          "rationale": "It tells the buyer they're wrong without evidence. The buyer defends their choice. The best answer asks what has changed and offers a review."
+        },
+        {
+          "trap": "guilt_shame",
+          "text": "It's fine until the day it isn't, and then your family is the one who pays for it.",
+          "rationale": "It uses fear and guilt to push the buyer. They feel judged as a parent or spouse. The best answer raises the same point calmly and offers a review."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "general"
+      ],
+      "difficulty": 2,
+      "objection": "I've already researched it. I know exactly what I want. I just need the lowest price.",
+      "hidden_concern": "They've framed the decision as price alone and may be skipping things they haven't researched, like service, returns and fit.",
+      "best_response": "It sounds like you've done the homework, and that makes this easier. When you say lowest price, is that for the exact same item and terms, or would you consider a slightly different option if it fit better? A price is only the lowest if it's for the same thing, including warranty and return terms, so it helps to put the whole package side by side. Tell me what you picked and I'll tell you honestly if my price is competitive. If it isn't, I'll tell you where to buy it.",
+      "elim_beats": [
+        "It sounds like you've done the homework, and that makes this easier.",
+        "When you say lowest price, is that for the exact same item and terms, or would you consider a slightly different option if it fit better?",
+        "A price is only the lowest if it's for the same thing, including warranty and return terms, so it helps to put the whole package side by side.",
+        "Tell me what you picked and I'll tell you honestly if my price is competitive. If it isn't, I'll tell you where to buy it."
+      ],
+      "follow_up_question": "What would you want to be true about the seller, besides the price?",
+      "coach_tip": "Take the research seriously and ask for the exact model. A rep who asks for the specifics sounds like an ally, not a salesperson.",
+      "best_rationale": "It credits the preparation, locates what lowest price means, illuminates whole-package comparison, and offers an honest check including a walk-away.",
+      "wrong": [
+        {
+          "trap": "defensive",
+          "text": "Price isn't everything, and frankly I'm tired of being compared on price alone.",
+          "rationale": "It voices the seller's frustration and makes the buyer the problem. The best answer stays curious and offers an honest comparison."
+        },
+        {
+          "trap": "pressure",
+          "text": "Prices on this fluctuate, so if you want the lowest you'd better decide today.",
+          "rationale": "It invents a deadline to force a decision. The buyer knows a lie when they hear one. The best answer offers a real comparison."
+        },
+        {
+          "trap": "accepts_stall",
+          "text": "Sounds like you know what you want. Go ahead and find the lowest price, and I'll check in later.",
+          "rationale": "It takes the framing at face value and leaves any other need unspoken. The best answer asks what lowest price means and offers a comparison."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "travel"
+      ],
+      "difficulty": 3,
+      "objection": "Thanks for all the ideas. I'll take this itinerary and book it myself online.",
+      "hidden_concern": "They've used the rep's research and plan to book elsewhere, and may feel awkward or unsure whether that is fair.",
+      "best_response": "I'm glad the ideas helped, and you're free to book wherever you like. Before you do, can I ask whether it's price, or something about how I work, that made booking on your own feel like the better move? I'd rather know now, because if it's something I can fix, I'd like the chance, and if it's price, you should compare the whole package and not just the lowest number. If you book it yourself, I'll wish you a great trip. If you'd like me to take over the booking, I'll tell you [what I'd charge] and what's covered.",
+      "elim_beats": [
+        "I'm glad the ideas helped, and you're free to book wherever you like.",
+        "Before you do, can I ask whether it's price, or something about how I work, that made booking on your own feel like the better move?",
+        "I'd rather know now, because if it's something I can fix, I'd like the chance, and if it's price, you should compare the whole package and not just the lowest number.",
+        "If you book it yourself, I'll wish you a great trip. If you'd like me to take over the booking, I'll tell you [what I'd charge] and what's covered."
+      ],
+      "follow_up_question": "What would make booking it through me feel worth it, if anything?",
+      "coach_tip": "Keep your tone warm and unbothered. Any hint of hurt turns a business question into a guilt trip, and the buyer will leave quietly.",
+      "best_rationale": "It frees the buyer to go, locates the real reason, illuminates comparing the whole package, and gives a transparent next step with a gracious exit.",
+      "wrong": [
+        {
+          "trap": "guilt_shame",
+          "text": "I spent hours building that itinerary for you. It feels pretty unfair to take it and book somewhere else.",
+          "rationale": "It uses the seller's effort to make the buyer feel bad. Even if true, it ends the relationship. The best answer asks why and stays gracious."
+        },
+        {
+          "trap": "discounts",
+          "text": "Wait, let me see what I can do. I'll waive my fee, I'd rather keep you.",
+          "rationale": "It cuts the fee before learning why the buyer wants to leave. If the reason isn't price, it doesn't help. The best answer finds the reason first."
+        },
+        {
+          "trap": "ignores",
+          "text": "Great! Before you book, let me tell you about a new tour partner we just added.",
+          "rationale": "It skips the buyer's decision and pitches again. They feel handled. The best answer addresses the plan to book alone first."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "home"
+      ],
+      "difficulty": 3,
+      "objection": "I'm pretty handy. I'll do the whole bathroom myself and call you if I get in over my head.",
+      "hidden_concern": "They are confident and cost-driven, and the real risk is a half-done job in a hard spot, with no plan for hidden problems or inspections.",
+      "best_response": "Good for you, a lot of people do their own bathrooms, and it can be satisfying. Which parts feel solid and which feel uncertain, the plumbing and waterproofing, the electrical, or the permits? The surprise in bathrooms is usually behind the wall, like old pipes or soft framing, and it's easier to plan for than to discover halfway through. If you'd like, I'll do a walk-through to show you what to look for, and you can still do the whole job yourself. [Your estimate terms] apply.",
+      "elim_beats": [
+        "Good for you, a lot of people do their own bathrooms, and it can be satisfying.",
+        "Which parts feel solid and which feel uncertain, the plumbing and waterproofing, the electrical, or the permits?",
+        "The surprise in bathrooms is usually behind the wall, like old pipes or soft framing, and it's easier to plan for than to discover halfway through.",
+        "If you'd like, I'll do a walk-through to show you what to look for, and you can still do the whole job yourself. [Your estimate terms] apply."
+      ],
+      "follow_up_question": "If you opened the wall and found water damage, what would you do next?",
+      "coach_tip": "Respect the skill and keep the questions about the job, not the person. Handy buyers soften quickly when the talk is about the wall, not their ability.",
+      "best_rationale": "It honors the buyer's skill, locates the uncertain parts, illuminates hidden problems in bathrooms, and offers a walk-through that leaves the job in their hands.",
+      "wrong": [
+        {
+          "trap": "overpromises",
+          "text": "Call me when you get stuck and I'll be there the next day, I guarantee it.",
+          "rationale": "Nobody can guarantee next-day availability for a half-finished job. The best answer offers a walk-through and says what you can really offer."
+        },
+        {
+          "trap": "generic",
+          "text": "A bathroom is a big job, and you want it done right the first time.",
+          "rationale": "It is a canned line that doesn't ask about the buyer's plan. The buyer hears a sales tone. The best answer asks which parts feel uncertain."
+        },
+        {
+          "trap": "over_explains",
+          "text": "Bathrooms are the most complicated room in a house. You've got waterproofing behind the tile, the slope of the shower pan, venting for the exhaust fan, GFCI outlets, permits for plumbing and electrical changes, and inspections that your insurance and any future buyer may ask about. One missed step can mean mold behind the wall.",
+          "rationale": "It lectures from a list and implies the buyer doesn't know the job. The buyer feels talked down to. The best answer asks which parts feel uncertain."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "insurance"
+      ],
+      "difficulty": 3,
+      "objection": "Online tools and AI chatbots can tell me what coverage I need. Agents are basically obsolete.",
+      "hidden_concern": "They trust a tool's speed and neutrality, and may not know where tools fall short, like claims advocacy and unusual situations.",
+      "best_response": "Those tools are getting better, and I'd rather you use one than guess. What are you hoping a tool will do for you that you're not sure it can, like catch something unusual about your situation or help if a claim is disputed? A tool can tell you what's typical, and the question is whether anything about you isn't typical, and who you'd call when a claim doesn't go as expected. Run it through one, and if you'd like, bring me the result and I'll tell you what I'd change, if anything. If it's right, I'll say so.",
+      "elim_beats": [
+        "Those tools are getting better, and I'd rather you use one than guess.",
+        "What are you hoping a tool will do for you that you're not sure it can, like catch something unusual about your situation or help if a claim is disputed?",
+        "A tool can tell you what's typical, and the question is whether anything about you isn't typical, and who you'd call when a claim doesn't go as expected.",
+        "Run it through one, and if you'd like, bring me the result and I'll tell you what I'd change, if anything. If it's right, I'll say so."
+      ],
+      "follow_up_question": "What would you want to happen if a claim got denied and you disagreed?",
+      "coach_tip": "Do not defend your profession. Agreeing that tools help is what lets the buyer admit what a tool can't do.",
+      "best_rationale": "It accepts the tool's value, locates what the buyer hopes it will do, illuminates the gap between typical and personal, and offers an honest second opinion.",
+      "wrong": [
+        {
+          "trap": "argues",
+          "text": "Chatbots get things wrong all the time, and you can't trust them with your family's protection.",
+          "rationale": "It dismisses something the buyer uses and uses fear to win. The buyer defends the tool. The best answer agrees it helps and asks what it can't do."
+        },
+        {
+          "trap": "incomplete",
+          "text": "That makes sense, and the tools can be helpful. What are you hoping one will tell you?",
+          "rationale": "A good empathy and a good Locate question, but it skips Illuminate and Move forward. The buyer is left without a reason to talk to you again."
+        },
+        {
+          "trap": "accepts_stall",
+          "text": "You may be right. Try the tool and let me know how it goes.",
+          "rationale": "It concedes the point and leaves the buyer's real needs untouched. The best answer asks what the tool can't do and offers a second look."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "network"
+      ],
+      "difficulty": 3,
+      "objection": "I don't need a team or training. I'll figure out the business myself from free videos.",
+      "hidden_concern": "They are independent and wary of an upline, and may be avoiding support they associate with pressure or recruiting.",
+      "best_response": "I respect that, and plenty of people prefer to work things out on their own. What worries you about having a team, being told what to do, or being pushed to recruit? Support doesn't have to mean pressure. Free videos can teach a lot, but they can't tell you how this company's products, rules and policies work, and a mistake there can cost you. If you'd like, I can show you [what support is offered], and you decide how much to use. No is a fine answer.",
+      "elim_beats": [
+        "I respect that, and plenty of people prefer to work things out on their own.",
+        "What worries you about having a team, being told what to do, or being pushed to recruit?",
+        "Support doesn't have to mean pressure. Free videos can teach a lot, but they can't tell you how this company's products, rules and policies work, and a mistake there can cost you.",
+        "If you'd like, I can show you [what support is offered], and you decide how much to use. No is a fine answer."
+      ],
+      "follow_up_question": "What would good support look like to you, if you ever wanted it?",
+      "coach_tip": "Don't rush to reassure. Let the worry about pressure land, and then answer it with what support is optional, not with what it can do for them.",
+      "best_rationale": "It honors independence, locates the worry behind it, illuminates support versus pressure and the limits of free videos, and keeps the choice with the buyer.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "Most people who try to go it alone quit within a few months, so you should join a team now.",
+          "rationale": "It scares the buyer into joining and makes an unsupported claim. The buyer hears a recruiter. The best answer finds the worry and keeps support optional."
+        },
+        {
+          "trap": "defensive",
+          "text": "My team isn't a cult, so please don't make it sound like we push people around.",
+          "rationale": "It reacts to an assumption the buyer never stated. The buyer feels accused. The best answer asks what worries them."
+        },
+        {
+          "trap": "discounts",
+          "text": "I'll waive the starter fee if you join through me, so you don't need to worry about cost.",
+          "rationale": "It cuts cost when cost wasn't the concern. The buyer's worry about pressure is still there. The best answer locates the concern first."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "general"
+      ],
+      "difficulty": 3,
+      "objection": "Honestly, your commission is the thing I'm trying to save. I'd rather keep it in my pocket.",
+      "hidden_concern": "They see the seller's pay as a pure markup and may be testing whether the rep will be honest about how they're paid.",
+      "best_response": "I appreciate you being straight with me, so I'll be straight back. What would the help need to include for my pay to feel like a fair trade to you? Of course I get paid, and you should know how. The better question is whether what I do is worth that to you, and if it isn't, you shouldn't hire me. Let me tell you [how I'm paid] and what you'd get for it, then you decide. Either answer is fine with me.",
+      "elim_beats": [
+        "I appreciate you being straight with me, so I'll be straight back.",
+        "What would the help need to include for my pay to feel like a fair trade to you?",
+        "Of course I get paid, and you should know how. The better question is whether what I do is worth that to you, and if it isn't, you shouldn't hire me.",
+        "Let me tell you [how I'm paid] and what you'd get for it, then you decide. Either answer is fine with me."
+      ],
+      "follow_up_question": "What would the person you pay need to do to earn it?",
+      "coach_tip": "Answer plainly and do not flinch. Being open about your pay is the fastest way to show the buyer you have nothing to hide.",
+      "best_rationale": "It meets honesty with honesty, locates what would make pay feel fair, illuminates the value-for-cost question, and offers full transparency with a free exit.",
+      "wrong": [
+        {
+          "trap": "incomplete",
+          "text": "I appreciate you being honest. Let me tell you how I'm paid and what you get for it.",
+          "rationale": "It opens well and moves to a next step, but it skips Locate, because it never asks what would feel fair, and skips Illuminate, because it never frames the value question."
+        },
+        {
+          "trap": "over_explains",
+          "text": "Well, my commission is built into the price in most cases, so you aren't paying more than you'd pay otherwise. The carriers and vendors pay me, not you. My time on your case, the research, the follow-ups, the calls, the paperwork and any problems down the road are all included in that, and I keep working on it even after the sale is done.",
+          "rationale": "It gets lost in detail and sounds rehearsed. It also answers the money question with a sales pitch. The best answer asks what would feel fair."
+        },
+        {
+          "trap": "ignores",
+          "text": "Ha, I like your honesty. Anyway, let me show you the package I put together for you.",
+          "rationale": "It laughs off the real question and goes back to pitching. The buyer leaves feeling unheard. The best answer meets the honesty and discusses pay openly."
+        }
+      ]
+    }
+  ]
+}

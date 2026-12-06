@@ -1,0 +1,720 @@
+{
+  "family": {
+    "what_the_buyer_needs": "A buyer who says they do not need it needs the gap, if any, named in their own life, and an honest 'nothing worth fixing' when the gap is not there.",
+    "elim_playbook": {
+      "empathize": "Say they will probably be fine. Do not scare a long stretch of getting by into a crisis.",
+      "locate": "Ask whether fine is the standard they want, or whether they are tolerating something they have stopped seeing.",
+      "illuminate": "Most people only notice a low-grade hassle once it is gone. If there is no hassle, they do not need the offer.",
+      "move_forward": "Offer a quick look that is allowed to end in 'nothing worth fixing.'"
+    },
+    "coach_tip": "Be willing to say there is nothing to fix. That sentence is the trust.",
+    "avoid": [
+      "Inventing a crisis from a long uneventful stretch",
+      "Calling fine a lack of ambition",
+      "Upgrading a want into a need to make the sale"
+    ]
+  },
+  "objections": [
+    {
+      "seed": true,
+      "industries": [
+        "home"
+      ],
+      "difficulty": 2,
+      "objection": "We've gone this long without it. We'll be fine.",
+      "hidden_concern": "A long stretch without the service is their evidence, and a scare will feel like a sales move.",
+      "best_response": "You probably will be fine, and that is worth saying. Most homes run years without this. I am curious, though, is fine the standard you want for the house, or is there something you have been tolerating that you would rather not? A lot of people only notice the low-grade hassle once it is gone. Want me to do a quick look and tell you honestly if there is nothing worth fixing?",
+      "elim_beats": [
+        "You probably will be fine, and that is worth saying. Most homes run years without this.",
+        "I am curious, though, is fine the standard you want for the house, or is there something you have been tolerating that you would rather not?",
+        "A lot of people only notice the low-grade hassle once it is gone.",
+        "Want me to do a quick look and tell you honestly if there is nothing worth fixing?"
+      ],
+      "follow_up_question": "Is there anything about the house you have just gotten used to working around?",
+      "coach_tip": "Say they will probably be fine. Offer a look that can end in nothing worth fixing.",
+      "best_rationale": "It grants the long stretch, locates fine versus a tolerated hassle, illuminates noticing only after it is gone, and offers an honest nothing.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "Going this long without it is how small problems become the expensive kind, and fine is what people say the year before the repair. I would not bet another year on a streak. Let me look before the streak ends. Homes do not warn you. The next season is the risk. Book the look as a yes.",
+          "rationale": "It turns the streak into a threat. The best answer says they will probably be fine and asks what they have gotten used to working around."
+        },
+        {
+          "trap": "guilt_shame",
+          "text": "Fine is a low standard for a house you live in, and the people in it deserve better than tolerated hassle. You have normalized something. I would not call that peace. Let me show you what fixed feels like. You will be embarrassed you waited. Fine is the problem.",
+          "rationale": "It shames fine. The best answer treats fine as a real standard and offers to say there is nothing worth fixing."
+        },
+        {
+          "trap": "generic",
+          "text": "A lot of homes wait, and some are fine. We can look whenever you feel like it. No rush if you have gone this long. Maintenance is optional until it is not. Call me if something changes. I am around.",
+          "rationale": "It shrugs and adds a soft threat. The best answer asks whether fine is the standard they want and offers a quick honest look."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "general"
+      ],
+      "difficulty": 1,
+      "objection": "We don't need it.",
+      "hidden_concern": "Need is their word, and a seller who upgrades a want will lose the word.",
+      "best_response": "You may not need it. I should not rename a want as a need. What would have to be true for the word need to fit? If that is not true, the honest answer is that you do not need it, and a want is allowed to stay a want or to be a no. Do you want to test that sentence, or are you already sure?",
+      "elim_beats": [
+        "You may not need it. I should not rename a want as a need.",
+        "What would have to be true for the word need to fit?",
+        "If that is not true, the honest answer is that you do not need it, and a want is allowed to stay a want or to be a no.",
+        "Do you want to test that sentence, or are you already sure?"
+      ],
+      "follow_up_question": "What do you have now that you once thought you did not need?",
+      "coach_tip": "Do not rename a want. Ask what would make the word need true, and accept sure.",
+      "best_rationale": "It allows no need, locates the test, illuminates a want that can stay a no, and lets them already be sure.",
+      "wrong": [
+        {
+          "trap": "argues",
+          "text": "You do need it, you just have not felt the cost yet, and that is the usual shape of this conversation. People say no need and then describe the gap. Let me rename it. The need is hiding in the workaround. Once you see the workaround, the word changes. Stay with me.",
+          "rationale": "It renames their word. The best answer asks what would have to be true for need to fit and lets them already be sure."
+        },
+        {
+          "trap": "guilt_shame",
+          "text": "Saying you do not need it is often how a household postpones the grown-up version. You can afford to want better. Need is a story people tell when they feel guilty spending. Drop the word. Get the thing. You are allowed a better setup.",
+          "rationale": "It shames the word. The best answer says a want is allowed to stay a want or a no."
+        },
+        {
+          "trap": "generic",
+          "text": "Need is personal. If you do not need it, you do not need it. I am here if that changes. A lot of people come back when life shifts. No harm in waiting. Keep my card.",
+          "rationale": "It agrees and plants a return. The best answer asks what they once thought they did not need and now have, without requiring a future yes."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "insurance"
+      ],
+      "difficulty": 1,
+      "objection": "We've never had a problem.",
+      "hidden_concern": "A clean history is the proof they do not need coverage, and a scare insults the record.",
+      "best_response": "A clean history is real evidence. I will not talk over it. Is the history the reason you feel covered, or the reason you have never priced the one bill that would hurt? If no bill would hurt, you may not need this. If one bill would, the clean history does not pay that bill. Want to name the bill, or leave the history alone?",
+      "elim_beats": [
+        "A clean history is real evidence. I will not talk over it.",
+        "Is the history the reason you feel covered, or the reason you have never priced the one bill that would hurt?",
+        "If no bill would hurt, you may not need this. If one bill would, the clean history does not pay that bill.",
+        "Want to name the bill, or leave the history alone?"
+      ],
+      "follow_up_question": "What bill, if it arrived, would the clean history not cover?",
+      "coach_tip": "Respect the clean history. Ask for one bill. Leave it alone if they cannot name one.",
+      "best_rationale": "It honors the record, locates feeling covered versus an unpriced bill, illuminates history as not payment, and allows leaving it.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "Never having a problem is the streak that ends, and the people who say that are the ones who meet the bill uninsured. I would not worship a streak. Price the coverage while the history is clean, because that is when it is cheap. The streak is the warning. Bind it.",
+          "rationale": "It threatens the streak. The best answer asks what bill the history would not cover and lets them leave the history alone."
+        },
+        {
+          "trap": "guilt_shame",
+          "text": "A clean history is luck, and betting the household on luck is a casual kind of risk. You have been fortunate. Do not confuse that with a plan. I would not tell the people who depend on you that luck is the policy. Buy the boring one.",
+          "rationale": "It calls them lucky and careless. The best answer treats the clean history as evidence."
+        },
+        {
+          "trap": "generic",
+          "text": "That is great that you have never had a problem. Coverage is there for the first one. We can look when you want. History is a good sign. It is not the whole picture. I am happy to quote it later.",
+          "rationale": "It slides from praise to a first-problem hint. The best answer asks them to name a bill or leave it."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "travel"
+      ],
+      "difficulty": 1,
+      "objection": "The way we usually travel works.",
+      "hidden_concern": "Their current way of booking is competence, and a new method implies they have been doing it wrong.",
+      "best_response": "If the way you travel works, you should keep it. What does working include, the price, the stress, or what happens when a plan changes? I am only useful if one of those is not actually working. If all three work, you do not need me. Which, if any, is the soft one? If none, book it the way you already do.",
+      "elim_beats": [
+        "If the way you travel works, you should keep it.",
+        "What does working include, the price, the stress, or what happens when a plan changes?",
+        "I am only useful if one of those is not actually working. If all three work, you do not need me.",
+        "Which, if any, is the soft one? If none, book it the way you already do."
+      ],
+      "follow_up_question": "When a trip went sideways, what did your usual way not catch?",
+      "coach_tip": "Tell them to keep a method that works. Ask which part is soft, and accept none.",
+      "best_rationale": "It blesses the current method, locates price versus stress versus changes, illuminates usefulness as conditional, and sends them back to their way.",
+      "wrong": [
+        {
+          "trap": "argues",
+          "text": "The usual way works until a change hits, and then people find out a website is not a person. You are competent and still exposed. Let me show the gap in an ordinary booking. Working is the story before the disruption. Do not wait for the disruption to hire the help.",
+          "rationale": "It predicts the failure of a method they trust. The best answer asks what their usual way did not catch and tells them to keep it if nothing is soft."
+        },
+        {
+          "trap": "generic",
+          "text": "It is good that your way works. A lot of people book on their own. I am here as an extra. Sometimes an extra is nice. No pressure to change a system. Call me for the complicated one.",
+          "rationale": "It offers itself as an extra they did not request. The best answer says if price, stress, and changes all work, they do not need the seller."
+        },
+        {
+          "trap": "pressure",
+          "text": "Usual ways get more expensive every year, and the trips that work are the ones planned with a person this season. I would not assume last year's method still works. Let me reprice one trip. You will see the gap. The old way is the slow leak.",
+          "rationale": "It invents a leak. The best answer lets them book the way they already do."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "home"
+      ],
+      "difficulty": 1,
+      "objection": "It's a want, not a need.",
+      "hidden_concern": "They have already sorted the purchase into the optional pile, and pushing it into need feels like a trick.",
+      "best_response": "A want is allowed to stay a want. I will not promote it. Is the want still something you would enjoy, or has calling it a want become the no? If you would enjoy it and the money is honest, a want is a fine reason. If the money fights the want, you should not buy it. Which is it? I can price the want, or I can leave it in the optional pile.",
+      "elim_beats": [
+        "A want is allowed to stay a want. I will not promote it.",
+        "Is the want still something you would enjoy, or has calling it a want become the no?",
+        "If you would enjoy it and the money is honest, a want is a fine reason. If the money fights the want, you should not buy it.",
+        "Which is it? I can price the want, or I can leave it in the optional pile."
+      ],
+      "follow_up_question": "What want have you been glad you did not talk yourself out of?",
+      "coach_tip": "Do not promote a want to a need. Ask if the label has become the no.",
+      "best_rationale": "It lets the want stay optional, locates enjoyment versus a no, illuminates money as the real test, and leaves it in the pile if they want.",
+      "wrong": [
+        {
+          "trap": "argues",
+          "text": "You are calling it a want so you do not have to justify the spend, and the house would call it a need. Let me put it back in the right pile. The function is the need. The finish is the want. Buy the function. You can feel optional about the paint.",
+          "rationale": "It re-piles their word. The best answer asks what want they were glad they did not talk themselves out of, and still lets this one stay optional."
+        },
+        {
+          "trap": "guilt_shame",
+          "text": "Labeling every improvement a want is how a house stays tired. You are allowed to need a nicer day in your own kitchen. The word is doing penance. Drop it. Get the thing that makes the house easier. Want is a modest word for a real gap.",
+          "rationale": "It shames the label. The best answer says a want can stay a want."
+        },
+        {
+          "trap": "discounts",
+          "text": "If it is only a want, I can shrink the price until the want feels allowed. Tell me the number that turns it back into a yes. I would rather discount a want than leave it in a pile. Optional things still get bought at the right price.",
+          "rationale": "It discounts the category. The best answer asks whether the money fights the want and may leave it unbought."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "auto"
+      ],
+      "difficulty": 1,
+      "objection": "We already have a car that covers this.",
+      "hidden_concern": "The current car is the solution, and a new one needs a gap the old one does not fill.",
+      "best_response": "If the car you have covers it, you do not need another one. What does the current car not do, if anything? A second car is a need only for that gap. If the gap is a want, we should say want, and you can keep the one you have. Want to name the gap, or keep the car and end it?",
+      "elim_beats": [
+        "If the car you have covers it, you do not need another one.",
+        "What does the current car not do, if anything?",
+        "A second car is a need only for that gap. If the gap is a want, we should say want, and you can keep the one you have.",
+        "Want to name the gap, or keep the car and end it?"
+      ],
+      "follow_up_question": "What has the current car started making you work around?",
+      "coach_tip": "If they cannot name a gap, tell them to keep the car. Do not invent a lifestyle need.",
+      "best_rationale": "It lets the current car win, locates a real gap, illuminates want versus need, and ends cleanly.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "The car that covers it today is the one that will not cover next year, and a second look now is how you avoid a scramble. You have been getting by. Getting by is not covered. Let me show you the upgrade. The current car is the delay. Drive the new one.",
+          "rationale": "It retires their car. The best answer asks what they have started working around and lets them keep it."
+        },
+        {
+          "trap": "argues",
+          "text": "One car rarely covers a household as well as people claim, and the gap shows up in the calendar, not the driveway. You are sharing, waiting, and planning around it. That is the need. Let us price a second. The workaround is the evidence. You already described it.",
+          "rationale": "It invents the workaround. The best answer asks them to name the gap or keep the car."
+        },
+        {
+          "trap": "generic",
+          "text": "It is good you have a car that works. We can still look at options for later. No need to decide. A backup is nice. I will send a couple of ideas. You might see a gap you had not named.",
+          "rationale": "It sends ideas to create a gap. The best answer ends if they want to keep the car."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "network"
+      ],
+      "difficulty": 1,
+      "objection": "I don't see the gap.",
+      "hidden_concern": "They were shown a problem they do not have, and more vision will feel like a script.",
+      "best_response": "If you do not see a gap, I should not draw one for you. Were you looking at the product for your own use, or at a business you do not want? A product you would not use is not a gap. A business is not a gap I will invent, and there is no income sitting in the blank. Do you want to stop, or is there a product you actually use up?",
+      "elim_beats": [
+        "If you do not see a gap, I should not draw one for you.",
+        "Were you looking at the product for your own use, or at a business you do not want?",
+        "A product you would not use is not a gap. A business is not a gap I will invent, and there is no income sitting in the blank.",
+        "Do you want to stop, or is there a product you actually use up?"
+      ],
+      "follow_up_question": "What would a real gap feel like in your week, if it were there?",
+      "coach_tip": "Do not draw the gap. Separate a product they use from a business they do not want. No income.",
+      "best_rationale": "It refuses to invent a gap, locates product versus business, illuminates income as absent, and offers a stop.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "The gap is the one people do not see until someone maps it, so let me map the week. You will notice the time and the money you are leaving there. Not seeing it is the first stage. The map is the help. Give me the whiteboard. It is a real gap.",
+          "rationale": "It draws the gap and hints at money. The best answer says it will not invent a business and there is no income in the blank."
+        },
+        {
+          "trap": "guilt_shame",
+          "text": "Not seeing a gap can mean you have stopped expecting more from the week. That is a quiet resignation. Let me show you what people in your spot notice. You are not behind. You are unshown. The look is worth it. Do not stay unseen.",
+          "rationale": "It shames contentment. The best answer asks what a real gap would feel like and allows that it is not there."
+        },
+        {
+          "trap": "generic",
+          "text": "Sometimes the gap shows up later. The product is here if you want it. No business required unless you do. I will send a sample story. You might see yourself in it. No rush.",
+          "rationale": "It sends a story to create the gap. The best answer offers to stop or to talk only about a product they use up."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "realestate"
+      ],
+      "difficulty": 1,
+      "objection": "We've been fine without an agent.",
+      "hidden_concern": "Doing it themselves has worked, and an agent sounds like a fee for a job they already know how to do.",
+      "best_response": "If you have been fine without an agent, that is evidence, not an insult. What part, if any, was not fine, the price, the paperwork, or the strangers through the house? If all three were fine, you do not need me, and I should say that. A fee needs a part you do not want to carry. Was there a part, or should you do this one yourself too?",
+      "elim_beats": [
+        "If you have been fine without an agent, that is evidence, not an insult.",
+        "What part, if any, was not fine, the price, the paperwork, or the strangers through the house?",
+        "If all three were fine, you do not need me, and I should say that. A fee needs a part you do not want to carry.",
+        "Was there a part, or should you do this one yourself too?"
+      ],
+      "follow_up_question": "What would you refuse to repeat from the last time you did it alone?",
+      "coach_tip": "Tell them to do it themselves if nothing was unfine. Ask what they would refuse to repeat.",
+      "best_rationale": "It treats the solo success as evidence, locates the unfine part, illuminates a fee that needs a job, and sends them back to doing it alone.",
+      "wrong": [
+        {
+          "trap": "argues",
+          "text": "Fine without an agent usually means money left behind and a story you tell because it ended. I would not use one sale as the method. The fee pays for the part you cannot see. Let me show that part. Solo worked once. It is not a plan. Hire the second pair of eyes.",
+          "rationale": "It dismisses the solo success. The best answer asks what they would refuse to repeat and tells them to do it themselves if the answer is nothing."
+        },
+        {
+          "trap": "pressure",
+          "text": "The market is not the one you were fine in, and going alone this time is the expensive nostalgia. I would list it with help. Fine is the past. The paperwork is the present. Sign the conversation. You can still feel capable and have an agent.",
+          "rationale": "It threatens the market. The best answer says if price, paperwork, and strangers were all fine, they do not need an agent."
+        },
+        {
+          "trap": "generic",
+          "text": "A lot of people do fine alone. An agent is optional until the deal gets weird. I am here if it gets weird. No pressure to hire before then. Keep my number. You know your house.",
+          "rationale": "It leaves a number for the weird moment. The best answer asks whether they should do this one themselves too."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "home"
+      ],
+      "difficulty": 2,
+      "objection": "Nothing is broken.",
+      "hidden_concern": "They measure need by failure, and a working house should not be talked into a repair.",
+      "best_response": "If nothing is broken, that is a good report. Are you using broken as 'it failed,' or as 'I am tired of how it works'? A failure is a repair. Tired is optional, and I will not call tired a break so the job feels justified. Is anything actually failing? If not, I will tell you to leave it alone.",
+      "elim_beats": [
+        "If nothing is broken, that is a good report.",
+        "Are you using broken as 'it failed,' or as 'I am tired of how it works'?",
+        "A failure is a repair. Tired is optional, and I will not call tired a break so the job feels justified.",
+        "Is anything actually failing? If not, I will tell you to leave it alone."
+      ],
+      "follow_up_question": "What still works that someone has tried to call broken?",
+      "coach_tip": "Separate failed from tired. Tell them to leave it alone if nothing is failing.",
+      "best_rationale": "It accepts the report, locates failure versus fatigue, illuminates a fake break, and will say leave it alone.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "Nothing broken is what things say right before they fail, and tired systems are the ones that break in a season. I would fix it while it still works. Waiting for a break is the costly timing. Let me replace the tired part. Working is not the same as sound.",
+          "rationale": "It turns tired into a coming break. The best answer says tired is optional and will tell them to leave it alone if nothing is failing."
+        },
+        {
+          "trap": "argues",
+          "text": "It is broken, you have just adapted, and adaptation is the symptom. The door, the draft, the noise, those are breaks with good manners. Let me list them. You will recognize the list. Fine is the adaptation. The house is asking.",
+          "rationale": "It lists adaptations as breaks. The best answer asks what still works that someone tried to call broken."
+        },
+        {
+          "trap": "discounts",
+          "text": "If nothing is broken I can still do the refresh at a smaller number so it feels like maintenance instead of a repair. You do not have to call it broken to hire it. A light price keeps the definition clean. Let me quote the refresh. Optional can still be scheduled.",
+          "rationale": "It prices a refresh they did not call a failure. The best answer leaves it alone unless something is actually failing."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "insurance"
+      ],
+      "difficulty": 2,
+      "objection": "We'll deal with it if it happens.",
+      "hidden_concern": "They have a cash-or-figure-it-out plan, and it may be a real plan or a hope.",
+      "best_response": "Dealing with it when it happens is a plan, if the money would actually be there. Would the money be there, or is the plan that you would figure it out somehow? If the money would be there, you may not need the policy. If the plan is 'somehow,' the somehow is the gap, and it is fair to price only that. Which plan is it? I am willing to say you do not need me.",
+      "elim_beats": [
+        "Dealing with it when it happens is a plan, if the money would actually be there.",
+        "Would the money be there, or is the plan that you would figure it out somehow?",
+        "If the money would be there, you may not need the policy. If the plan is 'somehow,' the somehow is the gap, and it is fair to price only that.",
+        "Which plan is it? I am willing to say you do not need me."
+      ],
+      "follow_up_question": "Where would the money come from in the month it happened?",
+      "coach_tip": "Ask where the money would come from. If they have a real source, say they may not need the policy.",
+      "best_rationale": "It treats a cash plan as real, locates money versus somehow, illuminates somehow as the gap, and will decline the sale.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "Figuring it out when it happens is how people put a bill on a card at the worst rate. The policy is the figure-it-out. I would not leave a somehow in the year. Bind the small one. Dealing with it later is the expensive brand. Do it now while it is boring.",
+          "rationale": "It retires their plan. The best answer asks where the money would come from and is willing to say they do not need the policy."
+        },
+        {
+          "trap": "guilt_shame",
+          "text": "Somehow is what families say when they do not want to picture the month. The people around you would be the ones dealing with it. I would not leave them a puzzle. Buy the plan that is a plan. Hope is not a source of money.",
+          "rationale": "It shames the hope. The best answer separates a real source of money from somehow, without a lecture."
+        },
+        {
+          "trap": "overpromises",
+          "text": "If it happens we can still put coverage in place quickly, so dealing with it later is more possible than you think. Do not feel forced. I can often help after the fact. You are not as exposed as the brochure says. Call me if it happens.",
+          "rationale": "It suggests after-the-fact coverage. The best answer prices only the gap and will say they do not need it."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "travel"
+      ],
+      "difficulty": 2,
+      "objection": "I don't want to create a need I didn't have.",
+      "hidden_concern": "The conversation is manufacturing desire, and they can feel the upgrade from fine to lacking.",
+      "best_response": "You should not leave here needing a trip you did not need when you walked in. Did this conversation show a real constraint, or did it make an ordinary trip feel shabby? If it made the ordinary one feel shabby, that was me, and you should ignore it. A trip is a want. I will not turn it into a hole. Do you want to keep the trip you already meant to take, or drop the upgrade?",
+      "elim_beats": [
+        "You should not leave here needing a trip you did not need when you walked in.",
+        "Did this conversation show a real constraint, or did it make an ordinary trip feel shabby?",
+        "If it made the ordinary one feel shabby, that was me, and you should ignore it. A trip is a want. I will not turn it into a hole.",
+        "Do you want to keep the trip you already meant to take, or drop the upgrade?"
+      ],
+      "follow_up_question": "What felt fine about your trips before we started talking?",
+      "coach_tip": "If you made a fine trip feel shabby, say so and drop the upgrade.",
+      "best_rationale": "It refuses manufactured need, locates a real constraint versus a made-up lack, illuminates the seller's effect, and drops the upgrade.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "The need was already there, and the conversation only named it. Going back to the ordinary trip is how you unsee a better one. I would book the version you felt. The feeling is the information. Do not talk yourself back into fine. Hold the better one.",
+          "rationale": "It locks the manufactured feeling. The best answer asks what felt fine before the conversation and lets them drop the upgrade."
+        },
+        {
+          "trap": "argues",
+          "text": "You did have the need. You called it fine because nobody had shown the difference. That is not manufacturing. That is information. Keep the new standard. The old trip was the compromise. I would not apologize for raising it. Book the raised one.",
+          "rationale": "It argues they were lacking. The best answer says a trip is a want and will not turn it into a hole."
+        },
+        {
+          "trap": "generic",
+          "text": "We can keep it light. Travel is a want and that is okay. If you feel pressure, ignore it. The better version is there if you want it later. No need to decide you were wrong. I am easy.",
+          "rationale": "It half-drops the pressure and keeps the better version alive. The best answer offers to keep the trip they meant or drop the upgrade."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "general"
+      ],
+      "difficulty": 2,
+      "objection": "The free version is enough.",
+      "hidden_concern": "They have a working free option, and the paid one needs a difference they can feel.",
+      "best_response": "If the free version is enough, you should keep it. What does the free one not do, on a day you actually notice? A paid step is only a need if that day matters. If you never notice, the free version is the right product. Want to name the day, or stay on free?",
+      "elim_beats": [
+        "If the free version is enough, you should keep it.",
+        "What does the free one not do, on a day you actually notice?",
+        "A paid step is only a need if that day matters. If you never notice, the free version is the right product.",
+        "Want to name the day, or stay on free?"
+      ],
+      "follow_up_question": "When did the free version last get in your way?",
+      "coach_tip": "If they never notice the limit, tell them to stay on free. Do not demo them into a lack.",
+      "best_rationale": "It blesses free, locates a noticed limit, illuminates unnoticed as enough, and lets them stay.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "Free is enough until the day it blocks you, and that day is why the paid version exists. I would not wait to feel the wall. Upgrade now while the move is easy. Enough is the word people use before the limit. Take the paid step. It is the grown version.",
+          "rationale": "It predicts the wall. The best answer asks when the free version last got in the way and lets them stay."
+        },
+        {
+          "trap": "argues",
+          "text": "Free versions are the sample, not the product, and calling a sample enough is how people stay on the wrong side of the feature. You are noticing less because you adapted. The paid one is the need. Let me show the blocked feature. Adaptation is not satisfaction.",
+          "rationale": "It redefines enough. The best answer says if they never notice, free is the right product."
+        },
+        {
+          "trap": "discounts",
+          "text": "If free is almost enough, I can discount the paid one until the difference feels trivial. You should not pay full price to leave a free plan. Tell me the number that makes the jump obvious. I would rather bridge it. Almost enough can become the paid plan today.",
+          "rationale": "It discounts a gap they have not named. The best answer asks them to name the day or stay on free."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "auto"
+      ],
+      "difficulty": 2,
+      "objection": "We only buy what is urgent.",
+      "hidden_concern": "Urgency is the household rule, and a non-urgent car feels like a violation of it.",
+      "best_response": "Only buying what is urgent is a clear rule. Is this urgent, or are you being asked to break the rule for a nicer version? If it is not urgent, do not buy it. A nicer car is not an emergency, and I will not rename it into one. If something about the current car is actually urgent, name it. Otherwise keep the rule.",
+      "elim_beats": [
+        "Only buying what is urgent is a clear rule.",
+        "Is this urgent, or are you being asked to break the rule for a nicer version?",
+        "If it is not urgent, do not buy it. A nicer car is not an emergency, and I will not rename it into one.",
+        "If something about the current car is actually urgent, name it. Otherwise keep the rule."
+      ],
+      "follow_up_question": "What was the last purchase that earned the word urgent?",
+      "coach_tip": "Do not rename a nicer car as urgent. Ask what last earned the word.",
+      "best_rationale": "It keeps the rule, locates urgency versus a nicer version, illuminates a false emergency, and tells them not to buy.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "Waiting for urgent is how you buy the wrong car on a bad day, so the smart urgent is the one you choose. This is urgent enough. The rule is costing you selection. I would make an exception. Drive it. Urgent is a feeling you can update.",
+          "rationale": "It breaks the rule. The best answer says a nicer car is not an emergency and tells them not to buy if it is not urgent."
+        },
+        {
+          "trap": "guilt_shame",
+          "text": "A household that only buys in a crisis lives from crisis to crisis. You can choose before the smoke. The rule sounds responsible and it is reactive. Be early once. The family will survive a non-urgent decision. Take the car.",
+          "rationale": "It shames the rule. The best answer asks what last earned the word urgent and lets them keep the rule."
+        },
+        {
+          "trap": "generic",
+          "text": "Urgency is a good filter. If this is not urgent, we can wait. Cars have a way of becoming urgent. I will check in later. No need to force a rule break. The option will be here.",
+          "rationale": "It agrees and schedules a check-in that treats the rule as temporary. The best answer tells them to keep the rule."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "network"
+      ],
+      "difficulty": 2,
+      "objection": "I am not trying to build anything.",
+      "hidden_concern": "They heard a business, and they may have wanted a product or nothing.",
+      "best_response": "Then we should not build anything. That is a complete answer. Did you want a product for yourself, or did the conversation become a business you did not ask for? If it became a business, that was too far. There is no income requirement and no team. A product you do not want is also a no. Do you want the product only, or do you want to stop?",
+      "elim_beats": [
+        "Then we should not build anything. That is a complete answer.",
+        "Did you want a product for yourself, or did the conversation become a business you did not ask for?",
+        "If it became a business, that was too far. There is no income requirement and no team. A product you do not want is also a no.",
+        "Do you want the product only, or do you want to stop?"
+      ],
+      "follow_up_question": "What sentence made this sound like something you had to build?",
+      "coach_tip": "Stop the business frame. Offer product-only or a full stop. No team and no income.",
+      "best_rationale": "It accepts not building, locates a product versus a forced business, illuminates income as absent, and offers a stop.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "You do not have to build much, and that is the point people miss. A small start still counts. You can keep it tiny and it grows if you want. Not building is the fear, not the model. Take the small kit. Tiny is still building, and tiny is fine.",
+          "rationale": "It keeps the build. The best answer says not building is a complete answer, with no team and no income."
+        },
+        {
+          "trap": "guilt_shame",
+          "text": "Not trying to build anything is a sentence people use when they have decided not to want more. You do not have to announce a company. You also do not have to shrink. Look at the product as a door. Refusing every door is its own decision. Leave it open.",
+          "rationale": "It shames the refusal. The best answer asks what sentence made it sound like something they had to build."
+        },
+        {
+          "trap": "overpromises",
+          "text": "You can build nothing and still see extra income if the people around you ask, so not building is compatible with the upside. Take the product. The rest is optional and often shows up anyway. You will not have to try. The upside is the quiet part.",
+          "rationale": "It sneaks income into not building. The best answer says there is no income requirement and lets them stop."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "realestate"
+      ],
+      "difficulty": 2,
+      "objection": "The place we have is livable.",
+      "hidden_concern": "Livable is the achievement, and a new house sounds like ingratitude or risk.",
+      "best_response": "Livable is a real achievement. I will not talk you out of a place that works. Is livable what you want, or is there a part of the day the place makes harder? If the day works, you do not need a move. If one part of the day is hard, we can look only at that, and still decide to stay. Do you want to stay, or name the hard part and keep the right to stay anyway?",
+      "elim_beats": [
+        "Livable is a real achievement. I will not talk you out of a place that works.",
+        "Is livable what you want, or is there a part of the day the place makes harder?",
+        "If the day works, you do not need a move. If one part of the day is hard, we can look only at that, and still decide to stay.",
+        "Do you want to stay, or name the hard part and keep the right to stay anyway?"
+      ],
+      "follow_up_question": "What part of an ordinary day is harder than it should be, if any?",
+      "coach_tip": "Let them stay. Ask about one part of the day, and keep the right to stay after they name it.",
+      "best_rationale": "It honors livable, locates a hard part of the day, illuminates staying as success, and does not force a search.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "Livable is what people say before they see how much house the same payment can buy, and the market will not keep the better day on hold. Let me show you one. You can keep yours. Seeing it is the need. Livable becomes small the hour you tour. Book Saturday.",
+          "rationale": "It uses a tour to shrink livable. The best answer says if the day works, they do not need a move."
+        },
+        {
+          "trap": "guilt_shame",
+          "text": "Staying in livable when you could have better is a modest story you may resent in five years. The household can want more than shelter. I would not make livable the ceiling. Look. You have earned a place that does more than work. Do not settle.",
+          "rationale": "It calls staying settling. The best answer lets them name a hard part and still stay."
+        },
+        {
+          "trap": "generic",
+          "text": "Livable matters. If you ever want more, I can run a search. No need to move for the sake of it. I will keep an eye out. Sometimes the right house finds the person who was only livable. I will send one if it appears.",
+          "rationale": "It keeps an eye out they did not ask for. The best answer asks what part of the day is harder and then allows staying."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "general"
+      ],
+      "difficulty": 3,
+      "objection": "Need is a word salespeople use.",
+      "hidden_concern": "The word itself is the tell, and using it again will prove the point.",
+      "best_response": "Then I will not use the word need. You are right about how it gets used. What word would be honest here, a want, a convenience, or a no? I can live with any of the three. A convenience you do not want is a no. I will not smuggle need back in with a softer noun. Which word do you want on the table?",
+      "elim_beats": [
+        "Then I will not use the word need. You are right about how it gets used.",
+        "What word would be honest here, a want, a convenience, or a no?",
+        "I can live with any of the three. A convenience you do not want is a no. I will not smuggle need back in with a softer noun.",
+        "Which word do you want on the table?"
+      ],
+      "follow_up_question": "What did a salesperson call a need that you still resent?",
+      "coach_tip": "Drop the word. Ask them to pick want, convenience, or no. Do not sneak need back in.",
+      "best_rationale": "It retires the word, locates an honest label, illuminates a smuggled need, and lets them name the label.",
+      "wrong": [
+        {
+          "trap": "defensive",
+          "text": "I use the word because sometimes it is accurate, and not every person who says need is working you. Let me show the actual gap and you can pick a different word after. The label is not the trick. The gap is. Hear the gap. Then rename it if you want.",
+          "rationale": "It keeps the gap speech. The best answer asks what a salesperson called a need that they still resent, and drops the word."
+        },
+        {
+          "trap": "pressure",
+          "text": "Call it whatever you want, and still do it, because the label is the stall. Need, want, convenience, the result is the same purchase. I will use your word in the note. The action is today. Do not hide a yes inside a vocabulary complaint. Sign it as a want.",
+          "rationale": "It keeps the purchase and swaps labels. The best answer lets convenience they do not want be a no."
+        },
+        {
+          "trap": "generic",
+          "text": "I can say want instead of need. The point is whether it helps. Words are flexible. Let us look at the helpful part. I am not attached to the vocabulary. You will feel the difference. We can keep going.",
+          "rationale": "It swaps the word and keeps the pitch. The best answer asks which word they want on the table and stops smuggling."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "insurance"
+      ],
+      "difficulty": 3,
+      "objection": "If I needed it, I would already have it.",
+      "hidden_concern": "Their own inaction is the proof, and a seller who pathologizes the delay will lose.",
+      "best_response": "Not having it can mean you do not need it. That reading is allowed. Has anything changed since you decided not to buy it, or is today the same as that day? If today is the same, you still do not need it, and I should not create a change with a story. If something changed, we can look only at the change. Did something change? If not, we can stop.",
+      "elim_beats": [
+        "Not having it can mean you do not need it. That reading is allowed.",
+        "Has anything changed since you decided not to buy it, or is today the same as that day?",
+        "If today is the same, you still do not need it, and I should not create a change with a story. If something changed, we can look only at the change.",
+        "Did something change? If not, we can stop."
+      ],
+      "follow_up_question": "What would count as a real change, in your life rather than in my pitch?",
+      "coach_tip": "Ask if anything changed. If nothing did, stop. Do not invent a change.",
+      "best_rationale": "It allows the original decision, locates a real change, illuminates a manufactured one, and stops when today matches that day.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "People delay what they need for years, so already-not-having-it is not evidence. The delay is the risk. I would treat today as the day it changes. You needed it then too. Let us correct the delay. The absence is the clue. Bind it.",
+          "rationale": "It treats delay as proof of need. The best answer says if today is the same, they still do not need it."
+        },
+        {
+          "trap": "guilt_shame",
+          "text": "Needing something and not getting it is a habit, and the habit is not wisdom. You would already have it if someone had made it easy. Let me be that. Do not confuse procrastination with a decision. The need did not expire. Finish it.",
+          "rationale": "It calls the decision procrastination. The best answer asks what would count as a real change in their life, not in the pitch."
+        },
+        {
+          "trap": "generic",
+          "text": "Maybe, and maybe the moment is just arriving. We can review it lightly. If you still do not need it, no harm. A fresh look is free. I will keep it short. You might surprise yourself.",
+          "rationale": "It requests a fresh look to create a surprise need. The best answer stops if nothing changed."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "home"
+      ],
+      "difficulty": 3,
+      "objection": "Do not invent a problem.",
+      "hidden_concern": "They have watched a look turn into a list, and the list felt like the sales method.",
+      "best_response": "I will not invent one. A look that creates a list is the thing you are refusing. What would count as invented, a maybe, a cosmetic note, or anything that is not already failing? I will tell you only what is failing, and I will say if nothing is. A maybe does not go on the list. Do you want that kind of look, or no look at all?",
+      "elim_beats": [
+        "I will not invent one. A look that creates a list is the thing you are refusing.",
+        "What would count as invented, a maybe, a cosmetic note, or anything that is not already failing?",
+        "I will tell you only what is failing, and I will say if nothing is. A maybe does not go on the list.",
+        "Do you want that kind of look, or no look at all?"
+      ],
+      "follow_up_question": "What got added to a list once that you knew was not failing?",
+      "coach_tip": "Leave maybes off the list. Say if nothing is failing. Offer no look.",
+      "best_rationale": "It refuses invention, locates the tell, illuminates a maybe as excluded, and allows no look.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "I have to mention what might fail, or I am hiding it, so the list will include maybes and you can sort them. That is not invention. That is a thorough look. Let me walk it. You can decline the maybes after you hear them. Thorough is the service. The list protects you.",
+          "rationale": "It puts maybes on the list. The best answer says a maybe does not go on the list and offers no look at all."
+        },
+        {
+          "trap": "defensive",
+          "text": "I do not invent problems, and the request is a little insulting to a trade that finds real ones. If I see it, I will say it. You will have to trust the seeing. I am not a script. Let me look. The problems are either there or they are not. I do not need a speech about invention.",
+          "rationale": "It asks for trust instead of a rule. The best answer asks what got added to a list that was not failing."
+        },
+        {
+          "trap": "generic",
+          "text": "We will only talk about real issues. I am not here to upsell a fear. A straight look is the offer. You will see I am plain. Let us walk the house. I will keep it tight.",
+          "rationale": "It promises plain and still walks without defining invented. The best answer defines invented as a maybe, a cosmetic note, or anything not already failing."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "travel"
+      ],
+      "difficulty": 3,
+      "objection": "Fine is the goal. Do not upgrade my life.",
+      "hidden_concern": "An upgrade feels like a judgment that their trips, and maybe their life, are small.",
+      "best_response": "Fine can be the goal. I will not upgrade your life. Is there a part of the trip you want easier, or do you want the same trip left alone? If you want it left alone, I should not show you a better one. Comparison is how fine gets insulted. Do you want the same trip booked cleanly, or nothing from me?",
+      "elim_beats": [
+        "Fine can be the goal. I will not upgrade your life.",
+        "Is there a part of the trip you want easier, or do you want the same trip left alone?",
+        "If you want it left alone, I should not show you a better one. Comparison is how fine gets insulted.",
+        "Do you want the same trip booked cleanly, or nothing from me?"
+      ],
+      "follow_up_question": "What upgrade have you been offered that felt like an insult?",
+      "coach_tip": "Do not show a better trip. Offer the same trip booked cleanly, or nothing.",
+      "best_rationale": "It accepts fine as the goal, locates easier versus left alone, illuminates comparison as an insult, and offers the same trip or nothing.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "Fine is the goal until you see the trip that makes fine look like a compromise, and I would be doing you a disservice not to show it. One look. You can keep fine. Most people do not. Let me pull the upgrade. Your life can take a better week. It is not an insult.",
+          "rationale": "It shows the upgrade. The best answer will not show a better trip and offers the same one booked cleanly or nothing."
+        },
+        {
+          "trap": "guilt_shame",
+          "text": "Refusing an upgrade as a point of pride keeps people in trips they complain about later. Fine is not a personality. You can want a better week without betraying who you are. Let me show it. The refusal is the smallness. The trip is just a trip.",
+          "rationale": "It calls the refusal small. The best answer asks what upgrade felt like an insult."
+        },
+        {
+          "trap": "generic",
+          "text": "We can keep it modest. Fine trips are great. If a small upgrade appears I will mention it lightly. No life renovation. I know the line. Let us plan the usual and I will stay careful.",
+          "rationale": "It reserves the right to mention an upgrade. The best answer offers the same trip or nothing."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "network"
+      ],
+      "difficulty": 3,
+      "objection": "I will not buy a solution for a feeling.",
+      "hidden_concern": "The pitch was emotional, and they want a concrete job or a no.",
+      "best_response": "You should not buy a feeling. I will not sell one. Is there a concrete job the product does, or was the conversation only a mood? If it was a mood, do not buy it. If there is a job, it has to be one you can name without a story about who you could become. There is no feeling of income in it. Name the job, or we stop.",
+      "elim_beats": [
+        "You should not buy a feeling. I will not sell one.",
+        "Is there a concrete job the product does, or was the conversation only a mood?",
+        "If it was a mood, do not buy it. If there is a job, it has to be one you can name without a story about who you could become. There is no feeling of income in it.",
+        "Name the job, or we stop."
+      ],
+      "follow_up_question": "What feeling were you being sold that you do not want to pay for?",
+      "coach_tip": "Require a named job. If the conversation was a mood, stop. No identity and no income.",
+      "best_rationale": "It refuses to sell a feeling, locates a job versus a mood, illuminates identity as the trap, and stops without a named job.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "The feeling is the early signal of the job, so do not separate them. People who wait for a purely practical reason never start. Buy the product and the feeling will become a result. I will not apologize for the mood. The mood is honest. Take the kit.",
+          "rationale": "It sells the feeling. The best answer says if it was a mood, do not buy it, and there is no feeling of income."
+        },
+        {
+          "trap": "guilt_shame",
+          "text": "Refusing every feeling is how practical people miss the thing that would have lightened the week. You are allowed to buy a better day. It is not frivolous. The concrete job is that your day changes. Let yourself want that. The strictness is the wall.",
+          "rationale": "It turns a better day into the job. The best answer asks what feeling they were being sold and requires a job they can name without a story about who they could become."
+        },
+        {
+          "trap": "generic",
+          "text": "We can stay practical. The product does a job, and the feeling is a bonus you can ignore. Read the label. If it fits a job you have, fine. If not, also fine. I will send the practical page. You can decide from that.",
+          "rationale": "It still sends a page after a mood conversation. The best answer says name the job or stop."
+        }
+      ]
+    }
+  ]
+}

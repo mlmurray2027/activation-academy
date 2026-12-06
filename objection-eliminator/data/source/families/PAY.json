@@ -1,0 +1,720 @@
+{
+  "family": {
+    "what_the_buyer_needs": "A buyer worried about how the money moves needs the monthly number, the total, and a way out, all visible at once, with no penalty for choosing the smaller commitment.",
+    "elim_playbook": {
+      "empathize": "Treat the payment as the part they have to live with. Do not wave it away as 'just the monthly.'",
+      "locate": "Ask what amount would feel comfortable, and what they are afraid happens if the plan changes.",
+      "illuminate": "Put the total and the term beside the payment. A lower monthly number can cost more, and they should see that before they pick.",
+      "move_forward": "Offer one written picture of payment, total, and the exit. No is acceptable."
+    },
+    "coach_tip": "Never hide the total behind a friendly payment. The honest comparison is the close.",
+    "avoid": [
+      "Stretching the term to manufacture a yes",
+      "Saying the payment is all that matters",
+      "Rushing a signature before the exit terms are clear"
+    ]
+  },
+  "objections": [
+    {
+      "seed": true,
+      "industries": [
+        "auto"
+      ],
+      "difficulty": 2,
+      "objection": "What's the monthly payment? That's all I care about.",
+      "hidden_concern": "They live month to month, and a total they cannot see feels like a trap hiding behind a small number.",
+      "best_response": "Totally understand, the monthly number is what you live with. What monthly amount would feel comfortable, not just possible? I'll show you what gets you there, and I'll also put the total and the term right next to it, because a lower payment over more months can cost more overall. You should see both before you pick. Sound fair?",
+      "elim_beats": [
+        "Totally understand, the monthly number is what you live with.",
+        "What monthly amount would feel comfortable, not just possible?",
+        "I'll show you what gets you there, and I'll also put the total and the term right next to it, because a lower payment over more months can cost more overall. You should see both before you pick.",
+        "Sound fair?"
+      ],
+      "follow_up_question": "How long do you plan to keep this car?",
+      "coach_tip": "Ask for comfortable, not possible. Then put the total beside the payment before they choose.",
+      "best_rationale": "It honors the monthly life, locates a comfortable number, illuminates that a longer term can cost more, and asks permission to show both.",
+      "wrong": [
+        {
+          "trap": "ignores",
+          "text": "I can get the payment wherever you need it. Tell me the monthly number that feels easy and I will stretch the term until it lands there, because that is the only figure you will see on the statement. We can look at the paperwork after you are happy with the payment.",
+          "rationale": "It hides the total behind the payment they asked for. The best answer puts the total and the term beside that number before they pick."
+        },
+        {
+          "trap": "pressure",
+          "text": "Payments like this do not sit around, and the rate I can offer today is the one that makes the monthly number work. If we wait to study the total, the payment you like may not be here when you come back. Let's lock the monthly figure while it is still the one you wanted.",
+          "rationale": "It uses the payment they want as a reason to skip the total. The best answer says they should see both before they pick."
+        },
+        {
+          "trap": "over_explains",
+          "text": "Financing has a rate, a term, a money factor or an APR, fees that can be rolled in, and a residual if we are talking about a lease, and each of those moves the monthly number in a different direction. I could walk the whole formula so you see why the payment is what it is, and then we can decide.",
+          "rationale": "It lectures the formula instead of asking what feels comfortable. The best answer asks for that number and shows the total next to it."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "general"
+      ],
+      "difficulty": 1,
+      "objection": "Can I just put this on a card?",
+      "hidden_concern": "A card feels reversible and private, and a payment plan feels like a new relationship they did not ask for.",
+      "best_response": "A card is fine if that is how you want to pay. Are you hoping the card keeps it simple, or that you can change your mind more easily? A card can be simpler, and it can also be the more expensive way to carry the same purchase if the balance sits. You should pick the one you will actually clear. I can show the card total next to a short plan. Use whichever you would pay off.",
+      "elim_beats": [
+        "A card is fine if that is how you want to pay.",
+        "Are you hoping the card keeps it simple, or that you can change your mind more easily?",
+        "A card can be simpler, and it can also be the more expensive way to carry the same purchase if the balance sits. You should pick the one you will actually clear.",
+        "I can show the card total next to a short plan. Use whichever you would pay off."
+      ],
+      "follow_up_question": "Do you usually clear a card, or does a balance tend to stay?",
+      "coach_tip": "Do not talk them out of the card. Ask whether they clear it.",
+      "best_rationale": "It allows the card, locates simplicity versus reversibility, illuminates a sitting balance, and offers both pictures.",
+      "wrong": [
+        {
+          "trap": "argues",
+          "text": "Putting it on a card is usually the expensive way to buy this, and I would not recommend it. People tell themselves the card is simpler and then pay interest to a bank for a purchase they could have structured once. Let me put you on the plan instead, because that is the responsible version.",
+          "rationale": "It argues them off the card. The best answer lets them use the card if that is how they will actually pay it off."
+        },
+        {
+          "trap": "pressure",
+          "text": "If you are going to use a card, we should run it today while the price is the one we quoted. Waiting means I may have to re-quote, and the card approval you have right now is the cleanest way to finish this. I can take the number whenever you are ready.",
+          "rationale": "It rushes the charge. The best answer shows the card total beside a short plan and lets them choose."
+        },
+        {
+          "trap": "generic",
+          "text": "We take cards, checks, and plans. Whatever is easiest for you works for us, and plenty of people put the whole thing on a card without a problem. Just let me know which way you want to go and I will set it up.",
+          "rationale": "It lists methods and never asks whether a balance stays. The best answer asks if they clear the card."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "home"
+      ],
+      "difficulty": 1,
+      "objection": "Do you need a deposit before you start?",
+      "hidden_concern": "A deposit feels like paying a stranger before any work exists, and they have lost one before.",
+      "best_response": "You should not hand over money before you know what it buys. Is the worry the size of the deposit, or paying anything before you can see work? A deposit only makes sense if it is tied to materials you could point at, and if the rest waits until the work is actually there. I can write what the deposit covers and what you still hold. If that page is not fair, do not pay it.",
+      "elim_beats": [
+        "You should not hand over money before you know what it buys.",
+        "Is the worry the size of the deposit, or paying anything before you can see work?",
+        "A deposit only makes sense if it is tied to materials you could point at, and if the rest waits until the work is actually there.",
+        "I can write what the deposit covers and what you still hold. If that page is not fair, do not pay it."
+      ],
+      "follow_up_question": "What would you need to see before any money left your account?",
+      "coach_tip": "Tie the deposit to materials they can point at. Leave the rest unpaid.",
+      "best_rationale": "It agrees money should buy something visible, locates size versus timing, illuminates a materials-only deposit, and offers a written split they can refuse.",
+      "wrong": [
+        {
+          "trap": "defensive",
+          "text": "The deposit is standard and it is not a trick. I have crews and suppliers to schedule, and people who hesitate at the deposit are usually the ones who have never hired a real company. I am not going to start a job with nothing on the books.",
+          "rationale": "It scolds the hesitation. The best answer writes what the deposit covers and lets them refuse the page."
+        },
+        {
+          "trap": "pressure",
+          "text": "I can hold a start date, but only with a deposit this week, because the material order will not sit. If we wait until you feel perfectly comfortable, the opening I have moves to someone else. A small deposit today keeps your place.",
+          "rationale": "It uses the schedule to force the deposit. The best answer says not to pay a page that is not fair."
+        },
+        {
+          "trap": "overpromises",
+          "text": "You will get every dollar back if you are unhappy, so the deposit is really just a placeholder. Nothing about paying it locks you in, and I will make it right if the job is not what you pictured.",
+          "rationale": "It promises a refund the paperwork may not give. The best answer writes exactly what they still hold."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "insurance"
+      ],
+      "difficulty": 1,
+      "objection": "I don't want to be locked into a long contract.",
+      "hidden_concern": "The term feels like a trapdoor, and they are picturing a penalty they cannot see.",
+      "best_response": "A long lock you cannot leave is a fair thing to refuse. What length would feel reasonable, and what are you afraid happens if you need to stop? The useful fact is the exit, not the slogan on the term. If leaving costs more than staying, you should know that number before you start. I will show the term and the cost to leave, side by side. If the exit is ugly, do not sign.",
+      "elim_beats": [
+        "A long lock you cannot leave is a fair thing to refuse.",
+        "What length would feel reasonable, and what are you afraid happens if you need to stop?",
+        "The useful fact is the exit, not the slogan on the term. If leaving costs more than staying, you should know that number before you start.",
+        "I will show the term and the cost to leave, side by side. If the exit is ugly, do not sign."
+      ],
+      "follow_up_question": "What would make you want out in the first year?",
+      "coach_tip": "Read the exit cost before you praise the term. Ugly exits should kill the sale.",
+      "best_rationale": "It honors the refusal, locates length versus the fear of stopping, illuminates the exit cost, and tells them not to sign an ugly exit.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "The longer term is where the better rate lives, and once you pick the short one you cannot get that rate back without starting over. I would take the term that saves you money and not worry about a leave you may never use. Most people stay.",
+          "rationale": "It pushes the long term. The best answer shows the cost to leave and says not to sign if that cost is ugly."
+        },
+        {
+          "trap": "overpromises",
+          "text": "You can leave whenever you want, so the contract length is basically a formality. I would not let a term stop you, and we are easy about people who need to pause. Sign the one with the better price.",
+          "rationale": "It invents an easy exit. The best answer puts the real cost to leave beside the term."
+        },
+        {
+          "trap": "generic",
+          "text": "Contracts are just how coverage is written. You are not really locked in the way it sounds, and people renew because it works, not because they are trapped. I can email the term if you want to skim it.",
+          "rationale": "It soothes without the exit number. The best answer asks what would make them want out."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "travel"
+      ],
+      "difficulty": 1,
+      "objection": "Are there fees you have not mentioned yet?",
+      "hidden_concern": "They have been surprised at the end of a booking, and a smooth quote now feels unfinished.",
+      "best_response": "If a fee shows up later, that is on me, not on you. Which surprise has burned you before, a resort fee, a change, or something at the end? A price that still has unnamed fees is not a price. You should see included, extra, and optional before you send any money. I will list those three lines. If I cannot, do not pay a deposit.",
+      "elim_beats": [
+        "If a fee shows up later, that is on me, not on you.",
+        "Which surprise has burned you before, a resort fee, a change, or something at the end?",
+        "A price that still has unnamed fees is not a price. You should see included, extra, and optional before you send any money.",
+        "I will list those three lines. If I cannot, do not pay a deposit."
+      ],
+      "follow_up_question": "What fee showed up on a past trip that you had not planned for?",
+      "coach_tip": "Name included, extra, and optional out loud. Do not say 'that is everything' without the list.",
+      "best_rationale": "It takes the blame for a late fee, locates the past surprise, illuminates an unfinished price, and withholds the deposit until the list exists.",
+      "wrong": [
+        {
+          "trap": "defensive",
+          "text": "I do not hide fees. My quotes include what they say they include, and it is frustrating to be treated like the last site that surprised you. If you read the line I sent, the number is the number. I am happy to re-send it.",
+          "rationale": "It defends the quote instead of listing extras. The best answer asks which surprise burned them and will not take a deposit without the three lines."
+        },
+        {
+          "trap": "over_explains",
+          "text": "Suppliers sometimes add resort fees, baggage, transfers, and taxes on their own clock, and the industry has never been great at showing them in one place. I can explain how each supplier tends to work so you understand why a quote cannot always be a single number.",
+          "rationale": "It explains the industry. The best answer lists included, extra, and optional for this trip."
+        },
+        {
+          "trap": "pressure",
+          "text": "The fare I am holding will not wait while we itemize every possible extra. Pay the deposit and I will send the fee list tonight, and if something looks wrong we can adjust. Waiting for a perfect list is how the price moves.",
+          "rationale": "It takes money before the list. The best answer says not to pay a deposit without it."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "auto"
+      ],
+      "difficulty": 1,
+      "objection": "Can we skip the down payment?",
+      "hidden_concern": "Cash today is the pain, and they want the car without emptying the account that pays everything else.",
+      "best_response": "Skipping cash today is reasonable if the rest of the month still works. Is the down payment competing with a bill, or do you just not want money tied up in the car? Zero down can be honest, and it usually raises the monthly number or the total. You should see that trade before you celebrate the zero. I can show zero down beside a small down. Pick the one that leaves the month intact.",
+      "elim_beats": [
+        "Skipping cash today is reasonable if the rest of the month still works.",
+        "Is the down payment competing with a bill, or do you just not want money tied up in the car?",
+        "Zero down can be honest, and it usually raises the monthly number or the total. You should see that trade before you celebrate the zero.",
+        "I can show zero down beside a small down. Pick the one that leaves the month intact."
+      ],
+      "follow_up_question": "What would a down payment take money away from?",
+      "coach_tip": "Show the trade. Do not cheer for zero down.",
+      "best_rationale": "It allows skipping cash, locates a bill versus tied-up money, illuminates the higher monthly or total, and offers both pictures.",
+      "wrong": [
+        {
+          "trap": "discounts",
+          "text": "We can skip the down payment and I will sharpen the monthly number so it still feels like a win. I would rather move the cash around than have a down payment be the reason you leave in the car you already drive. Let me see how close I can get.",
+          "rationale": "It hides the trade by promising a sharper payment. The best answer shows zero down beside a small down, including what each costs."
+        },
+        {
+          "trap": "pressure",
+          "text": "Zero down is the offer that gets the car home today, and I would not overthink where the cash would have gone. You can always pay extra later if you want the total down. Let's do the zero and get you on the road.",
+          "rationale": "It rushes zero down. The best answer asks what the cash would be taken from."
+        },
+        {
+          "trap": "argues",
+          "text": "You should put money down. Skipping it is how people end up owing more than the car is worth, and I do not like setting a deal up that way. Bring what you can and we will make the payment responsible.",
+          "rationale": "It argues for cash they may need for a bill. The best answer lets the month stay intact."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "general"
+      ],
+      "difficulty": 1,
+      "objection": "I only want to know whether there is interest.",
+      "hidden_concern": "Interest feels like the catch, and a vague 'it depends' sounds like there is one.",
+      "best_response": "You should know if interest is in the price. That is a fair line. Are you trying to avoid any interest at all, or interest you cannot see? If there is interest, it belongs on the page next to the payment, as a dollar amount, not as a feeling. If there is none, I should be able to say none. I will write the interest in dollars or write zero. If I hedge, do not sign.",
+      "elim_beats": [
+        "You should know if interest is in the price. That is a fair line.",
+        "Are you trying to avoid any interest at all, or interest you cannot see?",
+        "If there is interest, it belongs on the page next to the payment, as a dollar amount, not as a feeling. If there is none, I should be able to say none.",
+        "I will write the interest in dollars or write zero. If I hedge, do not sign."
+      ],
+      "follow_up_question": "What would a fair interest number look like, even if the answer is zero?",
+      "coach_tip": "Say the dollar amount or say zero. Do not say 'it depends' and move on.",
+      "best_rationale": "It treats interest as a fair question, locates any versus hidden, illuminates dollars versus a feeling, and refuses a hedge.",
+      "wrong": [
+        {
+          "trap": "over_explains",
+          "text": "Interest depends on the term, the rate, the credit tier, and whether we are talking about a promo window, and I can explain each of those so you see it is not a trick so much as a structure. Most people stop caring once the payment is comfortable.",
+          "rationale": "It buries the question in structure. The best answer writes the interest in dollars or writes zero."
+        },
+        {
+          "trap": "ignores",
+          "text": "The payment is the number that matters, and interest is already inside it, so you do not really need a separate figure. If the monthly amount works, the interest has already been handled. We can focus on what you will actually pay each month.",
+          "rationale": "It hides interest inside the payment. The best answer puts interest on the page as dollars."
+        },
+        {
+          "trap": "defensive",
+          "text": "There is no catch, and I am not hiding interest. I wish people would ask what they are getting instead of assuming the financing is where I make it up. The rate is the rate.",
+          "rationale": "It defends intent. The best answer offers a written zero or a written dollar amount."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "realestate"
+      ],
+      "difficulty": 1,
+      "objection": "What happens to the rate if I wait until next month?",
+      "hidden_concern": "They are trying to time the payment, and a scare about rates will feel like pressure.",
+      "best_response": "Waiting a month can be sensible. I will not pretend I know next month's rate. Is the wait about the rate, or about not being ready to own the payment yet? A rate I cannot promise should not be the reason you hurry. The reason to move is only if the payment you can live with is already in front of you. We can rerun the payment when you are ready. If next month is worse, you will see it then and still be allowed to pass.",
+      "elim_beats": [
+        "Waiting a month can be sensible. I will not pretend I know next month's rate.",
+        "Is the wait about the rate, or about not being ready to own the payment yet?",
+        "A rate I cannot promise should not be the reason you hurry. The reason to move is only if the payment you can live with is already in front of you.",
+        "We can rerun the payment when you are ready. If next month is worse, you will see it then and still be allowed to pass."
+      ],
+      "follow_up_question": "What would 'ready for the payment' look like for you?",
+      "coach_tip": "Refuse to forecast the rate. Ask whether they are ready for the payment at all.",
+      "best_rationale": "It allows the wait, locates rate versus readiness, illuminates that an unknown rate is a bad reason to hurry, and keeps the right to pass.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "Rates have been moving, and next month is a gamble I would not take with a payment you already like. I have watched people wait for a better number and come back to a worse one. If the payment works today, I would lock it.",
+          "rationale": "It scares them with a rate they cannot know. The best answer says not to hurry for a rate nobody can promise."
+        },
+        {
+          "trap": "overpromises",
+          "text": "I can hold today's rate for you, so waiting costs nothing. Lock it in your mind as the number, and we will still have it next month if you want it. There is no risk in taking the weekend.",
+          "rationale": "It promises a rate hold it may not have. The best answer reruns the payment later and still allows a no."
+        },
+        {
+          "trap": "generic",
+          "text": "Rates change, that is the market. I would not overthink a month, and we can talk whenever you are ready to look at numbers again. Just do not wait forever.",
+          "rationale": "It shrugs at the market and adds a soft push. The best answer asks what ready for the payment means."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "auto"
+      ],
+      "difficulty": 2,
+      "objection": "The financing feels like the trick.",
+      "hidden_concern": "They trust the car more than the math, and a friendly payment sounds like where the profit hides.",
+      "best_response": "If the financing feels like the trick, we should slow the financing down. What part feels tricky, the rate, the term, or a fee you cannot find on the page? A payment you cannot rebuild from the price, the rate, and the term is not a payment you should take. The trick, if there is one, lives in the number I cannot show you how to rebuild. Sit with me while we rebuild it. If a number appears that I cannot explain, walk.",
+      "elim_beats": [
+        "If the financing feels like the trick, we should slow the financing down.",
+        "What part feels tricky, the rate, the term, or a fee you cannot find on the page?",
+        "A payment you cannot rebuild from the price, the rate, and the term is not a payment you should take. The trick, if there is one, lives in the number I cannot show you how to rebuild.",
+        "Sit with me while we rebuild it. If a number appears that I cannot explain, walk."
+      ],
+      "follow_up_question": "Which number on the page do you trust the least?",
+      "coach_tip": "Rebuild price, rate, and term in front of them. Invite them to walk if a number appears.",
+      "best_rationale": "It slows the financing, locates the tricky part, illuminates an unrebuilt payment, and tells them to walk if a number will not explain itself.",
+      "wrong": [
+        {
+          "trap": "defensive",
+          "text": "The financing is not a trick, and I am tired of that being the assumption the moment a payment looks friendly. The lender sets the rate, I do not invent it, and the page is the page. You can read it yourself if you do not want to take my word.",
+          "rationale": "It defends the desk. The best answer rebuilds the payment with them and tells them to walk if a number will not explain itself."
+        },
+        {
+          "trap": "over_explains",
+          "text": "There is a buy rate and a sell rate and a reserve and a term, and I can teach the whole desk so you see that a payment is just arithmetic, not a trick. Once you understand the industry you will feel better about signing the one we built.",
+          "rationale": "It teaches the desk instead of rebuilding this page. The best answer asks which number they trust least."
+        },
+        {
+          "trap": "pressure",
+          "text": "The finance office is backed up, and if we do not sign the payment we built, I have to start the approval over. The feeling that it is a trick is just unfamiliar paperwork. Let's finish it while the approval is still warm.",
+          "rationale": "It rushes the signature. The best answer slows the financing down on purpose."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "travel"
+      ],
+      "difficulty": 2,
+      "objection": "I don't want to finance a vacation.",
+      "hidden_concern": "A trip on payments feels irresponsible, and they do not want to be paying for a week that is already over.",
+      "best_response": "Paying for a trip after you are home can feel backwards. I get that. Are you trying to avoid any balance, or a balance that outlives the trip? If the trip would still be on a bill when you are back at work, that is a real reason to wait or to shrink the trip. Financing is only sane if the bill is gone on a date you choose. We can price a trip you can pay before you leave. If that trip is too small, wait.",
+      "elim_beats": [
+        "Paying for a trip after you are home can feel backwards. I get that.",
+        "Are you trying to avoid any balance, or a balance that outlives the trip?",
+        "If the trip would still be on a bill when you are back at work, that is a real reason to wait or to shrink the trip. Financing is only sane if the bill is gone on a date you choose.",
+        "We can price a trip you can pay before you leave. If that trip is too small, wait."
+      ],
+      "follow_up_question": "What date would you want the trip paid off by?",
+      "coach_tip": "Offer a smaller trip they can pay before departure. Do not glamorize financing a vacation.",
+      "best_rationale": "It agrees a leftover bill feels backwards, locates any balance versus a leftover one, illuminates a date the bill must die, and allows waiting.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "Everyone finances trips now, and the monthly amount is small enough that you will not feel it when you are home. If you wait until you can pay cash, the dates you want will be gone. A short plan lets you go now.",
+          "rationale": "It normalizes a bill that outlives the trip. The best answer prices a trip they can pay before they leave, or tells them to wait."
+        },
+        {
+          "trap": "guilt_shame",
+          "text": "Refusing to finance a vacation you clearly want is how people postpone their own life. You work hard, and a payment is not a moral failure. I would rather see you go than watch you talk yourself out of it.",
+          "rationale": "It shames the refusal. The best answer treats a leftover bill as a real reason to shrink or wait."
+        },
+        {
+          "trap": "discounts",
+          "text": "If financing is the part you hate, I can cut the trip price until you can put it on a debit card today. I would rather discount than have you miss the dates because of a principle about payments.",
+          "rationale": "It discounts instead of asking when they want it paid off. The best answer may tell them the cash trip is too small and they should wait."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "insurance"
+      ],
+      "difficulty": 2,
+      "objection": "The monthly premium is fine until something else hits.",
+      "hidden_concern": "The premium fits only the calm month, and they are picturing the month when another bill arrives.",
+      "best_response": "A premium that only fits a calm month is not really affordable. What is the something else you are picturing, a car, a medical bill, or a slow month at work? If that hit would make the premium the bill you skip, we should not pretend the calm month is the plan. The useful premium is the one you would still pay in the messy month. Want me to price that smaller one? If even that fails the messy month, we pause.",
+      "elim_beats": [
+        "A premium that only fits a calm month is not really affordable.",
+        "What is the something else you are picturing, a car, a medical bill, or a slow month at work?",
+        "If that hit would make the premium the bill you skip, we should not pretend the calm month is the plan. The useful premium is the one you would still pay in the messy month.",
+        "Want me to price that smaller one? If even that fails the messy month, we pause."
+      ],
+      "follow_up_question": "What bill, if it landed this year, would make this premium the one you drop?",
+      "coach_tip": "Price the messy month, not the calm one. Pausing is a successful answer.",
+      "best_rationale": "It rejects the calm-month test, locates the hit they picture, illuminates the premium they would still pay, and allows a pause.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "The premium is low enough that even a messy month can absorb it, and waiting until life is calm is how people stay uninsured. I would start now and adjust later if a bill shows up. You can always reduce it.",
+          "rationale": "It argues the messy month away. The best answer prices the premium they would still pay, and pauses if even that fails."
+        },
+        {
+          "trap": "generic",
+          "text": "Premiums are built to be manageable. If the number looks fine today, you will probably be fine later, and we can revisit if something changes. Most households make it work.",
+          "rationale": "It uses the calm month as the plan. The best answer asks which bill would make them drop this one."
+        },
+        {
+          "trap": "overpromises",
+          "text": "If something else hits, we will figure the premium out so you are not stuck. I am not going to let a bad month knock you off a policy you need. Sign the one that fits today.",
+          "rationale": "It promises future flexibility it may not have. The best answer tests the messy month now."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "general"
+      ],
+      "difficulty": 2,
+      "objection": "I hate owing anyone money.",
+      "hidden_concern": "Debt itself is the objection, not the product, and a payment plan feels like a personal failure.",
+      "best_response": "Not wanting to owe anyone is a clean rule. I will not talk you out of it. Is the rule about all debt, or about owing for something that does not last? If the rule is real, the only honest options are pay in full or do not buy. A payment plan you would resent is a bad plan even if the math works. We can look at paying in full. If that does not work, the right move is to wait, not to finance.",
+      "elim_beats": [
+        "Not wanting to owe anyone is a clean rule. I will not talk you out of it.",
+        "Is the rule about all debt, or about owing for something that does not last?",
+        "If the rule is real, the only honest options are pay in full or do not buy. A payment plan you would resent is a bad plan even if the math works.",
+        "We can look at paying in full. If that does not work, the right move is to wait, not to finance."
+      ],
+      "follow_up_question": "Where did the rule about not owing money come from?",
+      "coach_tip": "Honor the rule. Offer pay-in-full or waiting, and do not sneak in a plan.",
+      "best_rationale": "It respects the rule, locates all debt versus debt on something that fades, illuminates resentment, and offers full pay or a wait.",
+      "wrong": [
+        {
+          "trap": "argues",
+          "text": "Owing money on something useful is not the same as bad debt, and treating every payment like a moral problem keeps people from tools they need. A structured plan is not the same as being in debt. Let me show you a short one.",
+          "rationale": "It argues with the rule. The best answer offers pay-in-full or waiting, and will not sneak in a plan."
+        },
+        {
+          "trap": "guilt_shame",
+          "text": "Hating debt is fine until it leaves your family exposed. I would not let a feeling about owing money outrank a bill you cannot pay in cash when something breaks. A payment is the adult version.",
+          "rationale": "It shames the rule. The best answer calls the rule clean and offers to wait."
+        },
+        {
+          "trap": "discounts",
+          "text": "If owing money is the issue, I can reduce the price until you can pay it in full today. I would rather cut the number than have a principle stop a purchase you already want.",
+          "rationale": "It jumps to a discount. The best answer asks whether the rule is about all debt and may simply say wait."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "auto"
+      ],
+      "difficulty": 2,
+      "objection": "Your payment is only lower because the term is longer.",
+      "hidden_concern": "They caught the tradeoff and will distrust any answer that pretends the lower payment is a gift.",
+      "best_response": "You are right. A longer term is the usual way a payment gets smaller. How long are you actually willing to owe on this car? If the longer term outlives how long you want the car, the lower payment is a worse deal. The payment only wins if you would keep the car for that whole term. I can show the shorter term even though the payment is higher. Pick the one that matches how long you will keep it.",
+      "elim_beats": [
+        "You are right. A longer term is the usual way a payment gets smaller.",
+        "How long are you actually willing to owe on this car?",
+        "If the longer term outlives how long you want the car, the lower payment is a worse deal. The payment only wins if you would keep the car for that whole term.",
+        "I can show the shorter term even though the payment is higher. Pick the one that matches how long you will keep it."
+      ],
+      "follow_up_question": "How many years do you usually keep a car?",
+      "coach_tip": "Agree with them immediately. Then match the term to how long they keep a car.",
+      "best_rationale": "It admits the mechanic, locates how long they will owe, illuminates a term that outlives the car, and offers the higher, shorter payment.",
+      "wrong": [
+        {
+          "trap": "defensive",
+          "text": "The term is longer because that is how you asked me to hit a payment, not because I am hiding the cost. If you want a shorter term, the payment goes up, and then we are back to the number you said you could not do. I built what you asked for.",
+          "rationale": "It gets defensive about a fair catch. The best answer agrees and asks how long they are willing to owe."
+        },
+        {
+          "trap": "ignores",
+          "text": "A lower payment is still a lower payment, and the term is just the structure that gets you there. You can always pay it off early if you want the total down. I would take the comfortable monthly number and not obsess over the calendar.",
+          "rationale": "It shrugs off the longer term. The best answer says the lower payment loses if they will not keep the car that long."
+        },
+        {
+          "trap": "pressure",
+          "text": "The longer term is what gets you approved and into the car this weekend. Shortening it now means a payment the lender may not like, and we would be starting over. Let's keep the payment you already liked.",
+          "rationale": "It protects the long term. The best answer offers the shorter, higher payment on purpose."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "travel"
+      ],
+      "difficulty": 2,
+      "objection": "I need the cancellation terms before I pay anything.",
+      "hidden_concern": "They will not buy flexibility they cannot read, and a deposit before the terms feels like a forfeit.",
+      "best_response": "You should read the cancellation terms before any money moves. I would. What kind of change are you planning for, a date change, or a full cancel? Terms you have not read are not protection. The deposit is only reasonable after you know what you lose if the trip moves. I will send the cancel page before I ask for a card. If it is harsh, do not pay.",
+      "elim_beats": [
+        "You should read the cancellation terms before any money moves. I would.",
+        "What kind of change are you planning for, a date change, or a full cancel?",
+        "Terms you have not read are not protection. The deposit is only reasonable after you know what you lose if the trip moves.",
+        "I will send the cancel page before I ask for a card. If it is harsh, do not pay."
+      ],
+      "follow_up_question": "What would make you need to cancel this trip?",
+      "coach_tip": "Send the cancel page first. Do not take a card 'to hold it' while they read.",
+      "best_rationale": "It agrees the terms come first, locates the change they fear, illuminates unread protection, and refuses the card until the page is read.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "I can send the terms, but the fare will not hold without a deposit. Put a card down and read tonight, and if the terms are harsh we will deal with it. Waiting to read is how the price you like disappears.",
+          "rationale": "It takes the card before the page. The best answer sends the cancel terms first and says not to pay if they are harsh."
+        },
+        {
+          "trap": "overpromises",
+          "text": "Cancellation is flexible, so you can pay and sort the wording later. I would not let the fine print hold up a trip you want, and we are reasonable when plans change. The deposit is safe.",
+          "rationale": "It summarizes terms they have not seen. The best answer lets them read the page and refuse it."
+        },
+        {
+          "trap": "accepts_stall",
+          "text": "Of course, read everything and email me when you are ready. There is no rush, and I will be here whenever the terms feel comfortable. Take all the time you need.",
+          "rationale": "It is polite and ends the conversation. The best answer still sends the page and asks what would make them cancel."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "home"
+      ],
+      "difficulty": 2,
+      "objection": "Can you bill me after the work is done?",
+      "hidden_concern": "They want the leverage of unpaid work, because paying early has burned them.",
+      "best_response": "Paying when the work is done is a fair instinct. What would 'done' mean to you, a result you can see, or the crew being gone? Billing at the end is reasonable when done is something you can check. It is less reasonable if materials have to be bought before that day. We can split it: materials when they arrive, the rest when you say the result is there. If that split is not enough leverage, do not hire me.",
+      "elim_beats": [
+        "Paying when the work is done is a fair instinct.",
+        "What would 'done' mean to you, a result you can see, or the crew being gone?",
+        "Billing at the end is reasonable when done is something you can check. It is less reasonable if materials have to be bought before that day.",
+        "We can split it: materials when they arrive, the rest when you say the result is there. If that split is not enough leverage, do not hire me."
+      ],
+      "follow_up_question": "What would you need to see before the last payment felt safe?",
+      "coach_tip": "Offer materials, then the rest. Let them keep the last payment as leverage.",
+      "best_rationale": "It honors pay-at-the-end, locates their test of done, illuminates materials versus leverage, and lets them refuse the split.",
+      "wrong": [
+        {
+          "trap": "defensive",
+          "text": "I do not start jobs I have not been paid to start. Billing everything at the end is how contractors get stiffed, and I am not going to apologize for a deposit. If you need the work, the schedule starts when the deposit does.",
+          "rationale": "It refuses the leverage they want. The best answer splits materials and a last payment they still hold."
+        },
+        {
+          "trap": "pressure",
+          "text": "The calendar is the reason I need money now. If you want the crew this month, the billing has to start before the work, not after. I can be flexible on the amount, not on the timing.",
+          "rationale": "It uses the calendar to take the leverage away. The best answer lets them refuse the split."
+        },
+        {
+          "trap": "overpromises",
+          "text": "You will not pay a dollar until you are thrilled, so billing at the end is exactly how I work. I am not worried about it, and you can hold every payment until the last nail. Let's book the start.",
+          "rationale": "It promises a terms page it may not have. The best answer names materials now and the rest when they see the result."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "auto"
+      ],
+      "difficulty": 3,
+      "objection": "What if I lose my job halfway through the payments?",
+      "hidden_concern": "The payment is a bet on income they do not fully trust, and a default is the picture in their head.",
+      "best_response": "That is a serious question, and it should be answered before a payment exists. How steady is the income the payment would depend on, really? A payment that fails if work dips is not a payment to take. The honest options are a smaller one you could cover from savings for a while, or no payment. If even the small one needs the job to be perfect, do not take the car. I would rather say that now.",
+      "elim_beats": [
+        "That is a serious question, and it should be answered before a payment exists.",
+        "How steady is the income the payment would depend on, really?",
+        "A payment that fails if work dips is not a payment to take. The honest options are a smaller one you could cover from savings for a while, or no payment.",
+        "If even the small one needs the job to be perfect, do not take the car. I would rather say that now."
+      ],
+      "follow_up_question": "How many months of this payment could you cover if work stopped?",
+      "coach_tip": "Ask how many months they could cover. If the answer is none, tell them not to take the car.",
+      "best_rationale": "It takes the fear seriously, locates real steadiness, illuminates a payment that needs a perfect job, and will refuse the sale.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "If you plan around losing a job, you will never buy a car. The payment fits the income you have today, and that is the income we can underwrite. Let's not borrow trouble that has not happened.",
+          "rationale": "It dismisses the risk. The best answer asks how many months they could cover and may tell them not to take the car."
+        },
+        {
+          "trap": "overpromises",
+          "text": "If you lost the job, we would work something out so you are not stranded. Lenders have hardship options, and I would not put you in a payment I thought you would default on. You will be fine.",
+          "rationale": "It promises a workout it cannot guarantee. The best answer uses savings months as the test."
+        },
+        {
+          "trap": "guilt_shame",
+          "text": "Assuming you will lose your job is a bleak way to make a decision your family needs. A car that gets you to work is how the job stays. I would not let fear of a layoff pick your vehicle.",
+          "rationale": "It shames the question. The best answer calls it serious and answers it before a payment exists."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "general"
+      ],
+      "difficulty": 3,
+      "objection": "Once I add the interest, the total is a different purchase.",
+      "hidden_concern": "They finally did the math, and the payment they liked has turned into a number they do not respect.",
+      "best_response": "Then we should talk about the total, not the payment you liked a minute ago. What total would still feel like the purchase you thought you were making? If interest turns it into a different purchase, the lower payment did its job of hiding that. You are allowed to want the smaller purchase back. I can rebuild it as a shorter term or a smaller product. If neither total is one you respect, do not buy it.",
+      "elim_beats": [
+        "Then we should talk about the total, not the payment you liked a minute ago.",
+        "What total would still feel like the purchase you thought you were making?",
+        "If interest turns it into a different purchase, the lower payment did its job of hiding that. You are allowed to want the smaller purchase back.",
+        "I can rebuild it as a shorter term or a smaller product. If neither total is one you respect, do not buy it."
+      ],
+      "follow_up_question": "What total did you have in your head before the interest showed up?",
+      "coach_tip": "Agree the total is the purchase. Do not pull them back to the payment.",
+      "best_rationale": "It switches to the total, locates the purchase they thought they were making, illuminates the hiding, and allows not buying.",
+      "wrong": [
+        {
+          "trap": "ignores",
+          "text": "The total looks bigger because that is how interest reads on paper, but you will never write a check for the total. You will write the payment, and the payment is the one that fits. I would not let a lifetime number scare you off a monthly one.",
+          "rationale": "It hides the total again. The best answer says the total is the purchase and lets them not buy it."
+        },
+        {
+          "trap": "defensive",
+          "text": "The interest is the lender, not a markup I slipped in. I am not going to apologize for a total that is just the math of a term you asked to be small. If you want a different total, the payment changes.",
+          "rationale": "It defends the math they already understood. The best answer asks what total they had in their head."
+        },
+        {
+          "trap": "pressure",
+          "text": "Interest is the cost of doing it now instead of someday, and someday has a cost too. The total is not going to shrink if you wait, and the payment you qualified for is the one in front of us. I would sign the payment.",
+          "rationale": "It pressures the total they do not respect. The best answer offers a shorter term, a smaller product, or no purchase."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "insurance"
+      ],
+      "difficulty": 3,
+      "objection": "I don't want a new bill my spouse will see.",
+      "hidden_concern": "The payment is also a household argument, and they are afraid of being blamed for it.",
+      "best_response": "A bill that shows up as a surprise at home is a real problem, not a paperwork problem. Are you hoping to avoid the bill, or avoid telling them about the bill? A policy you have to hide is a policy that will blow up later, even if the premium is small. The kinder path is a number you can explain together, or no policy. We can write the premium in one plain sentence you could read to them. If you would not read it, do not start the policy.",
+      "elim_beats": [
+        "A bill that shows up as a surprise at home is a real problem, not a paperwork problem.",
+        "Are you hoping to avoid the bill, or avoid telling them about the bill?",
+        "A policy you have to hide is a policy that will blow up later, even if the premium is small. The kinder path is a number you can explain together, or no policy.",
+        "We can write the premium in one plain sentence you could read to them. If you would not read it, do not start the policy."
+      ],
+      "follow_up_question": "What would they ask first if they saw the draft?",
+      "coach_tip": "Do not help them hide a bill. Offer a sentence they could read out loud, or no policy.",
+      "best_rationale": "It names the household surprise, locates hiding versus avoiding, illuminates a later blow-up, and requires a sentence they would actually read.",
+      "wrong": [
+        {
+          "trap": "ignores",
+          "text": "We can draft it from an account they do not watch, so the bill does not have to become a conversation. Plenty of people set coverage up first and explain it after it is already protecting the house. The premium is small enough to disappear.",
+          "rationale": "It helps hide the bill. The best answer says a hidden policy blows up later and offers a sentence they could read, or no policy."
+        },
+        {
+          "trap": "pressure",
+          "text": "If you wait to get a spouse comfortable, the month you needed the coverage is the month you will not have it. Start it, and the conversation is easier once it is already in place. You can always cancel after you talk.",
+          "rationale": "It uses fear to skip the conversation. The best answer will not start a policy they would not explain."
+        },
+        {
+          "trap": "guilt_shame",
+          "text": "Hiding a bill that protects the family is the part I would be more worried about than the premium. They deserve to know, and delaying the policy so you can manage their reaction is not fair to them.",
+          "rationale": "It shames the fear. The best answer treats the surprise as a real problem and offers a sentence or a stop."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "auto"
+      ],
+      "difficulty": 3,
+      "objection": "The lease looks cheaper, and I don't trust that.",
+      "hidden_concern": "The cheaper lease payment looks like a missing cost, and they are waiting for the mileage, the wear, or the end.",
+      "best_response": "A cheaper lease should not be trusted until you see why it is cheaper. What are you afraid is missing, the miles, the end of the lease, or what you owe if you leave early? A lease is cheaper monthly because you do not own the car at the end, and because limits you have not read can become bills. If those limits do not match how you drive, the cheap payment is the expensive one. I will put the lease limits next to a purchase payment. If the limits annoy you, do not lease it.",
+      "elim_beats": [
+        "A cheaper lease should not be trusted until you see why it is cheaper.",
+        "What are you afraid is missing, the miles, the end of the lease, or what you owe if you leave early?",
+        "A lease is cheaper monthly because you do not own the car at the end, and because limits you have not read can become bills. If those limits do not match how you drive, the cheap payment is the expensive one.",
+        "I will put the lease limits next to a purchase payment. If the limits annoy you, do not lease it."
+      ],
+      "follow_up_question": "How many miles do you actually drive in a year?",
+      "coach_tip": "Put miles, wear, and the end-of-lease bill beside the cheap payment before they relax.",
+      "best_rationale": "It distrusts the cheap payment with them, locates the missing piece, illuminates ownership and limits, and tells them not to lease if the limits annoy them.",
+      "wrong": [
+        {
+          "trap": "ignores",
+          "text": "The lease is cheaper because that is the benefit, and most people never hit the limits they worry about. I would take the lower payment and enjoy the car. You can decide about owning one later, when you know you like it.",
+          "rationale": "It treats the cheap payment as the benefit. The best answer puts the limits beside it and says not to lease if the limits annoy them."
+        },
+        {
+          "trap": "over_explains",
+          "text": "A lease has a residual, a money factor, a mileage allowance, a disposition fee, and wear standards, and I can teach each piece so the payment stops looking suspicious. Once you see the structure, the cheaper number makes sense and we can sign it.",
+          "rationale": "It teaches lease math instead of asking how they drive. The best answer compares limits with a purchase payment."
+        },
+        {
+          "trap": "pressure",
+          "text": "The lease special is the cheap payment, and it is not going to be here if we spend the afternoon proving it is not a trick. You have driven leases before or you have not, but the number works. I would take it while it is advertised.",
+          "rationale": "It rushes the special. The best answer will not lease a car whose limits annoy them."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "home"
+      ],
+      "difficulty": 3,
+      "objection": "I will only start if I can stop in the first month without a penalty.",
+      "hidden_concern": "They want a trial, and a penalty tells them the company expects them to feel stuck.",
+      "best_response": "Wanting a month with a real exit is a fair test of whether we should start. What would you need to see in that month to know it was right? If the first month has a penalty, it is not a trial, it is a commitment with a costume. You should know the real cost to stop before you call it flexible. I will write the first-month exit as a dollar amount. If I cannot make it zero, and zero is your rule, do not start.",
+      "elim_beats": [
+        "Wanting a month with a real exit is a fair test of whether we should start.",
+        "What would you need to see in that month to know it was right?",
+        "If the first month has a penalty, it is not a trial, it is a commitment with a costume. You should know the real cost to stop before you call it flexible.",
+        "I will write the first-month exit as a dollar amount. If I cannot make it zero, and zero is your rule, do not start."
+      ],
+      "follow_up_question": "What would 'this was a mistake' look like thirty days in?",
+      "coach_tip": "Write the exit as dollars. If it is not zero and zero is their rule, say do not start.",
+      "best_rationale": "It treats the trial as fair, locates the proof they need, illuminates a costume commitment, and will refuse the start.",
+      "wrong": [
+        {
+          "trap": "overpromises",
+          "text": "You can stop whenever you want in the first month, so there is no real penalty to worry about. I would not hold a customer who wanted out. Start it, and the exit is there if you need it.",
+          "rationale": "It promises a zero penalty it may not have. The best answer writes the exit in dollars and says not to start if it is not zero."
+        },
+        {
+          "trap": "pressure",
+          "text": "The first month is when the schedule is available, and building a custom exit delays the crew. Penalties are standard and almost nobody uses them. I would start and not negotiate a hypothetical cancel.",
+          "rationale": "It shrugs off the penalty. The best answer calls a penalized first month a commitment in a costume."
+        },
+        {
+          "trap": "defensive",
+          "text": "I do not trap people with penalties, and asking for a free month before any work starts is a hard way to begin a job. The agreement is fair. If you want the work, the agreement is how it starts.",
+          "rationale": "It defends the agreement. The best answer asks what mistake would look like at thirty days and prices the exit."
+        }
+      ]
+    }
+  ]
+}

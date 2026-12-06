@@ -1,0 +1,720 @@
+{
+  "family": {
+    "what_the_buyer_needs": "A buyer who wants proof needs a person in a similar spot, a question they chose, and the option to talk without the seller in the room.",
+    "elim_playbook": {
+      "empathize": "Treat the request for proof as one of the best ways to learn. Do not be hurt that your word is not enough.",
+      "locate": "Ask what they would ask the other person, and whose situation is closest to theirs.",
+      "illuminate": "A curated story is advertising. A matched person, including someone who struggled, is evidence.",
+      "move_forward": "Offer a call this week, with you on it or not. If you cannot produce a willing person, say so and let them walk."
+    },
+    "coach_tip": "Ask what they want to ask before you pick the reference. Offer to leave the call.",
+    "avoid": [
+      "Coaching the reference before the call",
+      "Substituting a testimonial for a person",
+      "Hiding a customer who left"
+    ]
+  },
+  "objections": [
+    {
+      "seed": true,
+      "industries": [
+        "general"
+      ],
+      "difficulty": 2,
+      "objection": "Can I talk to someone who's actually done this?",
+      "hidden_concern": "They do not want to be first or alone, and a brochure cannot answer what a peer would.",
+      "best_response": "Absolutely, that is one of the best ways to learn. What would you want to ask them? That helps me match you with someone whose situation is like yours. I will check with [a client willing to talk] and set up a call this week. Would you like me on the call, or would you rather talk privately?",
+      "elim_beats": [
+        "Absolutely, that is one of the best ways to learn.",
+        "What would you want to ask them?",
+        "That helps me match you with someone whose situation is like yours. I will check with [a client willing to talk] and set up a call this week.",
+        "Would you like me on the call, or would you rather talk privately?"
+      ],
+      "follow_up_question": "Whose situation would be closest to yours?",
+      "coach_tip": "Ask what they would ask, match the situation, and offer to stay off the call.",
+      "best_rationale": "It welcomes the request, locates the question and the match, illuminates a real person rather than a story, and lets them talk privately.",
+      "wrong": [
+        {
+          "trap": "over_explains",
+          "text": "I can do better than one person. I will send three case studies, a video, and a scorecard so you get more proof than a single call. Volume is safer. Read those this week and you will not need to bother a client. The packet is the conversation. I am protecting their time and yours.",
+          "rationale": "It substitutes a packet for a person. The best answer asks what they would ask and sets up a call with someone whose situation is close, with the seller off the line if they want."
+        },
+        {
+          "trap": "pressure",
+          "text": "References take a week and the decision does not, so let me summarize what clients say and we can move. They would tell you it worked. I will intro you after you start, when the question is more useful. A call before a yes is a stall. Trust the pattern. We can enroll today.",
+          "rationale": "It delays the proof until after the yes. The best answer sets the call this week and lets them talk privately."
+        },
+        {
+          "trap": "defensive",
+          "text": "My word should be enough after this conversation, and a reference is a bit of an audit. I will send a testimonial if you insist. Clients are busy. You are asking me to spend their time because of a general distrust. Read the reviews. They are the same conversation without the scheduling.",
+          "rationale": "It is audited and offers a testimonial. The best answer calls the request one of the best ways to learn and asks whose situation is closest."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "general"
+      ],
+      "difficulty": 1,
+      "objection": "Do you have references?",
+      "hidden_concern": "They want names they could actually call, not a slide of logos.",
+      "best_response": "Yes, if by references you mean people you can speak to, not logos. What would you want a reference to confirm? I will ask [a client willing to talk] only if they are willing, and I will not hand you a list of people who did not agree. Do you want one conversation, or is a name you can look up enough? If I cannot do either, I will say so.",
+      "elim_beats": [
+        "Yes, if by references you mean people you can speak to, not logos.",
+        "What would you want a reference to confirm?",
+        "I will ask [a client willing to talk] only if they are willing, and I will not hand you a list of people who did not agree.",
+        "Do you want one conversation, or is a name you can look up enough? If I cannot do either, I will say so."
+      ],
+      "follow_up_question": "What would a reference have to say for you to believe the rest?",
+      "coach_tip": "Offer a willing person or a public name. Do not hand over people who did not agree to be called.",
+      "best_rationale": "It defines a real reference, locates the confirmation, illuminates consent, and admits if neither option exists.",
+      "wrong": [
+        {
+          "trap": "generic",
+          "text": "We have great references and happy clients across the board. I will email a page of quotes. Logos are on the site. That usually settles it. Let me know if you need anything else. The reputation is the reference.",
+          "rationale": "It sends quotes and logos. The best answer asks what a reference would have to say and offers one willing conversation or a public name."
+        },
+        {
+          "trap": "pressure",
+          "text": "References are for later in the process, and asking up front slows a straightforward yes. I will intro you after you are a client, when it is appropriate. Start, and the proof becomes your own. Other people's time is the scarce part. Decide on the fit you already heard.",
+          "rationale": "It withholds references until after the sale. The best answer says if they cannot offer a conversation or a public name, they will say so."
+        },
+        {
+          "trap": "overpromises",
+          "text": "Every client will take your call, and they will all say the same good thing, so pick any name on the site. I am not worried. You will hear a chorus. Call two. It will be unanimous. Then we can get on with it.",
+          "rationale": "It promises a chorus and unsupervised names. The best answer asks only people who agreed, and asks what the buyer needs confirmed."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "insurance"
+      ],
+      "difficulty": 1,
+      "objection": "I want to see results, not a brochure.",
+      "hidden_concern": "The brochure is the opposite of proof, and a claim story they cannot check is still a brochure.",
+      "best_response": "A brochure is not a result. I will not send you one as if it were. What result would count, a paid claim, a price you can compare, or a person who filed? I can show the public record or a person who will talk about a claim. I cannot show you someone else's private bill. Which of those is enough? If neither is, do not buy from a brochure, including mine.",
+      "elim_beats": [
+        "A brochure is not a result. I will not send you one as if it were.",
+        "What result would count, a paid claim, a price you can compare, or a person who filed?",
+        "I can show the public record or a person who will talk about a claim. I cannot show you someone else's private bill.",
+        "Which of those is enough? If neither is, do not buy from a brochure, including mine."
+      ],
+      "follow_up_question": "What result have you been shown before that turned out not to be one?",
+      "coach_tip": "Do not send the brochure. Offer a public record or a person, and say what you cannot show.",
+      "best_rationale": "It rejects the brochure, locates the result that counts, illuminates privacy limits, and allows not buying.",
+      "wrong": [
+        {
+          "trap": "over_explains",
+          "text": "I will send the brochure plus an illustration of a claim so you can see a result in numbers. Illustrations are how this industry shows outcomes. Read the hypothetical. It is carefully built. You will see the result without bothering a claimant. The page is enough.",
+          "rationale": "It sends an illustration. The best answer asks what result they were shown before that was not one, and offers a record or a person."
+        },
+        {
+          "trap": "defensive",
+          "text": "The brochure has the results in it, and dismissing it is dismissing the only compliant way I can share them. I am not hiding. Privacy is the reason it looks like marketing. Read page four. That is the result. Do not ask me to break a claimant's privacy for a feeling.",
+          "rationale": "It argues the brochure is the result. The best answer says it cannot show someone else's private bill and will not pretend the brochure is proof."
+        },
+        {
+          "trap": "pressure",
+          "text": "Results take a claim you do not want to need, so waiting to see one is waiting for a bad year. The brochure is the responsible preview. Enroll and the result is that nothing happens. That is the win. Do not interview a stranger's disaster. Sign.",
+          "rationale": "It makes the absence of a claim the proof. The best answer lets them not buy from a brochure."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "travel"
+      ],
+      "difficulty": 1,
+      "objection": "Has anyone like me done this?",
+      "hidden_concern": "They need a peer, not a highlight reel of a different kind of traveler.",
+      "best_response": "Like you matters more than a glowing stranger. What would 'like you' include, the ages, the budget, or the kind of trip you actually enjoy? If I have [a client in that spot], I will ask them. If I do not, I will not dress up a different trip as if it were yours. Want me to look for that match, or do you want me to say I do not have one?",
+      "elim_beats": [
+        "Like you matters more than a glowing stranger.",
+        "What would 'like you' include, the ages, the budget, or the kind of trip you actually enjoy?",
+        "If I have [a client in that spot], I will ask them. If I do not, I will not dress up a different trip as if it were yours.",
+        "Want me to look for that match, or do you want me to say I do not have one?"
+      ],
+      "follow_up_question": "What would make a traveler's story useless to you?",
+      "coach_tip": "Define like you before you pick a story. Say when you do not have the match.",
+      "best_rationale": "It prioritizes the match, locates the likeness, illuminates a dressed-up mismatch, and allows an honest miss.",
+      "wrong": [
+        {
+          "trap": "generic",
+          "text": "Lots of people like you take this trip. Families, couples, first-timers. It is a crowd. You would fit. I will send a few reviews from mixed travelers. The pattern is the proof. You are not a special case.",
+          "rationale": "It claims a crowd. The best answer asks what would make a story useless and will not dress up a different trip."
+        },
+        {
+          "trap": "overpromises",
+          "text": "I have someone exactly like you and they loved it, so the match is easy and the ending is happy. I will connect you if you really need it, but you will hear what I am telling you. The trip fits your type. Book and you become the next example. It is a known quantity.",
+          "rationale": "It invents an exact match and a happy ending. The best answer offers to look, or to say they do not have one."
+        },
+        {
+          "trap": "pressure",
+          "text": "Waiting for a twin of your trip is how dates disappear, and close enough is the adult version of proof. I will tell you about a similar family while we hold the cabin. You can talk to them after. Similarity is not identity. Hold it. The story is close.",
+          "rationale": "It holds the cabin on a similar story. The best answer says it will not dress up a different trip as theirs."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "home"
+      ],
+      "difficulty": 1,
+      "objection": "Can I see the work in person?",
+      "hidden_concern": "Photos have lied, and a finished job they can stand in is the only proof.",
+      "best_response": "Seeing it in person is better than any photo I could send. Do you want a finished job, or a job that is still messy so you can see the middle? I will ask [a client willing to talk] if you can walk through, and I will tell you if they say no. I will not send you to a house uninvited. If nobody is willing, we can decide without a walkthrough, or not at all.",
+      "elim_beats": [
+        "Seeing it in person is better than any photo I could send.",
+        "Do you want a finished job, or a job that is still messy so you can see the middle?",
+        "I will ask [a client willing to talk] if you can walk through, and I will tell you if they say no. I will not send you to a house uninvited.",
+        "If nobody is willing, we can decide without a walkthrough, or not at all."
+      ],
+      "follow_up_question": "What would you look for in the first minute inside someone else's house?",
+      "coach_tip": "Ask whether they want the finished job or the messy middle. Never send them uninvited.",
+      "best_rationale": "It prefers a live job, locates finished versus middle, illuminates consent, and allows no walkthrough.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "Walkthroughs are rare because clients want their house back, so the photos will have to do and the schedule will not wait. I will drive you past the outside. That is close enough. Book the job. You will see your own result. Other people's living rooms are not a showroom.",
+          "rationale": "It refuses the visit. The best answer asks what they would look for in the first minute and will only go where a client invited them."
+        },
+        {
+          "trap": "overpromises",
+          "text": "Every client lets me bring the next one through, so pick a day and we will walk a perfect job. You will be impressed. I do not have to ask first. They love showing it off. Consider it scheduled. You will see the best one.",
+          "rationale": "It promises access without asking. The best answer says it will tell them if the client says no."
+        },
+        {
+          "trap": "generic",
+          "text": "We have lots of completed projects. I will text addresses and you can drive by. The work speaks. Look at the fronts. That is usually enough. Let me know what you think.",
+          "rationale": "It sends them to drive by uninvited. The best answer asks the client and allows deciding without a walkthrough."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "auto"
+      ],
+      "difficulty": 1,
+      "objection": "Numbers on a website are not proof.",
+      "hidden_concern": "The site is an ad, and a payment on a screen has already lied to them.",
+      "best_response": "A website number is an ad. I would not call it proof either. What number would you need to see on paper, the out-the-door price, the payment, or the fees? I will print that from the deal, not from the site. If the paper is worse, the paper wins and the site was the pitch. Want it printed before we talk about anything else? If I cannot print it, the number is not real.",
+      "elim_beats": [
+        "A website number is an ad. I would not call it proof either.",
+        "What number would you need to see on paper, the out-the-door price, the payment, or the fees?",
+        "I will print that from the deal, not from the site. If the paper is worse, the paper wins and the site was the pitch.",
+        "Want it printed before we talk about anything else? If I cannot print it, the number is not real."
+      ],
+      "follow_up_question": "Which website number has burned you?",
+      "coach_tip": "Print the deal number, not the site. Say the paper wins when it is worse.",
+      "best_rationale": "It demotes the site, locates the number, illuminates the paper as the winner, and refuses an unprintable figure.",
+      "wrong": [
+        {
+          "trap": "defensive",
+          "text": "Our site is accurate, and the distrust is about other dealers' ads. I can pull it up and show you it matches. The internet is the brochure and also the record. Do not lump us in. The number on the screen is the number. Let us build the deal from it.",
+          "rationale": "It defends the site. The best answer asks which website number burned them and prints the deal instead."
+        },
+        {
+          "trap": "pressure",
+          "text": "The site price is the proof and it will change if we sit here printing distrust. I can screenshot it for you. Screenshots are paper. Let us lock it. You can compare the contract after you are in the car. The ad is the offer. Do not over-verify a published number.",
+          "rationale": "It locks the ad. The best answer says if they cannot print it from the deal, the number is not real."
+        },
+        {
+          "trap": "over_explains",
+          "text": "Website numbers are generated from incentives, taxes, and a sample credit tier, and I can teach the formula so the page becomes proof. Once you see the math, the distrust drops. Give me the whiteboard. The formula is the evidence. Then we use the site number.",
+          "rationale": "It teaches the ad. The best answer prints the out-the-door figure and lets the worse paper win."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "network"
+      ],
+      "difficulty": 1,
+      "objection": "I don't want a curated success story.",
+      "hidden_concern": "They know the highlight reel, and any income story will confirm the curation.",
+      "best_response": "Then I will not tell you one. A curated win is advertising. What would count as uncurated, a person who quit, a product you can try, or nothing at all? I will not show earnings, ranks, or a best month. If the only proof I have is that story, I do not have proof. Do you want the product trial, or do you want to stop before a story starts?",
+      "elim_beats": [
+        "Then I will not tell you one. A curated win is advertising.",
+        "What would count as uncurated, a person who quit, a product you can try, or nothing at all?",
+        "I will not show earnings, ranks, or a best month. If the only proof I have is that story, I do not have proof.",
+        "Do you want the product trial, or do you want to stop before a story starts?"
+      ],
+      "follow_up_question": "What success story have you heard that left out the part you later lived?",
+      "coach_tip": "Refuse the highlight reel and the income story. Offer a product trial or a stop.",
+      "best_rationale": "It refuses the curated win, locates real evidence, illuminates earnings as not proof, and allows stopping.",
+      "wrong": [
+        {
+          "trap": "overpromises",
+          "text": "The success stories are curated because the results are real, and I can show an average that is still exciting. You will not get a fairy tale. You will get a likely income. Let me show the chart without the names. The middle of the chart is the honest version. It is still good.",
+          "rationale": "It offers a likely income. The best answer says it will not show earnings, ranks, or a best month."
+        },
+        {
+          "trap": "defensive",
+          "text": "Not every story is curated, and refusing all of them means you do not want evidence. I will tell a balanced one. It includes a struggle and then the win. That is what uncurated means. Hear it. You are rejecting the form instead of the facts.",
+          "rationale": "It tells a struggle-then-win. The best answer asks what story left out the part they later lived, and offers a product trial or a stop."
+        },
+        {
+          "trap": "pressure",
+          "text": "People who refuse stories still buy from the person who tells one well, so let me keep it short and then you can try the product. The story is thirty seconds. Then the kit. Do not make a rule that leaves you with no way to judge. Listen, then decide. The enroll is this week.",
+          "rationale": "It tells the story anyway. The best answer lets them stop before a story starts."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "realestate"
+      ],
+      "difficulty": 1,
+      "objection": "Show me a recent one, not your favorite.",
+      "hidden_concern": "The favorite sale is selected, and last month is harder to curate.",
+      "best_response": "A recent one is a better test than a favorite. I agree. How recent is recent for you, this month or this year? I will ask [a client willing to talk] from that window, and I will not swap in an older favorite if they say no. If nobody recent will talk, do you want to judge the house without my highlight, or pause?",
+      "elim_beats": [
+        "A recent one is a better test than a favorite. I agree.",
+        "How recent is recent for you, this month or this year?",
+        "I will ask [a client willing to talk] from that window, and I will not swap in an older favorite if they say no.",
+        "If nobody recent will talk, do you want to judge the house without my highlight, or pause?"
+      ],
+      "follow_up_question": "What does a favorite story leave out that a recent one might still remember?",
+      "coach_tip": "Stay inside their window. Do not swap in the favorite if the recent client says no.",
+      "best_rationale": "It prefers recent, locates the window, illuminates the favorite as a swap, and allows judging without the highlight.",
+      "wrong": [
+        {
+          "trap": "defensive",
+          "text": "My favorite is the favorite because it is the clearest, and recent sales are messier to tell. I will tell the best one. Clarity is the point of a reference. You can assume the recent ones rhyme. Do not make me dig up a half-finished story. The favorite is recent enough.",
+          "rationale": "It offers the favorite. The best answer stays in the buyer's window and will not swap if the recent client says no."
+        },
+        {
+          "trap": "pressure",
+          "text": "Recent clients are still moving boxes, so the favorite will have to do while this house is available. I will tell it quickly and we write. Recency is a luxury. The result is the same. Let us use the clean story. The house will not wait for a calendar match.",
+          "rationale": "It uses the house to skip the recent proof. The best answer lets them judge the house without the highlight or pause."
+        },
+        {
+          "trap": "overpromises",
+          "text": "I have a closing from this week and they will rave, so recent and favorite are the same person. Consider the intro done. You will get the fresh version. I know they will pick up. The story is both. Call them tonight.",
+          "rationale": "It promises a rave from this week. The best answer asks what a favorite leaves out and only asks someone inside the window."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "insurance"
+      ],
+      "difficulty": 2,
+      "objection": "Let me talk to someone who failed.",
+      "hidden_concern": "The happy client is selected, and a failure is the only unselected proof.",
+      "best_response": "Someone who failed is a fair request. Happy clients are selected. What failure do you want to hear about, a denied claim, a price jump, or a person who cancelled? I will not parade a private loss. If [a client willing to talk] will tell you why they were disappointed, I will ask. If nobody will, I should not invent a tame failure. Do you want me to ask, or is the absence of a willing person already your answer?",
+      "elim_beats": [
+        "Someone who failed is a fair request. Happy clients are selected.",
+        "What failure do you want to hear about, a denied claim, a price jump, or a person who cancelled?",
+        "I will not parade a private loss. If [a client willing to talk] will tell you why they were disappointed, I will ask. If nobody will, I should not invent a tame failure.",
+        "Do you want me to ask, or is the absence of a willing person already your answer?"
+      ],
+      "follow_up_question": "What would a too-tame failure story sound like?",
+      "coach_tip": "Do not invent a mild disappointment. Ask someone who will tell the truth, or admit nobody will.",
+      "best_rationale": "It grants the request, locates the kind of failure, illuminates a staged disappointment, and lets absence be the answer.",
+      "wrong": [
+        {
+          "trap": "defensive",
+          "text": "I do not have failures worth your time, and the request assumes a scandal. Complaints exist and they are minor. I will tell you one mild story so you feel you heard the other side. Then we can get back to the coverage. The mild one is the honest range.",
+          "rationale": "It offers a tame failure. The best answer asks what a too-tame story would sound like and will not invent one."
+        },
+        {
+          "trap": "over_explains",
+          "text": "I can explain the appeals process and the complaint ratio so you see how failure is handled without calling an unhappy person. Systems are better proof than a grievance. Read the ratio. It is low. You do not need a wounded customer. The ratio is the failure story.",
+          "rationale": "It substitutes a ratio. The best answer offers to ask a willing disappointed client or to let the absence answer."
+        },
+        {
+          "trap": "pressure",
+          "text": "Talking to someone who failed will scare you out of a policy the numbers support, and fear is not research. Let me tell you the resolution and we enroll. Secondhand anger is a bad advisor. The repaired version is the proof. Sign and you will not be the failure.",
+          "rationale": "It blocks the call. The best answer says if nobody will talk about a disappointment, that absence can be the answer."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "travel"
+      ],
+      "difficulty": 2,
+      "objection": "I want someone who is not being paid to say this.",
+      "hidden_concern": "A comped reviewer or a friend of the agency is not evidence, and they can hear the arrangement.",
+      "best_response": "If they are paid to say it, it is not the proof you asked for. Do you mean paid in money, or paid in a free trip and a relationship? I will only offer [a client willing to talk] if they are not compensated for the call. If every happy story I have was comped, I will tell you that. Want an unpaid person, or do you want to treat comped praise as no praise?",
+      "elim_beats": [
+        "If they are paid to say it, it is not the proof you asked for.",
+        "Do you mean paid in money, or paid in a free trip and a relationship?",
+        "I will only offer [a client willing to talk] if they are not compensated for the call. If every happy story I have was comped, I will tell you that.",
+        "Want an unpaid person, or do you want to treat comped praise as no praise?"
+      ],
+      "follow_up_question": "What arrangement would make a glowing review useless?",
+      "coach_tip": "Disclose comps. Offer an unpaid person or admit you only have comped praise.",
+      "best_rationale": "It rejects paid praise, locates money versus a free trip, illuminates a comped book of stories, and allows treating that as no proof.",
+      "wrong": [
+        {
+          "trap": "defensive",
+          "text": "Nobody is paid to review us, and a free familiarization trip is industry standard, not a bribe. They would say the same thing unpaid. You are looking for a conspiracy. Call the person. They will sound normal. The trip was a courtesy. It is not a payment.",
+          "rationale": "It hides the comp inside 'standard.' The best answer asks what arrangement would make a review useless and discloses it."
+        },
+        {
+          "trap": "overpromises",
+          "text": "I will find a stranger with no relationship to me who will still rave, so the payment question disappears. Give me a day. You will get an unsolicited fan. That is cleaner than a client. Then you can book. The fan is the proof.",
+          "rationale": "It promises an unsolicited fan. The best answer offers an unpaid client or treats comped praise as no praise."
+        },
+        {
+          "trap": "pressure",
+          "text": "Unpaid proof takes longer than the fare will wait, and a comped traveler is still a traveler. Call them today and hold the trip. Purity is a luxury. The story is still useful. Book the refundable rate while you do the interview. You can cancel if they sound bought.",
+          "rationale": "It holds the trip on paid praise. The best answer lets them treat comped praise as no praise."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "home"
+      ],
+      "difficulty": 2,
+      "objection": "The case study is not my house.",
+      "hidden_concern": "A prettier or simpler job is being used as a promise about their messier one.",
+      "best_response": "If the case study is not your house, it is not your proof. What about yours is different, the age, the mess, or the budget? I will not stretch a different job until it covers yours. Either I have a closer one, or we price yours as its own job with its own risks. Want me to look for the closer job, or price this one without a twin?",
+      "elim_beats": [
+        "If the case study is not your house, it is not your proof.",
+        "What about yours is different, the age, the mess, or the budget?",
+        "I will not stretch a different job until it covers yours. Either I have a closer one, or we price yours as its own job with its own risks.",
+        "Want me to look for the closer job, or price this one without a twin?"
+      ],
+      "follow_up_question": "What would a contractor's 'similar job' have to include to be similar?",
+      "coach_tip": "Do not stretch a prettier job. Price theirs on its own if you lack a twin.",
+      "best_rationale": "It rejects the mismatch, locates the difference, illuminates a stretched case, and offers a real comparable or none.",
+      "wrong": [
+        {
+          "trap": "over_explains",
+          "text": "The case study is illustrative, and I can map each step onto your house so you see the rhyme. The differences are cosmetic. The method is the proof. Let me walk the mapping. Your house is the same job in a different color. You will see it.",
+          "rationale": "It maps a different house onto theirs. The best answer asks what a similar job would have to include and will not stretch one."
+        },
+        {
+          "trap": "pressure",
+          "text": "Waiting for a twin house will push you behind a season of work, and close enough is how renovations are judged. I will note the differences and keep the price from the case study. Book the slot. Your house will look like the after photo. The method transfers.",
+          "rationale": "It keeps the case-study price. The best answer prices their house on its own when there is no twin."
+        },
+        {
+          "trap": "defensive",
+          "text": "I picked that case study because it is the closest I have, and picking it apart is not the same as it being irrelevant. No two houses match. Use it as a guide. I am not hiding a worse project. The photo is honest. Let us apply it.",
+          "rationale": "It insists on a loose match. The best answer offers to look for a closer job or to price without a twin."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "auto"
+      ],
+      "difficulty": 2,
+      "objection": "Can I talk to them without you on the line?",
+      "hidden_concern": "A supervised reference will edit themselves, and the seller's presence is the problem.",
+      "best_response": "Yes. A reference with me on the line is a weaker reference. What are you hoping they will say only if I am not listening? I will ask [a client willing to talk] if you can call them directly, and I will not brief them on your doubts. If they want me there, I will tell you that, and you can decline. Do you want the direct number if they agree, or is a supervised call a no?",
+      "elim_beats": [
+        "Yes. A reference with me on the line is a weaker reference.",
+        "What are you hoping they will say only if I am not listening?",
+        "I will ask [a client willing to talk] if you can call them directly, and I will not brief them on your doubts. If they want me there, I will tell you that, and you can decline.",
+        "Do you want the direct number if they agree, or is a supervised call a no?"
+      ],
+      "follow_up_question": "What did a seller's presence change the last time you checked a reference?",
+      "coach_tip": "Do not brief the reference. Offer a direct call or accept that a supervised one is a no.",
+      "best_rationale": "It prefers the unsupervised call, locates the hidden question, illuminates briefing as contamination, and allows a no.",
+      "wrong": [
+        {
+          "trap": "defensive",
+          "text": "I do not need to be on the line, and I also do not love being treated as someone who coaches. I will join for the introduction and drop. That is normal. They are more comfortable with a hello. You will still get the truth. Let me set the three-way and leave.",
+          "rationale": "It stays for the introduction and likely the tone. The best answer asks what a seller's presence changed last time and will not brief the reference."
+        },
+        {
+          "trap": "pressure",
+          "text": "A private call takes days of phone tag, and I can answer what they would say while we still have the car. I will text them in front of you. That is private enough. The car is the deadline. Do the text with me here. You will see I am not afraid of it.",
+          "rationale": "It keeps itself in the exchange. The best answer says a supervised call can be a no."
+        },
+        {
+          "trap": "overpromises",
+          "text": "They will say the same thing whether I am there or not, so privacy will not change a word, and I am happy to hand you the phone. You will hear a clean review. I have nothing to hide and nothing to prep. Call now from my desk. It will be glowing either way.",
+          "rationale": "It promises the content of the call. The best answer will not brief them and lets the buyer decline if the client wants the seller present."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "network"
+      ],
+      "difficulty": 2,
+      "objection": "Proof would be a person I already know.",
+      "hidden_concern": "A stranger's success is the pitch, and only an existing relationship could make it real. They also fear being asked to list friends.",
+      "best_response": "A person you already know is a higher bar, and it is a fair one. Are you hoping someone you know has tried the product, or are you hoping I will not ask you to list people? I will not ask for names. If you already know someone, you can ask them yourself. If you do not, a stranger's story is optional, and it is not income proof. Want to leave it there, with no list and no story?",
+      "elim_beats": [
+        "A person you already know is a higher bar, and it is a fair one.",
+        "Are you hoping someone you know has tried the product, or are you hoping I will not ask you to list people?",
+        "I will not ask for names. If you already know someone, you can ask them yourself. If you do not, a stranger's story is optional, and it is not income proof.",
+        "Want to leave it there, with no list and no story?"
+      ],
+      "follow_up_question": "Who would you believe, and would you be willing to ask them yourself?",
+      "coach_tip": "Do not ask for a list of friends. Let them ask someone they know, or stop. No income proof.",
+      "best_rationale": "It accepts the bar, locates product experience versus a list, illuminates a stranger as optional, and offers silence.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "The people you know are the proof you have not asked yet, so let us list three and see who has already tried it. That is research, not recruiting. I will not pitch them. Write the names. Your skepticism ends with one familiar yes. The list is the shortcut.",
+          "rationale": "It asks for names. The best answer will not ask for a list and leaves income out."
+        },
+        {
+          "trap": "overpromises",
+          "text": "Someone you know is probably already quietly using it, and once you ask you will find the proof inside your own circle. That is how this spreads honestly. Ask around. You will be surprised. I can give you the question to send. The familiar yes is coming.",
+          "rationale": "It promises a familiar yes and a script. The best answer lets them ask someone themselves or leave with no story."
+        },
+        {
+          "trap": "generic",
+          "text": "Strangers are still real people, and a person you know is a nice extra. I will intro a client and you can also ask around. Both count. Proof is proof. Let us do the intro. You can keep looking for a friend in parallel.",
+          "rationale": "It still pushes the stranger intro. The best answer offers to leave it with no list and no story."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "realestate"
+      ],
+      "difficulty": 2,
+      "objection": "Reviews are not the same as a conversation.",
+      "hidden_concern": "Stars are anonymous and editable, and they want a voice that can answer a follow-up.",
+      "best_response": "A review cannot answer a follow-up. A conversation can. What follow-up would you ask that a star rating cannot hold? I will ask [a client willing to talk] if they will take that question. I will not send you more stars as a substitute. If they will not talk, do you want to decide on the house without my reviews, or pause?",
+      "elim_beats": [
+        "A review cannot answer a follow-up. A conversation can.",
+        "What follow-up would you ask that a star rating cannot hold?",
+        "I will ask [a client willing to talk] if they will take that question. I will not send you more stars as a substitute.",
+        "If they will not talk, do you want to decide on the house without my reviews, or pause?"
+      ],
+      "follow_up_question": "What have you read in a review that you wish you could have asked about?",
+      "coach_tip": "Do not send more stars. Ask the follow-up a rating cannot hold.",
+      "best_rationale": "It agrees reviews are weaker, locates the follow-up, illuminates stars as a substitute, and allows deciding without them.",
+      "wrong": [
+        {
+          "trap": "over_explains",
+          "text": "I will send a stack of long reviews so the comments function as the conversation. People write paragraphs. Read those and you will have the follow-ups answered. Volume of text is a conversation. I am saving you the scheduling. The stack is the call.",
+          "rationale": "It sends more reviews. The best answer asks what they wish they could have asked a review."
+        },
+        {
+          "trap": "pressure",
+          "text": "Conversations take a week and houses take a day, so the reviews will have to carry us to an offer. I will highlight the long ones. You can call a client after you are under contract. The stars are enough to write. Do not pause a house for a phone tag.",
+          "rationale": "It writes the offer on stars. The best answer lets them pause or decide without the agent's reviews."
+        },
+        {
+          "trap": "defensive",
+          "text": "My reviews are conversations people chose to leave, and treating them as fake is a way to avoid deciding. I will intro someone if the schedule allows. Until then, read what is public. It is not lesser. It is documented. Use it.",
+          "rationale": "It ranks the reviews above the request. The best answer asks a willing client the question a star cannot hold."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "general"
+      ],
+      "difficulty": 2,
+      "objection": "I need proof it works when it goes wrong.",
+      "hidden_concern": "The happy path is easy to prove, and the breakdown is the only path they are afraid of.",
+      "best_response": "What happens when it goes wrong is the proof that matters. What does wrong look like for you? I will tell you the plain version: [the real remedy, refund, or limit]. If I only have a happy path, I do not have this proof. Want that remedy in writing, or is a vague 'we will make it right' already a no?",
+      "elim_beats": [
+        "What happens when it goes wrong is the proof that matters.",
+        "What does wrong look like for you?",
+        "I will tell you the plain version: [the real remedy, refund, or limit]. If I only have a happy path, I do not have this proof.",
+        "Want that remedy in writing, or is a vague 'we will make it right' already a no?"
+      ],
+      "follow_up_question": "When it went wrong somewhere else, what did they actually do?",
+      "coach_tip": "Write the remedy, not 'we will make it right.' Ask what someone actually did last time.",
+      "best_rationale": "It moves to the failure path, locates their version of wrong, illuminates a vague promise, and allows a no.",
+      "wrong": [
+        {
+          "trap": "overpromises",
+          "text": "When it goes wrong we make it right, and that has been true every time, so the proof is the promise. I will personally step in. You will not be left in it. The happy path and the bad path end in the same place. You can rely on that. Let us start.",
+          "rationale": "It offers a personal rescue. The best answer writes the real remedy or limit and says a vague make-it-right is a no if they say so."
+        },
+        {
+          "trap": "defensive",
+          "text": "It rarely goes wrong, which is why the proof is the track record rather than a disaster story. I can find a small example. You are borrowing trouble. The remedy is in the contract in the normal way. Do not make a hypothetical the center. The rarity is the evidence.",
+          "rationale": "It minimizes the path they asked for. The best answer asks what someone actually did the last time it went wrong."
+        },
+        {
+          "trap": "generic",
+          "text": "We stand behind the work. If something happens, call and we will sort it out. That is the policy. Clients know they can reach us. The proof is the relationship. You will be fine.",
+          "rationale": "It says stand behind and sort it out. The best answer asks what wrong looks like for them and writes the remedy."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "insurance"
+      ],
+      "difficulty": 3,
+      "objection": "If you cannot produce a person this week, the answer is no.",
+      "hidden_concern": "They have set a hard test, and a story about busy clients will sound like there is nobody.",
+      "best_response": "Then this week is the test, and a no is an acceptable result. What would the person need to have done for the call to count? I will ask [a client willing to talk] today. If they cannot talk this week, I will not stretch the deadline or substitute a letter. If I cannot produce them, I will say no for us. Do you want me to try, or is the timeline already the decision?",
+      "elim_beats": [
+        "Then this week is the test, and a no is an acceptable result.",
+        "What would the person need to have done for the call to count?",
+        "I will ask [a client willing to talk] today. If they cannot talk this week, I will not stretch the deadline or substitute a letter.",
+        "If I cannot produce them, I will say no for us. Do you want me to try, or is the timeline already the decision?"
+      ],
+      "follow_up_question": "What would a delayed introduction prove to you?",
+      "coach_tip": "Do not stretch the week or send a letter instead. Say no for both of you if the person cannot talk.",
+      "best_rationale": "It accepts the deadline, locates what counts, illuminates a substitute letter, and will deliver the no.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "A week is arbitrary, and a strong letter from a client is the same proof without the phone tag. I will send two letters today so the answer can be yes. Do not make a calendar the underwriting. The letters are people. Read them tonight. We can bind tomorrow.",
+          "rationale": "It substitutes letters. The best answer will not stretch the deadline or replace the call."
+        },
+        {
+          "trap": "defensive",
+          "text": "Clients have jobs, and demanding a stranger's week is a high bar for a policy. I will try, and if they are slow you should not call that a no. Availability is not quality. Give me ten days. The person exists. Your test punishes ordinary life.",
+          "rationale": "It argues with the week. The best answer asks what a delayed introduction would prove and will say no if this week fails."
+        },
+        {
+          "trap": "overpromises",
+          "text": "I can have three people on the phone tomorrow, all thrilled, so the week is easy and the answer will be yes. Consider it booked. You will run out of doubts. I know who picks up. The test is already passed. Save the time.",
+          "rationale": "It promises three thrilled calls. The best answer asks what the person needs to have done for the call to count, and accepts a no."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "travel"
+      ],
+      "difficulty": 3,
+      "objection": "Do not coach the reference before I call.",
+      "hidden_concern": "They expect a prep call, and any 'context' given to the reference is the coaching.",
+      "best_response": "I will not coach them. No context, no suggested answers. What would count as coaching, a heads-up about your doubts, or even telling them you are calling? I will only ask if they are willing to talk, and I will tell you exactly what I said. If that already feels like coaching, we should not do the intro. Do you want the willing person with that limit, or no intro?",
+      "elim_beats": [
+        "I will not coach them. No context, no suggested answers.",
+        "What would count as coaching, a heads-up about your doubts, or even telling them you are calling?",
+        "I will only ask if they are willing to talk, and I will tell you exactly what I said. If that already feels like coaching, we should not do the intro.",
+        "Do you want the willing person with that limit, or no intro?"
+      ],
+      "follow_up_question": "What has a 'quick heads-up' changed in a reference call before?",
+      "coach_tip": "Tell them exactly what you said to the reference. Offer no intro if even a heads-up is too much.",
+      "best_rationale": "It bans coaching, locates the line, illuminates a heads-up as possible coaching, and allows no intro.",
+      "wrong": [
+        {
+          "trap": "defensive",
+          "text": "I do not coach references, and I do give them a heads-up so they are not ambushed, which is courtesy. I will tell them you are careful. That is not coaching. It is context. Call them. They will be ready and honest. Courtesy is not a script.",
+          "rationale": "It gives the heads-up. The best answer asks whether a heads-up already counts and will skip the intro if it does."
+        },
+        {
+          "trap": "overpromises",
+          "text": "They will be uncoached and still perfect, so you will hear a clean yes with no prep at all. I will not even tell them your name until you dial. The spontaneity will prove it. Call tonight. I am not worried about a cold conversation.",
+          "rationale": "It promises the content of an unprepared call. The best answer tells the buyer exactly what was said and lets them refuse the intro."
+        },
+        {
+          "trap": "pressure",
+          "text": "A small briefing keeps the call short, which respects both of you, so I will share the trip type and nothing else. That is logistics. Do not ban logistics. I will set it for tomorrow. A cold call wastes their evening. Accept the heads-up. It is how adults intro.",
+          "rationale": "It briefs them. The best answer asks what a quick heads-up changed last time."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "home"
+      ],
+      "difficulty": 3,
+      "objection": "I will not be convinced by a friend of yours.",
+      "hidden_concern": "Closeness to the seller contaminates the witness, and a pal is not a client.",
+      "best_response": "A friend of mine is a weak witness. I should not offer one. What relationship would be too close, a friend, a repeat client, or anyone who has my number saved? I will only ask someone whose relationship is the job, and I will say how we know each other. If that is still too close, you can decide without a person. Want that disclosed relationship, or no reference at all?",
+      "elim_beats": [
+        "A friend of mine is a weak witness. I should not offer one.",
+        "What relationship would be too close, a friend, a repeat client, or anyone who has my number saved?",
+        "I will only ask someone whose relationship is the job, and I will say how we know each other. If that is still too close, you can decide without a person.",
+        "Want that disclosed relationship, or no reference at all?"
+      ],
+      "follow_up_question": "How close is too close for you to believe them?",
+      "coach_tip": "Disclose how you know them. Do not offer a friend. Let them take no reference.",
+      "best_rationale": "It rejects a friend as proof, locates the too-close line, illuminates disclosure, and allows no reference.",
+      "wrong": [
+        {
+          "trap": "defensive",
+          "text": "My friends hire me because they trust the work, so a friend is a stronger reference, not a weaker one. I will have one call you. They will be honest because they can afford not to be. Do not exclude the people who know me best. That is the good list.",
+          "rationale": "It offers a friend. The best answer asks how close is too close and will not use a pal as the witness."
+        },
+        {
+          "trap": "pressure",
+          "text": "A repeat client is a friend by now, and excluding anyone who likes me leaves you with strangers who will not take the call. Use the warm reference. The job is this month. I will have them text you. Warm is the available proof. Take it.",
+          "rationale": "It collapses client into friend and rushes it. The best answer offers a disclosed working relationship or no reference."
+        },
+        {
+          "trap": "generic",
+          "text": "I will find someone objective. People who hired me are objective enough. You will like them. They are straightforward. Let me make the intro. It will not feel like a friend. Trust the intro.",
+          "rationale": "It blurs the line. The best answer asks what relationship is too close and discloses how they know each other."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "auto"
+      ],
+      "difficulty": 3,
+      "objection": "Show me the customer who left.",
+      "hidden_concern": "The retained customer is selected, and the one who walked is the evidence.",
+      "best_response": "The customer who left is a real kind of proof. I will not pretend otherwise. What do you want to learn from them, the price, the car, or how we treated the exit? I cannot hand you someone who did not agree to talk. I can tell you the plain reason the last one left: [the real reason]. If that reason is vague, it is not proof. Want the plain reason in writing, or a person only if they agree? If neither is possible, say the sale does not have this proof.",
+      "elim_beats": [
+        "The customer who left is a real kind of proof. I will not pretend otherwise.",
+        "What do you want to learn from them, the price, the car, or how we treated the exit?",
+        "I cannot hand you someone who did not agree to talk. I can tell you the plain reason the last one left: [the real reason]. If that reason is vague, it is not proof.",
+        "Want the plain reason in writing, or a person only if they agree? If neither is possible, say the sale does not have this proof."
+      ],
+      "follow_up_question": "What would a departed customer say that would stop you?",
+      "coach_tip": "Give the plain reason someone left. Do not invent a happy exit. Offer a willing person only.",
+      "best_rationale": "It honors the departed customer, locates the lesson, illuminates a vague reason, and admits when the proof does not exist.",
+      "wrong": [
+        {
+          "trap": "defensive",
+          "text": "People leave over price and nothing else, so the story is boring and not a reflection on the car. I will not dig up a dissatisfied buyer for you to interview. The ones who stay are the proof. Let us look at the car they would have kept. Departures are a discount war.",
+          "rationale": "It refuses the departed customer. The best answer asks what that person would say that would stop the buyer, and writes the real reason."
+        },
+        {
+          "trap": "overpromises",
+          "text": "The last person who left would still tell you to buy here, so the exit is not the scandal you are picturing. I can have them say so. It ended fine. You will hear a soft landing. That should retire the fear. Then we pick the car.",
+          "rationale": "It promises a soft landing. The best answer says a vague reason is not proof and admits if a willing person does not exist."
+        },
+        {
+          "trap": "pressure",
+          "text": "Chasing someone who left will take the car off the table, and the reason was ordinary. I will summarize it in the office and we write the deal. Postmortems are for later. The car is here. Do not interview a ghost. Sign.",
+          "rationale": "It summarizes and sells. The best answer offers the written reason or a willing person, and allows the sale to lack this proof."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "network"
+      ],
+      "difficulty": 3,
+      "objection": "A testimonial is advertising.",
+      "hidden_concern": "They have classified the form itself as an ad, and another quote will prove the classification.",
+      "best_response": "A testimonial is advertising. I will not hand you one as proof. What, if anything, would be evidence instead, the product in your hands, or a person who is not reading a line? You can try the product without a story. I will not add a quote, a screenshot, or an income line to help it along. Do you want the product only, or are you done with the conversation?",
+      "elim_beats": [
+        "A testimonial is advertising. I will not hand you one as proof.",
+        "What, if anything, would be evidence instead, the product in your hands, or a person who is not reading a line?",
+        "You can try the product without a story. I will not add a quote, a screenshot, or an income line to help it along.",
+        "Do you want the product only, or are you done with the conversation?"
+      ],
+      "follow_up_question": "What would I add that would turn the next sentence into an ad?",
+      "coach_tip": "Do not add a quote, a screenshot, or an income line. Offer the product alone or the end.",
+      "best_rationale": "It agrees with the classification, locates real evidence, illuminates added quotes as ads, and allows ending.",
+      "wrong": [
+        {
+          "trap": "defensive",
+          "text": "Testimonials are customers, not ads, and the legal line is not the same as a lie. I will send a compliant one. You can hear the difference. Refusing the form is refusing the evidence. Read one. It is a person. Then we can talk about starting.",
+          "rationale": "It sends a testimonial. The best answer will not add a quote, a screenshot, or an income line."
+        },
+        {
+          "trap": "pressure",
+          "text": "You can call it advertising and still start, because the product is the test and the quote is just the door. I will skip the quote and show a rank chart instead. That is data. Data is not an ad. Look at the chart. The enroll is the experiment.",
+          "rationale": "It swaps in a rank chart. The best answer offers the product only or the end of the conversation, with no income line."
+        },
+        {
+          "trap": "generic",
+          "text": "I hear you. Stories are not for everyone. The product speaks, and so do the people who use it. We can go either direction. I will send a couple of notes only if you ask. No pressure. See what feels like evidence to you.",
+          "rationale": "It leaves the door open to send notes. The best answer asks what would turn the next sentence into an ad and then does not say that."
+        }
+      ]
+    }
+  ]
+}

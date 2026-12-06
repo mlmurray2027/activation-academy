@@ -1,0 +1,720 @@
+{
+  "family": {
+    "what_the_buyer_needs": "A buyer who cannot see the worth needs one sentence that ties the price to a problem they already have, and permission to say the sentence is not enough.",
+    "elim_playbook": {
+      "empathize": "Agree that they should be able to say what they are getting before they spend. Do not answer with a feature list.",
+      "locate": "Ask what problem they hope this solves, or what disappointed them the last time they paid for something like it.",
+      "illuminate": "Show only the parts that touch that problem. If those parts are not enough, the honest answer is that it is not worth it to them.",
+      "move_forward": "Offer to say the worth in one sentence tied to their problem, and let them reject the sentence."
+    },
+    "coach_tip": "Make them name the problem before you name a feature. Their problem is the only scale that matters.",
+    "avoid": [
+      "Reading the brochure when they asked what they get",
+      "Telling them they will be glad later",
+      "Discounting to make a fuzzy value feel easier"
+    ]
+  },
+  "objections": [
+    {
+      "seed": true,
+      "industries": [
+        "general"
+      ],
+      "difficulty": 2,
+      "objection": "What am I actually getting for the money?",
+      "hidden_concern": "They cannot connect the price to an outcome, and a vague answer will confirm the doubt.",
+      "best_response": "Great question, and you should be able to answer it in one sentence before you buy. What problem are you hoping this solves for you? Then I will show you only the parts that solve that, not the whole brochure. If those parts do not feel like enough, you will know it is not a fit. What is the problem you most want gone?",
+      "elim_beats": [
+        "Great question, and you should be able to answer it in one sentence before you buy.",
+        "What problem are you hoping this solves for you?",
+        "Then I will show you only the parts that solve that, not the whole brochure. If those parts do not feel like enough, you will know it is not a fit.",
+        "What is the problem you most want gone?"
+      ],
+      "follow_up_question": "How are you handling that problem today?",
+      "coach_tip": "Stop after they name the problem. The one sentence comes from their words, not your list.",
+      "best_rationale": "It respects the question, locates their problem, illuminates by limiting the answer to that problem, and lets them decide the fit.",
+      "wrong": [
+        {
+          "trap": "over_explains",
+          "text": "You are getting the full package: the product, the support, the warranty, the follow-up, and the fact that someone answers the phone. I could spend twenty minutes on each piece, and by the end the price usually feels smaller because you see everything stacked together.",
+          "rationale": "It answers with the whole brochure. The best answer asks what problem they want gone and shows only that."
+        },
+        {
+          "trap": "generic",
+          "text": "You are getting quality and peace of mind, which is what people pay for. It is hard to put peace of mind on a receipt, but our customers feel the difference.",
+          "rationale": "It offers a slogan instead of their problem. The best answer asks what they hope this solves."
+        },
+        {
+          "trap": "discounts",
+          "text": "If the value is not obvious, I can take something off the price so it feels easier to say yes. I would rather adjust the number than have you stuck wondering what you bought.",
+          "rationale": "It discounts a clarity problem. The best answer builds one sentence around their problem and lets that sentence fail."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "travel"
+      ],
+      "difficulty": 1,
+      "objection": "I don't see what you add that I can't get myself.",
+      "hidden_concern": "The worth of the person is invisible because the trip looks like a booking anyone can click.",
+      "best_response": "If I do not add something you can name, you should book it yourself. Where do trips usually get annoying for you, the planning, the changes, or the day something goes wrong? The booking is the easy part. The worth, if there is any, is who sorts the annoying part you just named. If that is not worth a fee to you, I will say so and you should book it yourself.",
+      "elim_beats": [
+        "If I do not add something you can name, you should book it yourself.",
+        "Where do trips usually get annoying for you, the planning, the changes, or the day something goes wrong?",
+        "The booking is the easy part. The worth, if there is any, is who sorts the annoying part you just named.",
+        "If that is not worth a fee to you, I will say so and you should book it yourself."
+      ],
+      "follow_up_question": "When a trip has gone wrong before, who fixed it?",
+      "coach_tip": "Offer them the win of booking alone. Then ask where trips get annoying.",
+      "best_rationale": "It allows booking alone, locates the annoying part, illuminates that the person is for that part, and repeats the exit.",
+      "wrong": [
+        {
+          "trap": "defensive",
+          "text": "I add a lot, and it stings a little when people assume a website is the same as a person who knows them. I have been doing this for [years in business] years, and the difference shows up when a flight changes.",
+          "rationale": "It defends the role before asking where trips annoy them. The best answer lets them book alone if no annoying part is worth a fee."
+        },
+        {
+          "trap": "generic",
+          "text": "You get expertise and someone in your corner. That is the value, and it is hard to see until you have used it on a trip that goes sideways. People who book it themselves once usually call the next time. I would rather you feel the difference than keep comparing a fee to a website.",
+          "rationale": "It names a vague corner and asks nothing. The best answer asks whether the annoyance is planning, changes, or a bad day."
+        },
+        {
+          "trap": "overpromises",
+          "text": "If you book with me, nothing on the trip will be your problem. I handle all of it, and you will not have to think about a single detail.",
+          "rationale": "It promises a trouble-free trip. The best answer limits the worth to the annoying part they name."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "insurance"
+      ],
+      "difficulty": 1,
+      "objection": "I'm paying for something I might never use.",
+      "hidden_concern": "They measure worth only by claims they can picture, and an unused policy feels like waste.",
+      "best_response": "Paying for something you might not use is a fair thing to resent. What would you want it to do on the day you did use it? The worth is not a claim you hope to file. It is whether that day, if it came, would wreck the month or not. If that day is not worth insuring to you, do not buy it. If it is, we can price only that day.",
+      "elim_beats": [
+        "Paying for something you might not use is a fair thing to resent.",
+        "What would you want it to do on the day you did use it?",
+        "The worth is not a claim you hope to file. It is whether that day, if it came, would wreck the month or not.",
+        "If that day is not worth insuring to you, do not buy it. If it is, we can price only that day."
+      ],
+      "follow_up_question": "What expense would actually hurt if it landed this year?",
+      "coach_tip": "Do not say 'that is how insurance works.' Ask which day they would want it.",
+      "best_rationale": "It respects the unused feeling, locates the day they care about, illuminates wreck versus a normal month, and allows not buying.",
+      "wrong": [
+        {
+          "trap": "argues",
+          "text": "That is the point of insurance. You are not supposed to use it, and people who think that way are the ones who end up paying cash for a disaster. I would not shop it like a product you consume.",
+          "rationale": "It argues with the resentment. The best answer asks what they would want it to do on the day they used it."
+        },
+        {
+          "trap": "guilt_shame",
+          "text": "Hoping you never use it and then refusing to pay is how families get cleaned out. I would not gamble the house to save a premium.",
+          "rationale": "It shames the hesitation. The best answer lets them decide the day is not worth insuring."
+        },
+        {
+          "trap": "generic",
+          "text": "You are buying protection and peace of mind. Most people do not use it, and they are glad it was there the year something actually happened. The value is the year you do not want to imagine. I would not wait to feel the price is worth it, because worth shows up on the wrong day.",
+          "rationale": "It offers a slogan. The best answer asks which expense would hurt."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "home"
+      ],
+      "difficulty": 1,
+      "objection": "The quote feels high for what looks like a simple job.",
+      "hidden_concern": "The work looks small, so the number feels like it is paying for something invisible.",
+      "best_response": "If it looks simple, the number should be able to explain itself. What part looks simple to you, and what part are you least sure about? The simple-looking part is often the small share of the cost. The rest is what you do not want to redo, and that is only worth it if you care about that risk. I can split the quote into the visible work and the part you cannot see. If the hidden part is not worth it, we take it out.",
+      "elim_beats": [
+        "If it looks simple, the number should be able to explain itself.",
+        "What part looks simple to you, and what part are you least sure about?",
+        "The simple-looking part is often the small share of the cost. The rest is what you do not want to redo, and that is only worth it if you care about that risk.",
+        "I can split the quote into the visible work and the part you cannot see. If the hidden part is not worth it, we take it out."
+      ],
+      "follow_up_question": "What would 'done right' look like when we leave?",
+      "coach_tip": "Agree it looks simple. Then split visible and hidden, and let them delete the hidden part.",
+      "best_rationale": "It accepts the simple look, locates what they are unsure about, illuminates visible versus hidden cost, and lets them remove the hidden part.",
+      "wrong": [
+        {
+          "trap": "defensive",
+          "text": "It is not a simple job, even if it looks that way on the surface. People who call it simple are usually the ones who call me back after a cheaper crew leaves a mess.",
+          "rationale": "It scolds the word simple. The best answer asks which part looks simple and offers to remove the rest."
+        },
+        {
+          "trap": "over_explains",
+          "text": "There is demolition, disposal, materials, permits, labor, trip charges, and the warranty, and each of those has a reason the number sits where it does. I can go through the whole build-up if you want the long version.",
+          "rationale": "It lectures through the invoice. The best answer splits visible and hidden and lets them cut the hidden part."
+        },
+        {
+          "trap": "discounts",
+          "text": "If it feels high for a simple job, I can sharpen the number so it matches how the job looks. I would rather do that than have you think I padded a small repair.",
+          "rationale": "It discounts the feeling instead of splitting the work. The best answer lets them remove what is not worth it."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "network"
+      ],
+      "difficulty": 1,
+      "objection": "I don't see why this costs more than the drugstore version.",
+      "hidden_concern": "Worth is stuck on a shelf price, and a company story will sound like markup.",
+      "best_response": "The drugstore version is a fair benchmark. What do you want this to do that the drugstore one already does not? If the answer is nothing, the drugstore version is the smart buy. A higher price is only worth it for a difference you can feel and want. We can look at the two labels. If I cannot point to a difference you care about, buy the cheaper one.",
+      "elim_beats": [
+        "The drugstore version is a fair benchmark.",
+        "What do you want this to do that the drugstore one already does not?",
+        "If the answer is nothing, the drugstore version is the smart buy. A higher price is only worth it for a difference you can feel and want.",
+        "We can look at the two labels. If I cannot point to a difference you care about, buy the cheaper one."
+      ],
+      "follow_up_question": "What do you like about the one you use now?",
+      "coach_tip": "Let the drugstore win out loud if the jobs match. Do not mention what people earn.",
+      "best_rationale": "It accepts the benchmark, locates a difference they want, illuminates that no difference means buy cheaper, and compares labels with an exit.",
+      "wrong": [
+        {
+          "trap": "overpromises",
+          "text": "Everyone who switches notices it within a week, and the drugstore version is not in the same category. You will feel the difference and wonder why you waited.",
+          "rationale": "It promises a universal result. The best answer asks what the drugstore version already does and may send them back to it."
+        },
+        {
+          "trap": "argues",
+          "text": "Drugstore products are watered down. You are not saving money, you are buying a weaker formula, and the price gap is smaller than people think once you compare how long each one lasts.",
+          "rationale": "It attacks the drugstore product before asking what they like about it. The best answer compares labels and allows the cheaper buy."
+        },
+        {
+          "trap": "generic",
+          "text": "You get what you pay for. Quality costs more, and our customers understand the difference once they try the cheaper version and come back. I would rather explain the price once than watch you replace it. The people who stay are the ones who stop treating the cheap one as the same thing.",
+          "rationale": "It is a slogan with no question. The best answer asks what they want that the cheaper one does not do."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "auto"
+      ],
+      "difficulty": 1,
+      "objection": "I'm not sure the warranty is worth the extra.",
+      "hidden_concern": "The warranty feels like an add-on sold on fear, and they have been burned by fine print.",
+      "best_response": "A warranty you do not understand is not worth extra money. What repair would you want it to cover, and what repair are you willing to pay for yourself? If the expensive repairs are already ones you would handle, the warranty is optional. It is worth it only for the bill you do not want to meet alone. I can read the exclusions with you. If the thing you care about is excluded, do not buy the warranty.",
+      "elim_beats": [
+        "A warranty you do not understand is not worth extra money.",
+        "What repair would you want it to cover, and what repair are you willing to pay for yourself?",
+        "If the expensive repairs are already ones you would handle, the warranty is optional. It is worth it only for the bill you do not want to meet alone.",
+        "I can read the exclusions with you. If the thing you care about is excluded, do not buy the warranty."
+      ],
+      "follow_up_question": "What repair on a car like this would actually hurt?",
+      "coach_tip": "Read the exclusions before the benefits. Trust lives in what is not covered.",
+      "best_rationale": "It agrees an unclear warranty is not worth it, locates the repair they fear, illuminates paying that repair themselves, and offers to read exclusions with a no.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "The warranty is the part people wish they had kept, and once you leave without it I cannot add it back the same way. I would include it while the car is here.",
+          "rationale": "It pressures the add-on. The best answer reads exclusions and tells them not to buy it if their repair is excluded."
+        },
+        {
+          "trap": "overpromises",
+          "text": "It covers you, so a big repair will not be your problem. That is the peace of mind, and customers are glad they added it the first time something happens.",
+          "rationale": "It overstates the coverage. The best answer starts with exclusions."
+        },
+        {
+          "trap": "defensive",
+          "text": "I am not padding the deal with a warranty. It is a real product, and I do not appreciate the assumption that I am tacking it on for the commission.",
+          "rationale": "It defends the commission. The best answer asks which repair they would want covered."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "realestate"
+      ],
+      "difficulty": 1,
+      "objection": "I'm not sure an agent is worth the fee on this house.",
+      "hidden_concern": "The house feels straightforward, so the fee looks like a large number for a simple sale.",
+      "best_response": "On a simple house, the fee should have to earn itself. What part of selling this one worries you, the price, the paperwork, or the people coming through? If none of those worry you, you may not need me, and I should say that. The fee is worth it only for the part you do not want to carry alone. Tell me the part, if there is one. If there is not, sell it yourself and I will not be offended.",
+      "elim_beats": [
+        "On a simple house, the fee should have to earn itself.",
+        "What part of selling this one worries you, the price, the paperwork, or the people coming through?",
+        "If none of those worry you, you may not need me, and I should say that. The fee is worth it only for the part you do not want to carry alone.",
+        "Tell me the part, if there is one. If there is not, sell it yourself and I will not be offended."
+      ],
+      "follow_up_question": "What would you want off your plate if you hired someone?",
+      "coach_tip": "Give them permission to sell it themselves before you list your services.",
+      "best_rationale": "It makes the fee earn itself, locates the worrying part, illuminates that no worry means no agent, and offers a no-offense exit.",
+      "wrong": [
+        {
+          "trap": "defensive",
+          "text": "The fee is worth it because of what I know, and for-sale-by-owner stories usually end with a lower price and more stress. I have watched that happen for [years in business] years.",
+          "rationale": "It defends the fee with a failure story. The best answer asks what worries them and lets them sell it alone."
+        },
+        {
+          "trap": "generic",
+          "text": "An agent is worth it for the marketing and the negotiation. That is the value, and the fee is standard because the work does not happen for free. Sellers who skip it often leave money on the table they cannot see. I would take the fee against a stronger offer rather than save it and hope.",
+          "rationale": "It lists services with no question about this house. The best answer asks which part of this sale worries them."
+        },
+        {
+          "trap": "discounts",
+          "text": "If the fee is the issue on a simple house, I can reduce it so it feels proportional. I would rather adjust than have you do it alone and wish you had help.",
+          "rationale": "It cuts the fee before knowing whether they want help at all. The best answer may tell them to sell it themselves."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "travel"
+      ],
+      "difficulty": 1,
+      "objection": "The upgrades don't feel worth the jump in price.",
+      "hidden_concern": "They can see the higher price and cannot feel a difference they would notice on the trip.",
+      "best_response": "If you would not feel the upgrade, it is not worth the jump. Which upgrade are you looking at, and what would you want to notice because of it? An upgrade you cannot describe on the day you are there is a jump to skip. The worth is only the difference you would actually feel. I can keep the base trip and show the upgrade beside it. If you shrug, we drop the upgrade.",
+      "elim_beats": [
+        "If you would not feel the upgrade, it is not worth the jump.",
+        "Which upgrade are you looking at, and what would you want to notice because of it?",
+        "An upgrade you cannot describe on the day you are there is a jump to skip. The worth is only the difference you would actually feel.",
+        "I can keep the base trip and show the upgrade beside it. If you shrug, we drop the upgrade."
+      ],
+      "follow_up_question": "What would you notice on day two if you paid the higher rate?",
+      "coach_tip": "Invite the shrug. An upgrade that earns a shrug should die quickly.",
+      "best_rationale": "It agrees a felt difference is required, locates the upgrade and the notice, illuminates skipping an invisible jump, and offers a side-by-side they can shrug off.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "The upgrade is the one that disappears first, and the base room is what people regret when they arrive tired. I would take the jump while it is still open.",
+          "rationale": "It pressures the upgrade. The best answer invites them to drop it if they would not notice it."
+        },
+        {
+          "trap": "over_explains",
+          "text": "The higher rate can include a better view, a different cancellation rule, credits, and a room category that changes the whole feel, and I can walk through each inclusion so the jump makes sense as a package rather than a splurge.",
+          "rationale": "It explains the package instead of asking what they would notice. The best answer lets a shrug kill the upgrade."
+        },
+        {
+          "trap": "generic",
+          "text": "Upgrades are usually worth it. People tell me they are glad they spent the extra once they are there and the basic version feels small. I would not want you to arrive and wish you had taken the better one. Spend it now, while the difference is still a choice instead of a regret.",
+          "rationale": "It claims a usual worth and asks nothing. The best answer asks what they would notice on day two."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "insurance"
+      ],
+      "difficulty": 2,
+      "objection": "I already have some coverage. I'm not sure more is worth it.",
+      "hidden_concern": "They are not uninsured. They are asking whether the next layer buys anything the first layer does not.",
+      "best_response": "More coverage is not automatically smarter. What do you already have, and what gap are you hoping the extra piece would close? If your current coverage already handles that gap, more is a waste. It is worth it only for a hole you can point at. Bring the current page and I will tell you if I would leave it alone. I am willing to say you do not need me.",
+      "elim_beats": [
+        "More coverage is not automatically smarter.",
+        "What do you already have, and what gap are you hoping the extra piece would close?",
+        "If your current coverage already handles that gap, more is a waste. It is worth it only for a hole you can point at.",
+        "Bring the current page and I will tell you if I would leave it alone. I am willing to say you do not need me."
+      ],
+      "follow_up_question": "What worry is still there after the coverage you already have?",
+      "coach_tip": "Be willing to say 'leave it alone.' That sentence sells the next sentence when there is a real hole.",
+      "best_rationale": "It rejects automatic more, locates the gap, illuminates waste versus a named hole, and offers to tell them to leave it alone.",
+      "wrong": [
+        {
+          "trap": "argues",
+          "text": "Some coverage is how people think they are fine until the claim shows the holes. I would not assume what you have is enough without a full review, and most reviews find something missing.",
+          "rationale": "It assumes a hole. The best answer asks them to point at one and allows leaving the policy alone."
+        },
+        {
+          "trap": "generic",
+          "text": "Layering coverage is how you get complete protection. It is worth a look even if you feel set, because the gap shows up in the claim you did not picture. People who already have a policy still add this once they see the hole. Let me show you the layer before you decide you are finished.",
+          "rationale": "It pushes more with a slogan. The best answer asks what worry remains."
+        },
+        {
+          "trap": "pressure",
+          "text": "The extra piece is inexpensive compared with the gap, and the time to add it is before you need it. I would not wait to find out the current policy was thin.",
+          "rationale": "It pressures an add-on. The best answer is willing to say they do not need it."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "home"
+      ],
+      "difficulty": 2,
+      "objection": "I like the work. I'm just not sure it's worth what you're asking.",
+      "hidden_concern": "They have separated liking the result from respecting the number, and liking is not enough.",
+      "best_response": "Liking it and doubting the number can both be honest. Worth it compared with what, doing nothing, or doing a smaller version? If the smaller version gives you the part you like, the larger one is not worth it. The full price is only worth it for a difference you would miss. I can show the smaller version next to this one. If you would not miss the difference, take the smaller one.",
+      "elim_beats": [
+        "Liking it and doubting the number can both be honest.",
+        "Worth it compared with what, doing nothing, or doing a smaller version?",
+        "If the smaller version gives you the part you like, the larger one is not worth it. The full price is only worth it for a difference you would miss.",
+        "I can show the smaller version next to this one. If you would not miss the difference, take the smaller one."
+      ],
+      "follow_up_question": "What part of the work would you miss if we took it out?",
+      "coach_tip": "Do not use their liking as a close. Ask what they would miss.",
+      "best_rationale": "It holds both feelings, locates the comparison, illuminates a difference they would miss, and offers the smaller version as the smart buy.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "You already like it, so the doubt is just the last wobble. People who like the work and wait end up calling when the smaller version disappoints them.",
+          "rationale": "It treats liking as a decision. The best answer asks what they would miss and may send them to the smaller job."
+        },
+        {
+          "trap": "discounts",
+          "text": "If you like the work, I can adjust the price until it feels worth it. I would rather meet your sense of value than have you settle for less than you liked.",
+          "rationale": "It discounts instead of testing the difference. The best answer puts a smaller version beside it."
+        },
+        {
+          "trap": "incomplete",
+          "text": "I am glad you like it. Sit with the number and see if it feels worth it once you picture the finished job in the room. A lot of people need a night with that picture before the price settles. Take the evening and tell me if the finished version still earns the bid.",
+          "rationale": "It is kind and stops there, with no question and no smaller option. The best answer asks what they would miss."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "general"
+      ],
+      "difficulty": 2,
+      "objection": "The last thing I bought like this was a waste.",
+      "hidden_concern": "A past disappointment is doing the math, and this offer is presumed guilty.",
+      "best_response": "Then you should be suspicious. A waste is a fair reason to go slow. What made the last one a waste, the result, the process, or the feeling after you paid? If this one repeats that, it will be a waste too, and I should not ask you to hope it is different. Tell me the waste. If I cannot show you a concrete difference, do not buy this.",
+      "elim_beats": [
+        "Then you should be suspicious. A waste is a fair reason to go slow.",
+        "What made the last one a waste, the result, the process, or the feeling after you paid?",
+        "If this one repeats that, it will be a waste too, and I should not ask you to hope it is different.",
+        "Tell me the waste. If I cannot show you a concrete difference, do not buy this."
+      ],
+      "follow_up_question": "What would have made the last purchase feel worth it?",
+      "coach_tip": "Ask for the story of the waste and do not interrupt it with reassurance.",
+      "best_rationale": "It honors the suspicion, locates the kind of waste, illuminates that a repeat is still a waste, and requires a concrete difference.",
+      "wrong": [
+        {
+          "trap": "defensive",
+          "text": "We are not the last company. I hate that you were burned, but it is not fair to price us as if we will do the same thing. Our clients do not describe us as a waste.",
+          "rationale": "It defends the brand instead of hearing the waste. The best answer asks what made the last one a waste and may agree not to buy."
+        },
+        {
+          "trap": "overpromises",
+          "text": "This one will not be a waste. I will make sure you feel the difference, and you will be glad you gave it another chance.",
+          "rationale": "It promises a feeling. The best answer requires a concrete difference they can see before they buy."
+        },
+        {
+          "trap": "ignores",
+          "text": "Sorry that happened. Let me show you what we do differently, because the tour usually answers that concern before we ever sit down to talk price. I do not want a past experience to block a look at the work. Come through the shop and the difference is easier to see than to explain.",
+          "rationale": "It apologizes and pivots to a tour. The best answer stays with their story of the waste."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "network"
+      ],
+      "difficulty": 2,
+      "objection": "The kit looks like a lot of money for samples.",
+      "hidden_concern": "They see product they could buy cheaper as a customer, and the kit feels like a toll to participate.",
+      "best_response": "Samples should not cost more than the learning you get from them. Would you want the products even if you never showed them to anyone? If you would not buy them as a customer, the kit is a bad deal. Do not buy samples as a ticket to income. There is no income claim attached to a box. I can tell you the customer price and the kit price side by side. If the kit is not worth it as products you would use, skip it.",
+      "elim_beats": [
+        "Samples should not cost more than the learning you get from them.",
+        "Would you want the products even if you never showed them to anyone?",
+        "If you would not buy them as a customer, the kit is a bad deal. Do not buy samples as a ticket to income. There is no income claim attached to a box.",
+        "I can tell you the customer price and the kit price side by side. If the kit is not worth it as products you would use, skip it."
+      ],
+      "follow_up_question": "Which of the products would you actually use at home?",
+      "coach_tip": "Price it as a customer purchase. Leave earning out of the sentence.",
+      "best_rationale": "It judges the kit as products, locates personal use, refuses an income reason, and compares prices with a skip.",
+      "wrong": [
+        {
+          "trap": "overpromises",
+          "text": "The kit pays for itself once you share it, so the samples are really a short-term cost. People are surprised how fast the box turns into orders.",
+          "rationale": "It promises the kit will pay for itself. The best answer says to skip it unless they would use the products."
+        },
+        {
+          "trap": "pressure",
+          "text": "The kit is the on-ramp, and waiting means you start later at a higher buy-in. I would get the samples now so you can learn by using them.",
+          "rationale": "It pushes the kit with a later-price threat. The best answer compares customer price and kit price and allows a skip."
+        },
+        {
+          "trap": "defensive",
+          "text": "It is not just samples. People reduce it to that because they have heard horror stories, and I wish they would look at what is actually in the box before judging the company.",
+          "rationale": "It defends against horror stories. The best answer asks which products they would use at home."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "auto"
+      ],
+      "difficulty": 2,
+      "objection": "A used car across town is basically the same thing for less.",
+      "hidden_concern": "They see two cars as interchangeable and the price gap as pure waste.",
+      "best_response": "If they are the same car, the cheaper one wins. I would check that. What would 'the same' include for you, miles, history, or how long you plan to keep it? Two cars can look the same in a photo and differ in the repairs you inherit. That only matters if those repairs are ones you do not want. If you have the listing, we can compare it. If it is truly the same for less, buy that one.",
+      "elim_beats": [
+        "If they are the same car, the cheaper one wins. I would check that.",
+        "What would 'the same' include for you, miles, history, or how long you plan to keep it?",
+        "Two cars can look the same in a photo and differ in the repairs you inherit. That only matters if those repairs are ones you do not want.",
+        "If you have the listing, we can compare it. If it is truly the same for less, buy that one."
+      ],
+      "follow_up_question": "How many years do you want to keep the next car?",
+      "coach_tip": "Say the cheaper car should win if it matches. Then define 'same' with their words.",
+      "best_rationale": "It gives the cheaper car the win condition, locates their definition of same, illuminates inherited repairs, and tells them to buy the other one if it matches.",
+      "wrong": [
+        {
+          "trap": "argues",
+          "text": "It is not the same car. Across-town prices leave out the history and the fees, and you will feel the difference after the first repair. I would not chase a photo.",
+          "rationale": "It argues without the listing. The best answer asks them to define same and will send them across town if it matches."
+        },
+        {
+          "trap": "defensive",
+          "text": "We do not advertise teaser cars. If their number is lower, something is missing, and I am not going to pretend our car is overpriced to match a photo.",
+          "rationale": "It defends the store. The best answer compares the listing."
+        },
+        {
+          "trap": "discounts",
+          "text": "If I get closer to their price, will you stop looking across town? I can try to make the gap small enough that the drive is not worth it.",
+          "rationale": "It discounts before defining same. The best answer may tell them to buy the other car."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "travel"
+      ],
+      "difficulty": 2,
+      "objection": "I can't tell what is included, so the price doesn't mean anything.",
+      "hidden_concern": "The number is unreadable, and an unreadable price feels like a setup.",
+      "best_response": "A price you cannot decode is not a price you should trust, including mine. What do you need to see called out, meals, changes, or the parts you would otherwise pay on site? Until those are listed, the lower number and the higher number are both guesses. I can rewrite this as included and not included, in plain lines. If it is still muddy, do not book it.",
+      "elim_beats": [
+        "A price you cannot decode is not a price you should trust, including mine.",
+        "What do you need to see called out, meals, changes, or the parts you would otherwise pay on site?",
+        "Until those are listed, the lower number and the higher number are both guesses.",
+        "I can rewrite this as included and not included, in plain lines. If it is still muddy, do not book it."
+      ],
+      "follow_up_question": "What surprise fee has burned you on a trip before?",
+      "coach_tip": "Agree the price means nothing until it is readable. Then ask which line they need to see.",
+      "best_rationale": "It distrusts a muddy price, locates the lines they need, illuminates that both numbers are guesses until then, and offers a plain rewrite with a no.",
+      "wrong": [
+        {
+          "trap": "over_explains",
+          "text": "Inclusions vary by supplier, and some resorts fold taxes in while others add them later, and transfers and resort fees and excursions can sit outside the base fare. I can explain the whole industry pattern if that helps the number make sense.",
+          "rationale": "It explains the industry instead of rewriting their quote. The best answer lists included and not included for this trip."
+        },
+        {
+          "trap": "defensive",
+          "text": "Our prices are not trying to trick you. I am careful about inclusions, and it is frustrating when a clear quote gets treated like a setup.",
+          "rationale": "It defends intent. The best answer rewrites the lines they ask for."
+        },
+        {
+          "trap": "pressure",
+          "text": "While we decode it, the fare can move, so I would hold the trip and sort the inclusions after. You can always cancel if the list disappoints you.",
+          "rationale": "It pushes a hold before the price is readable. The best answer says not to book a muddy price."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "home"
+      ],
+      "difficulty": 2,
+      "objection": "I'd pay this if I knew it would actually fix the problem.",
+      "hidden_concern": "They have paid before for work that did not solve the thing they hired it for.",
+      "best_response": "You should not pay for a job that might miss the problem. What would 'fixed' look like in your house, in a way you could check? If we cannot name a result you can see, the price is not worth it yet. A clear result is the only thing that makes the number fair. Let's write the result in one line. If I cannot stand behind that line, do not hire me.",
+      "elim_beats": [
+        "You should not pay for a job that might miss the problem.",
+        "What would 'fixed' look like in your house, in a way you could check?",
+        "If we cannot name a result you can see, the price is not worth it yet. A clear result is the only thing that makes the number fair.",
+        "Let's write the result in one line. If I cannot stand behind that line, do not hire me."
+      ],
+      "follow_up_question": "How would you know, a month from now, that it worked?",
+      "coach_tip": "Write their test of 'fixed' in their words. Do not substitute your scope.",
+      "best_rationale": "It agrees they need a real fix, locates a checkable result, illuminates that an unnamed result is not worth paying, and offers one line they can refuse.",
+      "wrong": [
+        {
+          "trap": "overpromises",
+          "text": "It will fix it. I do not leave jobs half done, and you will be able to tell the problem is gone. I can guarantee the result.",
+          "rationale": "It guarantees a result they have not defined. The best answer writes their test of fixed and may say not to hire."
+        },
+        {
+          "trap": "defensive",
+          "text": "I do not take money for work that misses the problem. I am sorry if someone else did, but my reputation is built on finishing the actual issue.",
+          "rationale": "It defends reputation. The best answer asks how they would know a month later."
+        },
+        {
+          "trap": "pressure",
+          "text": "The longer the problem sits, the more it costs to fix, so waiting for perfect certainty is expensive. I would start and adjust if we find more.",
+          "rationale": "It rushes the start. The best answer will not take the job without a checkable line."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "insurance"
+      ],
+      "difficulty": 3,
+      "objection": "You're asking me to pay more for a feeling of safety. That's not worth it.",
+      "hidden_concern": "They hear the pitch as emotion and want the worth stated as a bill they might face.",
+      "best_response": "A feeling is a weak thing to buy. I will not sell you one. What bill, if it showed up, would you want this to pay? If we cannot name that bill in dollars, then you are right, it is only a feeling, and you should not pay for it. Name the bill. I will tell you whether this policy pays it. If it does not, do not buy the feeling.",
+      "elim_beats": [
+        "A feeling is a weak thing to buy. I will not sell you one.",
+        "What bill, if it showed up, would you want this to pay?",
+        "If we cannot name that bill in dollars, then you are right, it is only a feeling, and you should not pay for it.",
+        "Name the bill. I will tell you whether this policy pays it. If it does not, do not buy the feeling."
+      ],
+      "follow_up_question": "What is the bill you picture when you think about going without this?",
+      "coach_tip": "Drop the word safety yourself. Ask for a bill.",
+      "best_rationale": "It rejects selling a feeling, locates a specific bill, illuminates that no bill means no purchase, and checks whether the policy pays that bill.",
+      "wrong": [
+        {
+          "trap": "generic",
+          "text": "Safety is exactly what you are buying, and people only understand the worth after they have needed it. The feeling is the product.",
+          "rationale": "It sells the feeling they just refused. The best answer asks for a bill in dollars."
+        },
+        {
+          "trap": "guilt_shame",
+          "text": "Calling it a feeling is how people talk themselves out of something their family may need. I would not reduce it to a mood.",
+          "rationale": "It shames the objection. The best answer agrees a feeling is not worth paying for."
+        },
+        {
+          "trap": "over_explains",
+          "text": "Coverage, exclusions, riders, and the claims process all create a financial backstop that is more than a mood, and I can explain how each piece contributes to the sense that a bad year will not sink the household.",
+          "rationale": "It circles back to a sense. The best answer asks them to name one bill."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "general"
+      ],
+      "difficulty": 3,
+      "objection": "I've heard the pitch. I still don't see the value.",
+      "hidden_concern": "They have already been sold to, and another pass of the same pitch will confirm there is nothing there.",
+      "best_response": "If the pitch did not land, repeating it will not create value. What did the pitch fail to answer? Value you cannot restate in your own words is not value yet. I would rather hear the missing piece than perform the pitch again. Tell me the unanswered part. If I cannot answer it in a sentence, we should stop.",
+      "elim_beats": [
+        "If the pitch did not land, repeating it will not create value.",
+        "What did the pitch fail to answer?",
+        "Value you cannot restate in your own words is not value yet. I would rather hear the missing piece than perform the pitch again.",
+        "Tell me the unanswered part. If I cannot answer it in a sentence, we should stop."
+      ],
+      "follow_up_question": "What would you need to say out loud for the price to make sense?",
+      "coach_tip": "Do not restart the pitch. Ask what it failed to answer, then use one sentence.",
+      "best_rationale": "It stops the repeat pitch, locates the miss, illuminates that unstated value is not value, and offers one sentence or a stop.",
+      "wrong": [
+        {
+          "trap": "over_explains",
+          "text": "Let me try the pitch from another angle, because sometimes the value is in the details people skip: the support, the guarantee, the process, and the outcomes other customers describe. A fuller version usually helps it click.",
+          "rationale": "It restarts a longer pitch. The best answer asks what the first pitch failed to answer."
+        },
+        {
+          "trap": "defensive",
+          "text": "The value is there. I am not sure how it is still unclear after the time we spent, and I do not want to keep defending a good offer.",
+          "rationale": "It blames them for not seeing it. The best answer asks for the missing piece."
+        },
+        {
+          "trap": "pressure",
+          "text": "You have heard enough to decide, and waiting for the value to feel perfect is how good offers die. I would move while it is fresh.",
+          "rationale": "It pressures a decision they said they cannot see. The best answer offers to stop."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "home"
+      ],
+      "difficulty": 3,
+      "objection": "Your warranty is only a year. That's not enough to justify the price.",
+      "hidden_concern": "The price is being judged by how long someone stands behind the work, and one year feels thin.",
+      "best_response": "A short warranty can make a fair price feel unfair. I get that. What length would make the price feel justified, and what failure are you picturing? If the failure you fear shows up after the warranty, the price is buying the work, not a long promise. You should know that before you hire anyone. I will tell you exactly what the year covers and what it does not. If that is too thin, do not hire me for this price.",
+      "elim_beats": [
+        "A short warranty can make a fair price feel unfair. I get that.",
+        "What length would make the price feel justified, and what failure are you picturing?",
+        "If the failure you fear shows up after the warranty, the price is buying the work, not a long promise. You should know that before you hire anyone.",
+        "I will tell you exactly what the year covers and what it does not. If that is too thin, do not hire me for this price."
+      ],
+      "follow_up_question": "What would failing look like, and when do you imagine it happening?",
+      "coach_tip": "Do not stretch the warranty with a verbal promise. Read the year out loud, including what it misses.",
+      "best_rationale": "It agrees a short warranty changes the price, locates the failure they picture, illuminates that the price may not buy a long promise, and offers the real terms with a no.",
+      "wrong": [
+        {
+          "trap": "overpromises",
+          "text": "Even though the paper says a year, I stand behind the work long after that. You will not be left with a failure, paperwork or not.",
+          "rationale": "It promises past the warranty. The best answer reads what the year does not cover and lets them walk."
+        },
+        {
+          "trap": "defensive",
+          "text": "A year is standard, and companies that promise longer are often the ones who disappear. I am not going to apologize for a warranty that matches the trade.",
+          "rationale": "It defends the standard. The best answer asks what failure they picture and when."
+        },
+        {
+          "trap": "discounts",
+          "text": "If the warranty is the gap, I can come down on the price so the year feels proportional. I would rather adjust than have the paperwork be the reason you pass.",
+          "rationale": "It discounts instead of explaining the limit. The best answer may tell them not to hire at this price."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "realestate"
+      ],
+      "difficulty": 3,
+      "objection": "Friends sold without an agent and did fine. Why would I pay you?",
+      "hidden_concern": "A close example proved the fee is optional, and they need a reason that is about their house, not about friends being lucky.",
+      "best_response": "If your friends did fine, that is evidence, not an insult. What about their sale is different from yours, the market, the house, or how much hassle they will tolerate? If your sale looks like theirs, you may not need me, and the fee would be hard to justify. The fee is worth it only for a difference you can name. Tell me the difference, if you see one. If you do not, you should try it their way.",
+      "elim_beats": [
+        "If your friends did fine, that is evidence, not an insult.",
+        "What about their sale is different from yours, the market, the house, or how much hassle they will tolerate?",
+        "If your sale looks like theirs, you may not need me, and the fee would be hard to justify. The fee is worth it only for a difference you can name.",
+        "Tell me the difference, if you see one. If you do not, you should try it their way."
+      ],
+      "follow_up_question": "What part of their sale would you be unwilling to repeat?",
+      "coach_tip": "Do not compete with the friends. Ask what they would refuse to repeat.",
+      "best_rationale": "It treats the friends as evidence, locates a real difference, illuminates that no difference means no fee, and tells them to try it the friends' way.",
+      "wrong": [
+        {
+          "trap": "argues",
+          "text": "Friends who did fine often leave money on the table and do not mention it. I would not use a dinner story as the plan for your house, because the hassle shows up later.",
+          "rationale": "It dismisses the friends. The best answer asks what they would be unwilling to repeat and may tell them to copy the friends."
+        },
+        {
+          "trap": "guilt_shame",
+          "text": "You are not your friends. Copying them because you want to save a fee is how careful people get careless with the biggest check of their life.",
+          "rationale": "It shames the comparison. The best answer treats the friends' sale as real evidence."
+        },
+        {
+          "trap": "generic",
+          "text": "An agent is worth it for marketing and negotiation. Your friends may have been lucky, and luck is not a strategy you can count on for your own sale. I would rather you pay for a process than hope the same buyer appears. The fee is the difference between a story and a plan.",
+          "rationale": "It calls them lucky and lists services. The best answer asks what is different about this house."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "network"
+      ],
+      "difficulty": 3,
+      "objection": "Convince me this is worth more than just buying the product once.",
+      "hidden_concern": "They will buy as a customer maybe, and the extra cost of joining looks unjustified without an income story they distrust.",
+      "best_response": "You should not join if buying it once is the better deal. What would joining give you that a one-time purchase would not, in your actual week? If the answer is only a hope of earning, that is not a reason I will use. Joining is worth it only for a difference you would want even if you never earned a dollar. Let's list that difference. If the list is thin, buy it once or do not buy it.",
+      "elim_beats": [
+        "You should not join if buying it once is the better deal.",
+        "What would joining give you that a one-time purchase would not, in your actual week?",
+        "If the answer is only a hope of earning, that is not a reason I will use. Joining is worth it only for a difference you would want even if you never earned a dollar.",
+        "Let's list that difference. If the list is thin, buy it once or do not buy it."
+      ],
+      "follow_up_question": "What would you want from joining that a receipt cannot give you?",
+      "coach_tip": "Refuse the convince-me challenge as an earnings debate. Ask about their week, and ban the income reason yourself.",
+      "best_rationale": "It agrees one purchase can be better, locates a weekly difference, illuminates that earning is not the reason, and allows buying once or not at all.",
+      "wrong": [
+        {
+          "trap": "overpromises",
+          "text": "Joining is worth more because of what you can earn beyond the product. People who only buy once leave the real value on the table, and the ones who stay are glad they did not.",
+          "rationale": "It uses earnings as the worth. The best answer says joining must be worth it even if they never earn a dollar."
+        },
+        {
+          "trap": "pressure",
+          "text": "The enroll price is the smart buy compared with retail, but only if you decide while the offer is open. Buying once is the expensive way to learn that.",
+          "rationale": "It pressures the join. The best answer lets a thin list mean buy once or not at all."
+        },
+        {
+          "trap": "defensive",
+          "text": "I do not need to convince you. The value is obvious to people who look past the skepticism, and I am not going to beg you to see it.",
+          "rationale": "It refuses the question. The best answer accepts that buying once may be the better deal."
+        }
+      ]
+    }
+  ]
+}

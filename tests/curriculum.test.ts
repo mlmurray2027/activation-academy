@@ -7,8 +7,8 @@ import { clipLength, emptyProgress, markComplete } from "../src/lib/progress.ts"
 test("one hundred lessons sit in twenty modules of five", () => {
   assert.equal(lessons.length, 100);
   assert.equal(modules.length, 20);
-  for (const module of modules) {
-    assert.equal(lessonsInModule(module.slug).length, 5);
+  for (const group of modules) {
+    assert.equal(lessonsInModule(group.slug).length, 5);
   }
   lessons.forEach((lesson, index) => {
     assert.equal(lesson.number, index + 1);

@@ -1,0 +1,720 @@
+{
+  "family": {
+    "what_the_buyer_needs": "A buyer who cannot sign needs a one-problem note for the real approver, honest exit terms, and no end run around the person in the room.",
+    "elim_playbook": {
+      "empathize": "Treat the approval rule as sensible. Do not call it a stall unless they say it is.",
+      "locate": "Ask what the approver has said yes to quickly, and what problem this person would lead with.",
+      "illuminate": "Lead with the problem, not the features. If the approver asks what happens when it fails, give the real trial or cancellation terms.",
+      "move_forward": "Offer a short note they can forward, or a joint conversation they host. Never go around them."
+    },
+    "coach_tip": "Draft the note in the buyer's words. Put the honest exit in it. Do not cc the boss unless they ask.",
+    "avoid": [
+      "Going around the person to their boss",
+      "Writing a hype note for them to forward",
+      "Pretending a policy limit is always a brush-off"
+    ]
+  },
+  "objections": [
+    {
+      "seed": true,
+      "industries": [
+        "general"
+      ],
+      "difficulty": 2,
+      "objection": "My boss has to sign off on anything over five hundred dollars.",
+      "hidden_concern": "They can like it and still be unable to spend, and a push makes them look disloyal.",
+      "best_response": "Got it, that is a sensible policy. When you bring it to your boss, what is the one problem you would say this solves? Lead with that, not the features. If they ask what happens if it does not work out, here is the honest answer: [your trial or cancellation terms]. Want me to draft a short note you can forward?",
+      "elim_beats": [
+        "Got it, that is a sensible policy.",
+        "When you bring it to your boss, what is the one problem you would say this solves?",
+        "Lead with that, not the features. If they ask what happens if it does not work out, here is the honest answer: [your trial or cancellation terms].",
+        "Want me to draft a short note you can forward?"
+      ],
+      "follow_up_question": "What has your boss approved quickly in the past, and why?",
+      "coach_tip": "Ask what they have approved quickly. Draft a note that leads with the problem and the real exit terms.",
+      "best_rationale": "It respects the policy, locates the one problem, illuminates features as the wrong lead and names the real exit, and offers a forwardable note.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "Five hundred is a low limit, and bosses approve faster when the request shows up as a completed signup rather than a question. I would start it and let them sign the exception. You understand the problem better than a forwarded note will. Do not wait on a policy that was written for gadgets. Send them the receipt.",
+          "rationale": "It walks around the limit. The best answer offers a short note they can forward, leading with the problem and the real cancellation terms."
+        },
+        {
+          "trap": "over_explains",
+          "text": "I will draft a full brief with features, pricing tiers, case studies, and a competitive grid so your boss has the complete file. Approvers say yes when they cannot find a hole. Expect four pages. You can forward all of it. More proof is how a five-hundred-dollar line gets through.",
+          "rationale": "It sends a feature file. The best answer leads with the one problem and asks what the boss has approved quickly before."
+        },
+        {
+          "trap": "ignores",
+          "text": "Policies like that are usually flexible if you phrase it as urgent, so I would not treat five hundred as a wall. Tell them it is time sensitive and you already vetted it. I can write that version. Bosses override limits for people who sound sure. Send the sure version.",
+          "rationale": "It invents urgency and an override. The best answer calls the policy sensible and uses the honest trial terms if the boss asks what happens if it fails."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "general"
+      ],
+      "difficulty": 1,
+      "objection": "I need my manager's approval.",
+      "hidden_concern": "They are not the signer, and being asked to act like one will embarrass them later.",
+      "best_response": "Then we should aim the next step at your manager, not at a signature you cannot give. What does your manager need in order to approve something like this? If we build only that, you are not guessing in the meeting. If we do not know, the next step is to ask them, not to polish a pitch. Do you want a few lines you can take in, or do you want me to wait while you ask what they need?",
+      "elim_beats": [
+        "Then we should aim the next step at your manager, not at a signature you cannot give.",
+        "What does your manager need in order to approve something like this?",
+        "If we build only that, you are not guessing in the meeting. If we do not know, the next step is to ask them, not to polish a pitch.",
+        "Do you want a few lines you can take in, or do you want me to wait while you ask what they need?"
+      ],
+      "follow_up_question": "What did you bring them last time that they sent back?",
+      "coach_tip": "Ask what was sent back last time. Do not polish a pitch before you know what the manager needs.",
+      "best_rationale": "It aims at the manager, locates the real requirement, illuminates guessing, and lets the buyer ask before anyone drafts.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "Managers approve what their people have already recommended with a date on it. Pick the start date and take them a decision, not a question. Questions die in the queue. I will put next Monday in the note. You will look prepared. Send it today.",
+          "rationale": "It forces a decision they cannot make. The best answer asks what the manager sent back last time."
+        },
+        {
+          "trap": "over_explains",
+          "text": "I will build a deck your manager cannot poke holes in: ROI, risks, timeline, and references. Take the whole thing. Approvals fail when the packet is thin. Give me a day and you will walk in armed. They will have no follow-up questions.",
+          "rationale": "It arms a guessing deck. The best answer says if you do not know what they need, ask them before polishing anything."
+        },
+        {
+          "trap": "generic",
+          "text": "Totally understand. Get their approval and we will pick it up from there. I will send the usual overview for the meeting. Good luck. Let me know how it goes.",
+          "rationale": "It sends the usual overview. The best answer asks what the manager needs and offers to wait while the buyer asks."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "insurance"
+      ],
+      "difficulty": 1,
+      "objection": "The committee meets next month.",
+      "hidden_concern": "The calendar is real, and a request to skip it makes them look like they do not know their own process.",
+      "best_response": "Next month is the meeting. I will not ask you to skip it. What does the committee actually read before it meets? We can put only that in front of them. A pitch that does not match the packet will hurt you in the room. Do you want help with the page they read, or should I stay out of the packet entirely?",
+      "elim_beats": [
+        "Next month is the meeting. I will not ask you to skip it.",
+        "What does the committee actually read before it meets?",
+        "We can put only that in front of them. A pitch that does not match the packet will hurt you in the room.",
+        "Do you want help with the page they read, or should I stay out of the packet entirely?"
+      ],
+      "follow_up_question": "What got a fast yes in that meeting the last time you saw one?",
+      "coach_tip": "Ask what the committee reads, not what would persuade you. Stay out of the packet if they want that.",
+      "best_rationale": "It respects the meeting, locates the real reading, illuminates a mismatched pitch, and allows staying out.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "Next month is a long time for a decision this small, and committees rubber-stamp what already started. Let me issue a binder and you can tell them it is in motion. Waiting for the agenda is how coverage gaps survive. I would not worship the calendar. Start it.",
+          "rationale": "It skips the committee. The best answer asks what got a fast yes last time and will not ask them to skip the meeting."
+        },
+        {
+          "trap": "over_explains",
+          "text": "I will prepare a full presentation for the committee so you are not stuck with a thin memo. Slides, appendix, and a leave-behind. They meet next month and they will be glad someone was thorough. I can attend. Committees like a guest.",
+          "rationale": "It invites itself and sends a show. The best answer asks whether to help with the page they already read or stay out."
+        },
+        {
+          "trap": "generic",
+          "text": "We will aim for the next meeting. Send me the deadline for materials and I will get you something. Committees take time. We will make the date. I will follow your lead.",
+          "rationale": "It promises 'something.' The best answer asks what the committee actually reads."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "home"
+      ],
+      "difficulty": 1,
+      "objection": "I can't sign. I'm not the owner.",
+      "hidden_concern": "They may want the work and still have no authority, and being treated as the signer puts them at risk.",
+      "best_response": "If you are not the owner, I should not ask you to sign. Are you willing to introduce the owner, or is your role only to gather a number? A number you can take back is fair. A contract with your name on it is not. I can price the job for them without putting you in the middle of a signature. Do you want that price page, or do you want me to wait until the owner is the one asking?",
+      "elim_beats": [
+        "If you are not the owner, I should not ask you to sign.",
+        "Are you willing to introduce the owner, or is your role only to gather a number?",
+        "A number you can take back is fair. A contract with your name on it is not. I can price the job for them without putting you in the middle of a signature.",
+        "Do you want that price page, or do you want me to wait until the owner is the one asking?"
+      ],
+      "follow_up_question": "What happens to you if something gets signed without the owner?",
+      "coach_tip": "Do not put their name on a contract. Ask what happens to them if something is signed without the owner.",
+      "best_rationale": "It refuses their signature, locates introduction versus a number, illuminates the risk to them, and lets the owner be the asker.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "People on site sign acknowledgements all the time, and the owner can ratify it later. I need a name to hold the date. You can be the contact. It is not really a contract if we call it a work order. Initial it. The owner will thank you for keeping the schedule.",
+          "rationale": "It asks them to sign anyway. The best answer asks what happens to them if something is signed without the owner."
+        },
+        {
+          "trap": "ignores",
+          "text": "I will call the owner directly and use your name so they know we already walked the job. You do not have to sign. I am taking it from here. Owners prefer hearing it from the contractor. Consider the introduction done.",
+          "rationale": "It goes around them. The best answer asks whether they are willing to introduce the owner or only to carry a number."
+        },
+        {
+          "trap": "generic",
+          "text": "No problem if you are not the owner. Get me their info and we will sort the paperwork. I will be careful. Thanks for the tour. We will figure out who signs.",
+          "rationale": "It asks for the owner's info without asking whether an introduction is wanted. The best answer lets them wait until the owner is the one asking."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "travel"
+      ],
+      "difficulty": 1,
+      "objection": "Legal has to look at the contract.",
+      "hidden_concern": "They have been burned by a 'standard' agreement, and skipping legal would be their mistake.",
+      "best_response": "Legal should look at a contract. I would want that too. What does legal usually flag, cancellation, liability, or the payment schedule? I can send the actual terms, not a summary that hides the clause they flag. If a clause is ugly, better they see it now. Want me to send the contract with those sections marked, and nothing else for them to decode?",
+      "elim_beats": [
+        "Legal should look at a contract. I would want that too.",
+        "What does legal usually flag, cancellation, liability, or the payment schedule?",
+        "I can send the actual terms, not a summary that hides the clause they flag. If a clause is ugly, better they see it now.",
+        "Want me to send the contract with those sections marked, and nothing else for them to decode?"
+      ],
+      "follow_up_question": "Which clause has legal rejected for you before?",
+      "coach_tip": "Mark the clause legal has rejected before. Do not send a cheerful summary instead of the contract.",
+      "best_rationale": "It welcomes legal, locates the flag, illuminates a hiding summary, and offers the marked contract.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "Legal review will take weeks and the trip dates will not survive it. I can send a short addendum they will skim, and we book now. Standard travel terms are not what your legal team thinks they are. Do not let a clause kill the dates. Sign the booking form. Legal can chase paper after.",
+          "rationale": "It bypasses legal. The best answer sends the actual terms with the sections they flag already marked."
+        },
+        {
+          "trap": "defensive",
+          "text": "Our contract is standard and legal teams rarely have a real problem with it. I will send it so you can check the box, but I would not expect drama. Most redlines are habit. You will be fine. Tell them it is the usual paper.",
+          "rationale": "It pre-dismisses the review. The best answer asks which clause legal has rejected before."
+        },
+        {
+          "trap": "over_explains",
+          "text": "I will send the contract, a plain-language guide, a negotiation memo, and suggested replies to legal so you look prepared. Arming you is the service. The packet will be long and useful. Forward all of it. They will appreciate the homework.",
+          "rationale": "It sends a strategy memo. The best answer marks the sections and sends the contract, nothing else to decode."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "network"
+      ],
+      "difficulty": 1,
+      "objection": "My director wants to see it before I share it with anyone.",
+      "hidden_concern": "They are not free to recruit or even repeat the conversation, and pressure will put them in trouble upstairs.",
+      "best_response": "Then we should not share it past you until your director has seen it. What will they want to check, the product or the way it is being described? I will send a plain product page, not a script and not an earnings sheet. If the description is the worry, they should see my exact words. Do you want that page to forward, or should nothing be written until they ask?",
+      "elim_beats": [
+        "Then we should not share it past you until your director has seen it.",
+        "What will they want to check, the product or the way it is being described?",
+        "I will send a plain product page, not a script and not an earnings sheet. If the description is the worry, they should see my exact words.",
+        "Do you want that page to forward, or should nothing be written until they ask?"
+      ],
+      "follow_up_question": "What has a director told you not to repeat?",
+      "coach_tip": "Send a plain product page or nothing. No script, no earnings. Ask what they were told not to repeat.",
+      "best_rationale": "It stops the spread, locates product versus description, illuminates a script as the risk, and lets them forward or wait.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "Directors slow everything down, and you can share a personal experience without a permission slip. I would not wait. The people you talk to are yours. Send them the video tonight and tell your director after. It is easier to explain a conversation you already had. Do not freeze.",
+          "rationale": "It tells them to go around the director and hints at a personal business. The best answer sends a plain product page only if they want it, with no script and no earnings."
+        },
+        {
+          "trap": "overpromises",
+          "text": "Your director will love the income side once they see the real numbers, so the review is a formality. I will include the rank sheet. They are going to ask why you waited. Forward the opportunity page. It sells itself to a leader.",
+          "rationale": "It sends earnings. The best answer asks what a director has told them not to repeat and leaves income out."
+        },
+        {
+          "trap": "ignores",
+          "text": "I will copy your director on a full invite so you are covered and the review happens faster. You do not have to choose the words. I am including the call details. Consider them looped in. You can tell them I reached out.",
+          "rationale": "It contacts the director. The best answer asks whether nothing should be written until the director asks."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "realestate"
+      ],
+      "difficulty": 1,
+      "objection": "The board has to vote before we can spend it.",
+      "hidden_concern": "A board calendar is the process, and a side deal would embarrass the champion.",
+      "best_response": "A board vote is the process. I will not ask you to spend ahead of it. What does the board packet usually include, and what gets a proposal thrown out? We can fit their format and leave the marketing language out. A glossy pitch is how a good number gets tossed. Do you want a draft in their format, or is it better if you write it and I only check the figures?",
+      "elim_beats": [
+        "A board vote is the process. I will not ask you to spend ahead of it.",
+        "What does the board packet usually include, and what gets a proposal thrown out?",
+        "We can fit their format and leave the marketing language out. A glossy pitch is how a good number gets tossed.",
+        "Do you want a draft in their format, or is it better if you write it and I only check the figures?"
+      ],
+      "follow_up_question": "What did the board reject last time that surprised you?",
+      "coach_tip": "Match their format. Ask what got thrown out. Let them write it if that is safer.",
+      "best_rationale": "It respects the vote, locates the packet and the kiss of death, illuminates glossy language, and lets them hold the pen.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "Boards vote yes when the spend is already the path of least resistance. Let me invoice a deposit as a placeholder and you can true it up after the vote. Placeholders pass. Fresh proposals do not. I will date it before the meeting. You will look ready.",
+          "rationale": "It spends ahead of the vote. The best answer will not ask them to spend ahead of it."
+        },
+        {
+          "trap": "over_explains",
+          "text": "I will build a board deck with vision, comps, and a story so the vote feels inevitable. Trustees buy a narrative. The format they asked for is the boring part. I am adding the interesting part. You can present my slides. They will remember them.",
+          "rationale": "It replaces their format. The best answer asks whether they should write it and only have the figures checked."
+        },
+        {
+          "trap": "generic",
+          "text": "We will get it ready for the board. Send me the meeting date and I will prepare materials. Boards are careful. We will respect the process. Looking forward to the vote.",
+          "rationale": "It prepares unnamed materials. The best answer asks what the board rejected last time that surprised them."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "auto"
+      ],
+      "difficulty": 1,
+      "objection": "Finance has to countersign before I can order it.",
+      "hidden_concern": "They can want the vehicle and still have a second signature that is not optional.",
+      "best_response": "Then the order waits on finance. I will not ask you to skip the countersign. What does finance look at, the payment, the vendor, or whether it was budgeted? We can send only that page. A packet that argues will slow the signature you actually need. Do you want the one page they sign, or should I wait until they ask you for it?",
+      "elim_beats": [
+        "Then the order waits on finance. I will not ask you to skip the countersign.",
+        "What does finance look at, the payment, the vendor, or whether it was budgeted?",
+        "We can send only that page. A packet that argues will slow the signature you actually need.",
+        "Do you want the one page they sign, or should I wait until they ask you for it?"
+      ],
+      "follow_up_question": "What did finance reject the last time the payment looked fine?",
+      "coach_tip": "Send the page finance actually signs. Ask what they rejected even when the payment looked fine.",
+      "best_rationale": "It waits on the countersign, locates the real review, illuminates an arguing packet, and lets them wait until finance asks.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "Finance countersigns what is already ordered, and a hold will cost you the build slot. Let me submit the order and you can walk the signature through after. They rarely unwind a practical buy. I will date it today. You can catch the paper up. Do not lose the slot to a stamp.",
+          "rationale": "It orders ahead of the signature. The best answer will not ask them to skip the countersign and offers the one page finance signs."
+        },
+        {
+          "trap": "discounts",
+          "text": "If finance is the wall, I can rework the payment until it looks pre-approved. Tell me the ceiling they stamp without a meeting. I will fit under it. A friendlier number is the countersign. Let me resend the quote before you even book the meeting.",
+          "rationale": "It assumes the issue is a ceiling. The best answer asks what finance rejected the last time the payment already looked fine."
+        },
+        {
+          "trap": "generic",
+          "text": "We will get finance what they need. I will send the standard quote package. Countersignatures take a minute once the paper is right. Keep me posted. I am used to fleet process.",
+          "rationale": "It sends a standard package. The best answer asks whether finance looks at the payment, the vendor, or the budget, and lets the buyer wait until finance asks."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "insurance"
+      ],
+      "difficulty": 2,
+      "objection": "I'll recommend it, but I don't decide.",
+      "hidden_concern": "They are willing to carry it and afraid the recommendation will be blamed on them if it fails.",
+      "best_response": "A recommendation is not a signature. I will not treat it as one. What would make you comfortable recommending it, and what would you refuse to put your name on? We should take the refused part out before you carry anything upstairs. A recommendation you do not believe will be the thing they blame you for. Want to mark the lines you will say and the lines you will not?",
+      "elim_beats": [
+        "A recommendation is not a signature. I will not treat it as one.",
+        "What would make you comfortable recommending it, and what would you refuse to put your name on?",
+        "We should take the refused part out before you carry anything upstairs. A recommendation you do not believe will be the thing they blame you for.",
+        "Want to mark the lines you will say and the lines you will not?"
+      ],
+      "follow_up_question": "If this goes badly, what will they say you should have caught?",
+      "coach_tip": "Mark what they will not put their name on and remove it. Ask what they would be blamed for missing.",
+      "best_rationale": "It separates recommendation from a decision, locates the comfortable lines, illuminates blame, and edits the note before it travels.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "Recommending it is deciding it, and your name is already the one they trust. Send the full option and let them feel your confidence. Hedging is how good coverage dies in committee. I would not let you water down a recommendation you know is right. Forward it as a yes.",
+          "rationale": "It turns the recommendation into a yes. The best answer marks the lines they will not say."
+        },
+        {
+          "trap": "guilt_shame",
+          "text": "Refusing to recommend what you just said you understood leaves them without a guide. You are the person closest to the facts. Passing a timid note is how you avoid being useful. Put your name on the strong version. They hired you to have a view.",
+          "rationale": "It shames the caution. The best answer asks what they will refuse to put their name on."
+        },
+        {
+          "trap": "overpromises",
+          "text": "If it goes badly I will tell them it was my recommendation, not yours, so you are covered. Put your name on it. I will take the blame in writing. You cannot get hurt. Send the strong note. I am the backstop.",
+          "rationale": "It promises to absorb blame it may not be in the room for. The best answer asks what they will be told they should have caught."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "travel"
+      ],
+      "difficulty": 2,
+      "objection": "Send a one-pager my boss can forward.",
+      "hidden_concern": "The boss will see only the page, and any hype will be read as the employee's judgment.",
+      "best_response": "A one-pager they can forward is the right size. What will your boss do with it in the first ten seconds? I will write those ten seconds as the problem, the cost, and the exit, and leave the adjectives off so the page does not embarrass you. Want to read it before it goes, and kill any line you would not say yourself?",
+      "elim_beats": [
+        "A one-pager they can forward is the right size.",
+        "What will your boss do with it in the first ten seconds?",
+        "I will write those ten seconds as the problem, the cost, and the exit, and leave the adjectives off so the page does not embarrass you.",
+        "Want to read it before it goes, and kill any line you would not say yourself?"
+      ],
+      "follow_up_question": "What line would make your boss forward it back to you with a question mark?",
+      "coach_tip": "Let them kill any line they would not say. Put problem, cost, and exit in the first ten seconds.",
+      "best_rationale": "It agrees to one page, locates the boss's first glance, illuminates adjectives as embarrassment, and gives the buyer a veto on every line.",
+      "wrong": [
+        {
+          "trap": "over_explains",
+          "text": "I will send a one-pager that links to the full deck, the photos, and the testimonial page so your boss can go deeper. The first page is the hook. The rest is the close. Forward the whole trail. Bosses who only read one page were never going to approve the trip anyway.",
+          "rationale": "It builds a trail. The best answer asks what line would come back with a question mark and lets the buyer kill it."
+        },
+        {
+          "trap": "pressure",
+          "text": "Bosses forward what sounds decided, so the page should say you recommend booking and the dates are perishable. I will write that. A neutral page gets archived. You want a push. Send the urgent version. I will have it in an hour.",
+          "rationale": "It adds false urgency and the employee's recommendation. The best answer leaves adjectives off and lets them read it before it goes."
+        },
+        {
+          "trap": "generic",
+          "text": "I will send a clean one-pager with the highlights. You can forward it as is. It covers the trip well. Let me know if they have questions. Standard format.",
+          "rationale": "It sends highlights. The best answer asks what the boss does in the first ten seconds and writes problem, cost, and exit."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "home"
+      ],
+      "difficulty": 2,
+      "objection": "They will ask why we would not just do it in house.",
+      "hidden_concern": "The internal team is the real competitor, and the champion does not want to insult them.",
+      "best_response": "That is a fair question, and they should ask it. What does in house do well, and what is the part they are already behind on? If in house can do the job, you should let them. Hiring me is only clean for the slice they cannot get to, and the note should say that plainly. Want the note to name the slice and also say what you are not taking away from them?",
+      "elim_beats": [
+        "That is a fair question, and they should ask it.",
+        "What does in house do well, and what is the part they are already behind on?",
+        "If in house can do the job, you should let them. Hiring me is only clean for the slice they cannot get to, and the note should say that plainly.",
+        "Want the note to name the slice and also say what you are not taking away from them?"
+      ],
+      "follow_up_question": "Who in house would feel slighted, and what would they need to hear?",
+      "coach_tip": "Name what you are not taking away. If in house can do it, say so.",
+      "best_rationale": "It honors the internal team, locates the backlog, illuminates a clean slice, and writes the note so nobody is insulted.",
+      "wrong": [
+        {
+          "trap": "argues",
+          "text": "In house is why the job is late, and the note should say the team cannot get to it. Internal crews are for maintenance, not for this. I would not soften that. Your boss needs the contrast. Write it as a capability gap. They will respect the honesty.",
+          "rationale": "It insults the internal team. The best answer asks who would feel slighted and what they need to hear."
+        },
+        {
+          "trap": "pressure",
+          "text": "While you debate in house, the job waits, and the cheaper story is the one that costs more later. Recommend the outside crew and let the internal team stay on their list. I will write the urgency. A delayed compliment to the staff is not a plan. Send the hire note.",
+          "rationale": "It pushes the hire. The best answer says if in house can do the job, they should, and the note should name only the slice they cannot reach."
+        },
+        {
+          "trap": "defensive",
+          "text": "I am not a threat to their crew, and I wish the question were not the first one. My work is different. Tell them not to worry. I will include a line about partnership. The politics are not the project. Forward the quote and keep the feelings out of it.",
+          "rationale": "It skips the politics. The best answer asks what in house already does well."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "auto"
+      ],
+      "difficulty": 2,
+      "objection": "Procurement has a vendor list, and you are not on it.",
+      "hidden_concern": "The list is the rule, and a back-door purchase would land on the buyer.",
+      "best_response": "If I am not on the list, I should not ask you to sneak the purchase through. Is the list a hard gate, or a preference you can waive with a reason? If it is a gate, the next step is getting on the list or stopping. If it is a preference, the reason has to be one procurement already accepts. Do you want me to apply to the list and wait, or is this a no until that exists?",
+      "elim_beats": [
+        "If I am not on the list, I should not ask you to sneak the purchase through.",
+        "Is the list a hard gate, or a preference you can waive with a reason?",
+        "If it is a gate, the next step is getting on the list or stopping. If it is a preference, the reason has to be one procurement already accepts.",
+        "Do you want me to apply to the list and wait, or is this a no until that exists?"
+      ],
+      "follow_up_question": "What has procurement accepted as a reason to go off list?",
+      "coach_tip": "Do not ask them to sneak it. Ask what reason procurement has actually accepted.",
+      "best_rationale": "It refuses the back door, locates gate versus preference, illuminates an acceptable reason, and offers to wait or stop.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "Vendor lists lag the real need, and people buy off list when the car or the fleet cannot wait. Use a card and reconcile it. Procurement forgives a finished purchase more than a stalled one. I will invoice it in a way that fits. Do not let a spreadsheet drive the vehicle.",
+          "rationale": "It asks them to sneak it. The best answer offers to apply and wait, or to treat it as a no."
+        },
+        {
+          "trap": "defensive",
+          "text": "Lists are how incumbents stay lazy, and I should not be punished for not being on one. Tell procurement their list is the problem. I will write that. You can be the person who updates the process. The purchase is the point. The list is bureaucracy.",
+          "rationale": "It attacks the list. The best answer asks what procurement has accepted as a reason to go off list."
+        },
+        {
+          "trap": "discounts",
+          "text": "If the list is about price, I can come in under the approved vendor so the exception is easy. Give me their number. I will beat it and you can call it a cost save. Lists open for a cheaper line. Let me be the cheaper line.",
+          "rationale": "It assumes price is the gate. The best answer asks whether the list is a hard gate or a preference with a known reason."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "network"
+      ],
+      "difficulty": 2,
+      "objection": "I already know they'll say no.",
+      "hidden_concern": "They are forecasting the approver and may be avoiding a conversation that could embarrass them.",
+      "best_response": "You might be right. A predicted no is still worth separating from a certain one. What will they say no to, the product, the time, or the fact that you brought it? If it is the fact that you brought it, we should not hand you a pitch. If it is a real objection, you can ask them that one question and stop. Do you want the one question, or do you want to leave their no as the decision?",
+      "elim_beats": [
+        "You might be right. A predicted no is still worth separating from a certain one.",
+        "What will they say no to, the product, the time, or the fact that you brought it?",
+        "If it is the fact that you brought it, we should not hand you a pitch. If it is a real objection, you can ask them that one question and stop.",
+        "Do you want the one question, or do you want to leave their no as the decision?"
+      ],
+      "follow_up_question": "When did they last say no to something like this, and what was the sentence?",
+      "coach_tip": "Ask for the sentence they actually used. Offer one question or accept the no. No earnings talk.",
+      "best_rationale": "It allows the forecast, locates the kind of no, illuminates a pitch as the problem, and accepts their no as final.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "Predicted nos are how people talk themselves out of asking, and the ask is the only thing that updates the prediction. Send the video. They might surprise you. I have seen a no become a signup when the right page landed. Do not decide for them. Forward it tonight.",
+          "rationale": "It sends a recruiting page. The best answer offers one question or accepts the no, with no earnings path."
+        },
+        {
+          "trap": "argues",
+          "text": "You do not know they will say no, and assuming it underestimates them. Give them the full picture before you file the decision. People say no to a vague story and yes to a clear one. I will write the clear one. Do not censor them.",
+          "rationale": "It argues with the forecast. The best answer asks for the sentence from the last real no."
+        },
+        {
+          "trap": "generic",
+          "text": "Ask anyway and see. You might be surprised. I will send something gentle. If they say no, we learned. It is worth a try. Keep me posted.",
+          "rationale": "It urges a try without asking what they will say no to. The best answer separates the product, the time, and the fact that the buyer brought it."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "realestate"
+      ],
+      "difficulty": 2,
+      "objection": "Can you present to them so I don't have to?",
+      "hidden_concern": "They do not want to be the advocate, and a seller's presentation may blow up the relationship they have to keep.",
+      "best_response": "I can present only if you want that spotlight off you, and only with you in the room. What are you afraid will happen if you present it yourself? If I present, I should say less than you would, and you should be able to stop me. A pitch that goes around your judgment will land on you anyway. Do you want a three-minute version you can interrupt, or would you rather I not be there?",
+      "elim_beats": [
+        "I can present only if you want that spotlight off you, and only with you in the room.",
+        "What are you afraid will happen if you present it yourself?",
+        "If I present, I should say less than you would, and you should be able to stop me. A pitch that goes around your judgment will land on you anyway.",
+        "Do you want a three-minute version you can interrupt, or would you rather I not be there?"
+      ],
+      "follow_up_question": "What would I say that would make your job harder after I leave?",
+      "coach_tip": "Stay only if they can interrupt. Ask what would make their job harder after you leave.",
+      "best_rationale": "It keeps them in the room, locates the fear, illuminates a runaway pitch, and allows absence.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "Let me take the meeting. You can skip it. I present this every week and you will not have to carry the ask. I will cc you on the outcome. Decision makers prefer the source. Book me with them directly. You can stay at your desk.",
+          "rationale": "It goes around them. The best answer will not be there unless they want a version they can interrupt."
+        },
+        {
+          "trap": "overpromises",
+          "text": "I will make you look brilliant and keep every hard question on me, so the presentation cannot hurt you. You can introduce me and leave. They will associate the good parts with you. I am very good at this room. Say yes and I will handle the politics.",
+          "rationale": "It promises political safety. The best answer asks what the seller might say that makes the job harder afterward."
+        },
+        {
+          "trap": "defensive",
+          "text": "I am easy to have in a room, and the fear is probably about other agents. I will be brief and professional. You do not need to manage me. Invite me. They will see you brought a careful person. I do not blow up relationships.",
+          "rationale": "It asks for trust instead of terms. The best answer offers a three-minute version they can stop, or absence."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "general"
+      ],
+      "difficulty": 2,
+      "objection": "Approvals only happen in our fourth quarter.",
+      "hidden_concern": "The budget clock is real, and a workaround would be their problem in an audit.",
+      "best_response": "If approvals happen in the fourth quarter, that is the clock. Is the issue the budget year, or that this would not survive a fourth-quarter review anyway? If it is the year, we prepare the page and wait. If it would fail the review, waiting will not fix it, and we should not fake an emergency buy. Want to build the page now and submit it in their window, or stop if it is not a fourth-quarter kind of spend?",
+      "elim_beats": [
+        "If approvals happen in the fourth quarter, that is the clock.",
+        "Is the issue the budget year, or that this would not survive a fourth-quarter review anyway?",
+        "If it is the year, we prepare the page and wait. If it would fail the review, waiting will not fix it, and we should not fake an emergency buy.",
+        "Want to build the page now and submit it in their window, or stop if it is not a fourth-quarter kind of spend?"
+      ],
+      "follow_up_question": "What got approved last fourth quarter that looked like this?",
+      "coach_tip": "Do not invent an emergency purchase. Ask what survived the last real window.",
+      "best_rationale": "It respects the clock, locates budget versus fitness, illuminates a fake emergency, and lets them wait or stop.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "Fourth quarter is when the money is gone, so people who need a yes buy it now and book it against the next window. I will date the invoice however you need. Do not wait for a ritual. The need is this quarter. We can make the paperwork fit. Send the PO.",
+          "rationale": "It fakes the window. The best answer will not fake an emergency buy."
+        },
+        {
+          "trap": "discounts",
+          "text": "If we shrink it under the discretionary limit, you will not need the fourth-quarter process at all. Tell me the limit. I will repackage it. A smaller scope is a now decision. Let me split the invoice. You can skip the ritual.",
+          "rationale": "It splits the buy to dodge the rule. The best answer asks whether it would survive a fourth-quarter review at all."
+        },
+        {
+          "trap": "generic",
+          "text": "We can aim for fourth quarter and stay in touch until then. I will reminder you. Budget cycles are normal. We will be ready. Talk then.",
+          "rationale": "It waits without asking whether this would survive the review. The best answer asks what got approved last time that looked like this."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "general"
+      ],
+      "difficulty": 3,
+      "objection": "I'm using my boss as a way to say no.",
+      "hidden_concern": "They are telling the truth about a screen, and any continued sale will punish the honesty.",
+      "best_response": "Thank you for saying it. I will treat the boss as a no, not as a lead. Is the no about this, or about not wanting to be the person who brought it? Either way, I will not hand you a note that keeps the screen going. A translated no is a no. We can stop. If you ever want it in your own voice, you can reopen it. I will not.",
+      "elim_beats": [
+        "Thank you for saying it. I will treat the boss as a no, not as a lead.",
+        "Is the no about this, or about not wanting to be the person who brought it?",
+        "Either way, I will not hand you a note that keeps the screen going. A translated no is a no.",
+        "We can stop. If you ever want it in your own voice, you can reopen it. I will not."
+      ],
+      "follow_up_question": "What would a seller usually do right now that you do not want?",
+      "coach_tip": "Stop. Do not draft the note. Ask what they do not want a seller to do, then do not do it.",
+      "best_rationale": "It accepts the screen as a no, locates the kind of no, refuses to extend the fiction, and leaves the restart with them.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "Using a boss as a no usually means you are almost willing and need cover. Let me write a note that gives you the cover and still moves. You can stay the reluctant messenger. I will make the boss the villain or the hero, whichever helps. Send it. The screen can stay up.",
+          "rationale": "It keeps the screen. The best answer treats the boss as a no and will not draft a note."
+        },
+        {
+          "trap": "guilt_shame",
+          "text": "Hiding a no behind a boss wastes their name and mine. You can say no. You do not need a policy to do it. I would rather have the direct sentence than a story about a signature limit. Be direct with the next person. It is more respectful.",
+          "rationale": "It scolds the confession. The best answer thanks them and asks what a seller would usually do that they do not want."
+        },
+        {
+          "trap": "ignores",
+          "text": "I hear you, and I will still leave a short note in case the boss version becomes useful later. You can delete it. I am not pushing. I am giving the no a place to change its mind. The file stays open on my side.",
+          "rationale": "It leaves the file open. The best answer says it will not reopen the conversation."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "insurance"
+      ],
+      "difficulty": 3,
+      "objection": "If I push this and it fails, it's my name.",
+      "hidden_concern": "The personal risk is higher than the premium, and they are being asked to spend reputation.",
+      "best_response": "If your name is the collateral, you should be picky. I agree. What failure would actually stick to you, a claim denied, a price surprise, or looking like you got sold? We should not proceed with a version that can stick in the way you named. The honest terms belong in the note so a failure is about the terms, not about you hiding them. Do you want those terms in writing before you attach your name, or do you want to keep your name off it?",
+      "elim_beats": [
+        "If your name is the collateral, you should be picky. I agree.",
+        "What failure would actually stick to you, a claim denied, a price surprise, or looking like you got sold?",
+        "We should not proceed with a version that can stick in the way you named. The honest terms belong in the note so a failure is about the terms, not about you hiding them.",
+        "Do you want those terms in writing before you attach your name, or do you want to keep your name off it?"
+      ],
+      "follow_up_question": "Whose name got hurt the last time a recommendation failed?",
+      "coach_tip": "Ask whose name got hurt last time. Offer the terms in writing or let them keep their name off it.",
+      "best_rationale": "It respects the collateral, locates the kind of failure, illuminates hidden terms as the danger, and allows their name to stay off.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "Your name is already associated with the problem if you do nothing, and a denied claim later will say you waited. Push it. I will stand next to the recommendation. Doing nothing is the version that sticks. Send the note with your name on the top. Courage reads well.",
+          "rationale": "It spends their name. The best answer lets them keep their name off it."
+        },
+        {
+          "trap": "overpromises",
+          "text": "It will not fail, so your name is safe, and I will put that in an email you can archive. If anything goes wrong I will write to them and take it. You are protected. Attach your name. I do not miss on this.",
+          "rationale": "It promises a rescue and a perfect outcome. The best answer asks what failure would stick and puts the real terms in the note."
+        },
+        {
+          "trap": "guilt_shame",
+          "text": "Refusing to put your name on something you believe is how committees stay mediocre. Leaders sign. You understand the coverage. Do not make the organization carry the risk of your caution. Recommend it plainly. Your name should be on the good calls too.",
+          "rationale": "It shames the caution. The best answer asks whose name got hurt the last time."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "home"
+      ],
+      "difficulty": 3,
+      "objection": "Don't go around me to my boss.",
+      "hidden_concern": "They have been end-run before, and any request for the boss's contact will confirm the fear.",
+      "best_response": "I will not go around you. You are the person I am talking to. What would 'around you' look like, a call, an email, or showing up? I will not do those. If the boss needs to be involved, you decide that and you send it. A surprise from me would be me breaking this sentence. Do you want anything in writing, or should I leave with nothing but this agreement?",
+      "elim_beats": [
+        "I will not go around you. You are the person I am talking to.",
+        "What would 'around you' look like, a call, an email, or showing up?",
+        "I will not do those. If the boss needs to be involved, you decide that and you send it. A surprise from me would be me breaking this sentence.",
+        "Do you want anything in writing, or should I leave with nothing but this agreement?"
+      ],
+      "follow_up_question": "Who went around you before, and what did it cost you?",
+      "coach_tip": "Do not ask for the boss's contact. Ask what going around them cost them last time.",
+      "best_rationale": "It promises not to end-run, locates the specific move, illuminates a surprise as the breach, and lets them leave no artifact.",
+      "wrong": [
+        {
+          "trap": "ignores",
+          "text": "I will not go around you, and I will copy them only so the quote is on record. That is transparency, not an end run. You stay the contact. I am just making sure the decision maker saw the number. The cc is a courtesy. You can explain it.",
+          "rationale": "It copies the boss. The best answer will not call, email, or show up, and will leave with nothing if that is the agreement."
+        },
+        {
+          "trap": "pressure",
+          "text": "Your boss is the one who can say yes, and protecting the chain is how the job waits. Introduce me or I will find the right office. I am not interested in a gate. The work matters more than the route. Give me the name. I will be polite.",
+          "rationale": "It threatens the end run. The best answer asks who went around them before and what it cost."
+        },
+        {
+          "trap": "defensive",
+          "text": "I do not go around people, and I am a little insulted by the warning. My reputation is referrals, not end runs. You do not need to police me. Send me up when you are ready. I will be here, and I will not apologize for wanting the owner in the loop eventually.",
+          "rationale": "It bristles. The best answer defines what around them looks like and agrees not to do it."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "travel"
+      ],
+      "difficulty": 3,
+      "objection": "The approver hates being sold to.",
+      "hidden_concern": "The approver's allergy is real, and a shiny forward will be read as the employee falling for a pitch.",
+      "best_response": "Then the note cannot sound like a sale. I believe that constraint. What counts as selling to them, an adjective, a deadline, or a recommendation? I will write facts they asked for and stop. If a fact is not one they would tolerate, it stays out, even if I think it helps. Want to delete lines with me until it sounds like a memo from you, not a pitch from me?",
+      "elim_beats": [
+        "Then the note cannot sound like a sale. I believe that constraint.",
+        "What counts as selling to them, an adjective, a deadline, or a recommendation?",
+        "I will write facts they asked for and stop. If a fact is not one they would tolerate, it stays out, even if I think it helps.",
+        "Want to delete lines with me until it sounds like a memo from you, not a pitch from me?"
+      ],
+      "follow_up_question": "What is the last sentence that made them shut a proposal?",
+      "coach_tip": "Delete until it sounds like their memo. Ask for the sentence that killed the last proposal.",
+      "best_rationale": "It accepts the allergy, locates what selling means, illuminates helpful facts that still fail, and edits with the buyer.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "Approvers who hate being sold still buy what sounds time sensitive, so the note needs a date and a recommendation. I will keep the adjectives light and the push real. Send that. A flat memo gets ignored by the same person. You need a little sell. I will hide it.",
+          "rationale": "It hides a sell. The best answer deletes lines until it sounds like the employee's memo, including dropping a fact that might help."
+        },
+        {
+          "trap": "over_explains",
+          "text": "I will write a careful, consultative note that sells without sounding like it, with social proof and a soft close. Sophisticated approvers accept that. You will see the craft. Forward it as a memo. The craft is the point. They will not clock it.",
+          "rationale": "It sneaks a close. The best answer asks for the last sentence that shut a proposal."
+        },
+        {
+          "trap": "defensive",
+          "text": "I do not sound like a salesperson in writing, so the note will be fine. You are overestimating their sensitivity. I will send my usual one-pager. It is professional. They hate other people's pitches. Forward mine. It reads clean.",
+          "rationale": "It sends the usual page. The best answer defines selling as the adjective, the deadline, or the recommendation they named."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "auto"
+      ],
+      "difficulty": 3,
+      "objection": "I don't want to spend political capital on this.",
+      "hidden_concern": "The purchase is not worth the internal fight, even if the vehicle is fine.",
+      "best_response": "If it is not worth the capital, we should not spend it. Is the capital about the money, or about whose priority this would jump? A vehicle that jumps someone else's priority will cost you more than the payment. We can wait for a cycle where it is already the priority, or we can stop. Which one do you want? I will not write a note whose job is to spend that capital for you.",
+      "elim_beats": [
+        "If it is not worth the capital, we should not spend it.",
+        "Is the capital about the money, or about whose priority this would jump?",
+        "A vehicle that jumps someone else's priority will cost you more than the payment. We can wait for a cycle where it is already the priority, or we can stop.",
+        "Which one do you want? I will not write a note whose job is to spend that capital for you."
+      ],
+      "follow_up_question": "Whose priority would this jump, and what do you owe them?",
+      "coach_tip": "Do not spend their capital. Ask whose priority would be jumped. Wait for the right cycle or stop.",
+      "best_rationale": "It refuses to spend the capital, locates money versus priority, illuminates the real cost, and will not write the fighting note.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "Political capital is for exactly this, a practical buy nobody will remember in a year. Spend a little. I will make the note easy to defend so the cost is small. You are overpricing the fight. Send it. Fleet decisions are not the hill you are imagining.",
+          "rationale": "It spends the capital. The best answer will not write a note whose job is to spend it."
+        },
+        {
+          "trap": "guilt_shame",
+          "text": "Refusing to spend capital on a tool your team needs is how leaders hoard favor and lose the plot. The vehicle is the work. The politics are vanity. Recommend it. If it costs you a meeting, that was the job. Do not save chips while the fleet ages.",
+          "rationale": "It shames the conservation. The best answer asks whose priority would be jumped and what they owe that person."
+        },
+        {
+          "trap": "discounts",
+          "text": "If we get the payment low enough, it will not feel like a political spend. Give me the number that looks routine. I will hit it so you do not have to call in a favor. A routine invoice spends nothing. Let me make it routine.",
+          "rationale": "It disguises the priority fight as a price. The best answer asks whether the capital is about the money or about whose priority this jumps."
+        }
+      ]
+    }
+  ]
+}

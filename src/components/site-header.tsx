@@ -8,6 +8,7 @@ import { useProgress } from "@/lib/use-progress";
 export function SiteHeader() {
   const { count, ready } = useProgress();
   const path = usePathname();
+  if (path.startsWith("/eliminator")) return null;
   const inAcademy =
     path === "/" ||
     path.startsWith("/modules") ||

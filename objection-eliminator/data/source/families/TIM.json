@@ -1,0 +1,720 @@
+{
+  "family": {
+    "what_the_buyer_needs": "A buyer who says the timing is wrong needs the real constraint named, a way to do the thinking now without the spending, and a date that is a choice rather than a fog.",
+    "elim_playbook": {
+      "empathize": "Agree that a crowded season is a real constraint. Do not treat the delay as a stall to knock over.",
+      "locate": "Ask whether they want the decision off their plate, the spending, or a life event that has not been named.",
+      "illuminate": "Separate mapping it now from paying now. A later payment is only honest if their terms allow it. January, or whatever date they name, should get a head start, not a guilt trip.",
+      "move_forward": "Offer one short appointment on the far side of the constraint, or a pause with no leftover pressure."
+    },
+    "coach_tip": "Get a date they chose. A vague 'later' is the fog. Do not fill the fog with a fake reason to act today.",
+    "avoid": [
+      "Treating every delay as a brush-off",
+      "Scheduling money before their terms allow it",
+      "Inventing a cost to waiting"
+    ]
+  },
+  "objections": [
+    {
+      "seed": true,
+      "industries": [
+        "travel"
+      ],
+      "difficulty": 2,
+      "objection": "Let's revisit this after the holidays.",
+      "hidden_concern": "The season already owns their money and their minutes, and a decision now feels like one more plate.",
+      "best_response": "That makes total sense, the holidays eat every spare minute. Is it the decision you want off your plate, or the spending? If it is the spending, we could map it out now and time any payment for after the holidays, as long as [your payment terms] allow. Either way, January you gets a head start. Want me to put fifteen minutes on the calendar for the first week back?",
+      "elim_beats": [
+        "That makes total sense, the holidays eat every spare minute.",
+        "Is it the decision you want off your plate, or the spending?",
+        "If it is the spending, we could map it out now and time any payment for after the holidays, as long as [your payment terms] allow. Either way, January you gets a head start.",
+        "Want me to put fifteen minutes on the calendar for the first week back?"
+      ],
+      "follow_up_question": "When things slow down after the holidays, what is the first thing you would want to look at?",
+      "coach_tip": "Separate the decision from the spending. Put fifteen minutes on the first week back, and do not invent a December deadline.",
+      "best_rationale": "It respects the season, locates decision versus spending, illuminates a later payment only if terms allow, and offers one short January slot.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "After the holidays is when everyone tries to restart, and the dates you like will already be gone if we wait for a quieter week. December feels crowded, and that feeling is exactly why people miss the trip they meant to take. I would put a hold on it now and sort the details when you can breathe. Waiting for January is how a plan becomes a story.",
+          "rationale": "It turns a crowded season into a deadline. The best answer offers to map it now and time any payment after the holidays, or simply to book fifteen minutes in the first week back."
+        },
+        {
+          "trap": "accepts_stall",
+          "text": "No problem at all, the holidays are chaos and we can leave this completely until you feel like thinking again. I will not follow up unless you reach out, so there is nothing on your plate. Enjoy the season and we will see if it still matters in January. No date, no pressure, no plan.",
+          "rationale": "It is kind and it drops the thread. The best answer still offers a fifteen-minute slot the first week back so January starts with a choice, not a fog."
+        },
+        {
+          "trap": "discounts",
+          "text": "If the holidays are a money problem, I can pull the price down so it fits December instead of waiting. I would rather adjust the trip than have you postpone something you already got excited about. Tell me what December can hold and I will try to land there. A smaller number now beats a perfect plan later.",
+          "rationale": "It discounts the season instead of asking whether they want the decision or the spending off their plate. The best answer times a payment for later only if the terms allow."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "home"
+      ],
+      "difficulty": 1,
+      "objection": "We just paid for a big repair. Not this month.",
+      "hidden_concern": "The account is bruised, and another project this month would feel reckless rather than slow.",
+      "best_response": "A month after a big repair is a fair month to leave alone. Is the repair still the thing you are paying off, or is the house settled and this is just the rule? If the money is still out the door, waiting is the right call. If the rule is just 'not this month,' we can pick a month that is actually calm. What month would be a fair one to look again? I will not bring it up before then.",
+      "elim_beats": [
+        "A month after a big repair is a fair month to leave alone.",
+        "Is the repair still the thing you are paying off, or is the house settled and this is just the rule?",
+        "If the money is still out the door, waiting is the right call. If the rule is just 'not this month,' we can pick a month that is actually calm.",
+        "What month would be a fair one to look again? I will not bring it up before then."
+      ],
+      "follow_up_question": "When does that repair stop being the bill you feel?",
+      "coach_tip": "Ask when the repair stops being the bill they feel. Do not schedule over it.",
+      "best_rationale": "It honors the bruised month, locates a live bill versus a rule, illuminates a truly calm month, and asks them to name it.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "Repairs come in clusters, and waiting until you feel fully recovered is how the next thing fails while you are still paying for the last one. The month after a big bill is uncomfortable and it is also when people prevent the following bill. I would do the smaller job now so this winter is the last expensive one. A bruised account is not a plan.",
+          "rationale": "It uses the repair as a reason to spend again. The best answer says waiting is right if the money is still out the door, and it asks them to name a fair month."
+        },
+        {
+          "trap": "discounts",
+          "text": "Since you just had a big bill, I can shrink this quote so it does not feel like a second hit. I would rather scale the job than have you live with the issue until the account looks pretty. A smaller version this month is kinder than a perfect one someday. Let me reprice it.",
+          "rationale": "It discounts over a month they asked to leave alone. The best answer asks when the repair stops being the bill they feel."
+        },
+        {
+          "trap": "generic",
+          "text": "Big repairs throw a month off, and that is normal. We can look whenever things feel normal again, and there is no wrong time once you are ready. Just keep my number. Projects have a way of waiting until they cannot.",
+          "rationale": "It agrees and then hints that waiting fails. The best answer gets a month they chose and promises not to bring it up before then."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "insurance"
+      ],
+      "difficulty": 1,
+      "objection": "Can we do this after the baby comes?",
+      "hidden_concern": "The due date owns the calendar, and a policy conversation feels like the wrong room.",
+      "best_response": "After the baby is a human answer. The calendar is already full. Is the wait about bandwidth, or about not knowing what you will need once they are here? If it is bandwidth, we can put a date on the far side and leave you alone. If it is the unknown, a short look now can be questions only, with no application and no payment. Which would actually help, a date after you are home, or ten minutes of questions with nothing to sign?",
+      "elim_beats": [
+        "After the baby is a human answer. The calendar is already full.",
+        "Is the wait about bandwidth, or about not knowing what you will need once they are here?",
+        "If it is bandwidth, we can put a date on the far side and leave you alone. If it is the unknown, a short look now can be questions only, with no application and no payment.",
+        "Which would actually help, a date after you are home, or ten minutes of questions with nothing to sign?"
+      ],
+      "follow_up_question": "What about coverage feels harder to picture until the baby is here?",
+      "coach_tip": "Offer questions with nothing to sign. Do not turn a due date into a deadline.",
+      "best_rationale": "It respects the due date, locates bandwidth versus uncertainty, illuminates a no-application look, and lets them choose silence or ten minutes.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "After the baby is when paperwork feels impossible, and the coverage questions are easier before the due date than during a 2 a.m. feeding. People mean to call and then the month disappears. I would finish this while you still have a free hour. A newborn is not when you want to shop.",
+          "rationale": "It uses the baby as urgency. The best answer offers a date on the far side or ten minutes of questions with nothing to sign."
+        },
+        {
+          "trap": "guilt_shame",
+          "text": "Waiting until the baby is here leaves a gap with a newborn in the house, and that is a heavy thing to discover later. I would not gamble the first month on a conversation that can happen now. Parents who delay feel the mistake more than the premium. Let us not do that.",
+          "rationale": "It shames the delay. The best answer treats after the baby as a human answer and asks what feels harder to picture."
+        },
+        {
+          "trap": "accepts_stall",
+          "text": "Congratulations, and we can absolutely leave every bit of this until you are home and sleeping again. I will not put anything on your calendar. Reach out when life feels possible. There is no plan to make until then.",
+          "rationale": "It drops the conversation. The best answer still offers a choice between a later date and ten unsigned minutes."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "auto"
+      ],
+      "difficulty": 1,
+      "objection": "I'll buy when this car actually dies.",
+      "hidden_concern": "Replacing a car that still starts feels wasteful, and a salesperson's timing feels like a push.",
+      "best_response": "Driving it until it dies is a clean rule. Is the car still trustworthy, or are you already planning around the day it is not? If it is trustworthy, keep it, and I will not talk you into a payment you do not need. If you are already planning around a failure, we can look at the difference between a chosen day and a surprise day. You can keep the rule. I am only asking which of those two days you are actually on.",
+      "elim_beats": [
+        "Driving it until it dies is a clean rule.",
+        "Is the car still trustworthy, or are you already planning around the day it is not?",
+        "If it is trustworthy, keep it, and I will not talk you into a payment you do not need. If you are already planning around a failure, we can look at the difference between a chosen day and a surprise day.",
+        "You can keep the rule. I am only asking which of those two days you are actually on."
+      ],
+      "follow_up_question": "What has the car started doing that you are pretending is normal?",
+      "coach_tip": "Let them keep a trustworthy car. Ask what they are pretending is normal.",
+      "best_rationale": "It allows the rule, locates trust versus a planned failure, illuminates a chosen day versus a surprise, and does not force the purchase.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "Cars die on the worst day, and shopping from a tow truck is how people overpay for whatever is on the lot. If you already know this one is fading, waiting for the dramatic ending is the expensive version. I would pick the car while you still have a trade and a choice. Dead is not a strategy.",
+          "rationale": "It scares them off a rule that may be right. The best answer says to keep a trustworthy car and only compares a chosen day with a surprise day."
+        },
+        {
+          "trap": "argues",
+          "text": "Waiting for a car to die is how people strand themselves, and the repair you are about to approve is probably the price of a down payment. I would not put another dollar into a car you already talk about replacing. Be done with it. The next repair is the one that hurts.",
+          "rationale": "It argues them out of the car. The best answer asks what the car has started doing that they are pretending is normal."
+        },
+        {
+          "trap": "generic",
+          "text": "Driving a car until the end can make sense. When you are ready to look, I will be here, and we can see what the market is doing then. No one should buy before they want to. Just do not wait until you are stuck.",
+          "rationale": "It agrees and adds a small threat. The best answer lets them keep the rule if the car is trustworthy."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "travel"
+      ],
+      "difficulty": 1,
+      "objection": "We already have a trip this year.",
+      "hidden_concern": "A second plan feels greedy or disorganized, and they do not want to be sold past a trip they already love.",
+      "best_response": "Then this year may already be full, and that is a good problem. Is the other trip the reason to wait, or is there a date next year you already care about? If this year is spoken for, we should not stack another payment on it. If a future date matters, planning it is not the same as taking it now. We can leave this year alone and only sketch the next one if you want. If you do not, we stop.",
+      "elim_beats": [
+        "Then this year may already be full, and that is a good problem.",
+        "Is the other trip the reason to wait, or is there a date next year you already care about?",
+        "If this year is spoken for, we should not stack another payment on it. If a future date matters, planning it is not the same as taking it now.",
+        "We can leave this year alone and only sketch the next one if you want. If you do not, we stop."
+      ],
+      "follow_up_question": "What about the next year would you hate to leave to the last month?",
+      "coach_tip": "Do not stack a second trip on a full year. Ask if a future date already matters.",
+      "best_rationale": "It celebrates a full year, locates a wait versus a future date, illuminates planning versus paying, and allows a full stop.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "People who already have a trip are the ones who wait too long on the next one and then pay peak prices in a panic. This year being full is exactly why next year should be sketched now. I would put a refundable hold on the dates you like. A full calendar is not a reason to go blind.",
+          "rationale": "It turns a full year into a reason to buy. The best answer says not to stack another payment on this year and allows a full stop."
+        },
+        {
+          "trap": "ignores",
+          "text": "A trip you already booked is separate from this one, so there is no real conflict if the dates do not overlap. We can look at both. Plenty of households take two. Let me show you the second one anyway, because the first one does not answer it.",
+          "rationale": "It ignores the full year. The best answer leaves this year alone unless they want a sketch of the next one."
+        },
+        {
+          "trap": "generic",
+          "text": "It is great that you already have a trip. We can talk about another one whenever the timing feels right, next year or later. There is no hurry on a second plan. Just do not forget about it.",
+          "rationale": "It is pleasant and vague. The best answer asks whether a date next year already matters."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "network"
+      ],
+      "difficulty": 1,
+      "objection": "Talk to me after the kids are back in school.",
+      "hidden_concern": "Summer or the school calendar is already loud, and a new commitment sounds like a stolen evening.",
+      "best_response": "The school calendar is a real one. I will not compete with it. Is the issue the hours, or not wanting one more thing that follows you into the evening? If it is the hours, a date after the first week back is enough. If it is the extra thing, school starting will not make the thing smaller, and you are allowed to decide you do not want it. Should I reach out that week, or is the honest answer that this is not yours to add?",
+      "elim_beats": [
+        "The school calendar is a real one. I will not compete with it.",
+        "Is the issue the hours, or not wanting one more thing that follows you into the evening?",
+        "If it is the hours, a date after the first week back is enough. If it is the extra thing, school starting will not make the thing smaller, and you are allowed to decide you do not want it.",
+        "Should I reach out that week, or is the honest answer that this is not yours to add?"
+      ],
+      "follow_up_question": "What currently takes the evening you would need?",
+      "coach_tip": "Do not treat the school year as a yes. Ask whether the honest answer is that they do not want to add it. No income talk.",
+      "best_rationale": "It respects the calendar, locates hours versus not wanting the thing, illuminates that a date will not shrink a bad fit, and offers outreach or an exit.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "After school starts is when everyone says they will have time, and then the activities eat the evening they promised themselves. The people who begin in the loud month are the ones who have a rhythm when the quiet month never comes. I would start the small version now. Waiting for a calm September is a myth.",
+          "rationale": "It pressures a start and hints that beginners win. The best answer asks whether they should be contacted that week or whether this is not theirs to add."
+        },
+        {
+          "trap": "accepts_stall",
+          "text": "School comes first, obviously. I will disappear until you text me, and I will not put a reminder on the calendar. Whenever the house is calmer, we can see if you still want the conversation. No follow-up from me.",
+          "rationale": "It disappears. The best answer asks for a specific choice: reach out that week, or admit it is not theirs to add."
+        },
+        {
+          "trap": "overpromises",
+          "text": "Once the kids are in school you will have the hours, and the timing will make the whole thing feel easy. People are surprised how light it is. I would not worry about the evenings. It fits a normal parent schedule, and the results show up around the school run.",
+          "rationale": "It promises ease and results. The best answer says a later date will not make an unwanted thing smaller, and it leaves earning out."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "realestate"
+      ],
+      "difficulty": 1,
+      "objection": "We're not looking until next year.",
+      "hidden_concern": "They have a year in their head, and an agent who pulls that forward feels like a hunter.",
+      "best_response": "Next year is a clean line. I can hold it. Is next year about the money, the lease, or not wanting to think about moving yet? If the line is real, looking now is optional and I should not pretend otherwise. If the line is fog, a single afternoon of seeing what exists is not the same as buying. I can diary January and stay quiet, or we can look once with nothing to decide. Your pick.",
+      "elim_beats": [
+        "Next year is a clean line. I can hold it.",
+        "Is next year about the money, the lease, or not wanting to think about moving yet?",
+        "If the line is real, looking now is optional and I should not pretend otherwise. If the line is fog, a single afternoon of seeing what exists is not the same as buying.",
+        "I can diary January and stay quiet, or we can look once with nothing to decide. Your pick."
+      ],
+      "follow_up_question": "What has to be true in January for looking to feel allowed?",
+      "coach_tip": "Diary the year they named. Offer one look with nothing to decide, and accept quiet.",
+      "best_rationale": "It holds their line, locates money versus lease versus dread, illuminates looking versus buying, and offers quiet or one undecided look.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "Next year is what buyers say in a market that will not wait for their calendar, and the houses you would have liked are the ones that go to people who looked early. I would start now so January is a decision instead of a beginning. A year is a long time to be late.",
+          "rationale": "It threatens the market. The best answer can diary January and stay quiet, or offer one look with nothing to decide."
+        },
+        {
+          "trap": "ignores",
+          "text": "Looking until next year and buying next year are different, so we should still tour now while you have the chance to learn the neighborhoods. You do not have to write an offer. Let me set up Saturday. The calendar you named is really just a feeling.",
+          "rationale": "It overrides the year they named. The best answer asks what has to be true in January and lets them pick quiet."
+        },
+        {
+          "trap": "generic",
+          "text": "Next year works. The market will be there, and we can start whenever you feel ready to look. I will keep an eye out in the meantime and send you anything interesting. No need to decide today.",
+          "rationale": "It agrees and then starts sending houses. The best answer offers silence or one look, and asks what would make January feel allowed."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "general"
+      ],
+      "difficulty": 1,
+      "objection": "Call me in the spring.",
+      "hidden_concern": "Spring feels like a fresh start, and a conversation now feels like it will be buried.",
+      "best_response": "Spring is a fine time to pick something back up. Is spring when the money is easier, or when you hope you will feel more like deciding? If the money is the reason, we should wait, and I will. If the hope is that you will feel different, a date in spring does not create that feeling by itself. I can put a note on a specific week in spring and not call before it. If you would rather I not, say so.",
+      "elim_beats": [
+        "Spring is a fine time to pick something back up.",
+        "Is spring when the money is easier, or when you hope you will feel more like deciding?",
+        "If the money is the reason, we should wait, and I will. If the hope is that you will feel different, a date in spring does not create that feeling by itself.",
+        "I can put a note on a specific week in spring and not call before it. If you would rather I not, say so."
+      ],
+      "follow_up_question": "What changes for you when the weather turns, the budget or the mood?",
+      "coach_tip": "Get a specific week. Do not agree to a season and then fill it with check-ins.",
+      "best_rationale": "It accepts spring, locates money versus mood, illuminates that a season does not create a feeling, and offers one week or silence.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "Spring is when everyone who delayed comes back at once, and the calm you are picturing is the busiest month I have. If this matters, winter is the quieter decision. I would not park a real need on a season that will not be as open as it feels today. Call-me-in-the-spring is how plans miss the window.",
+          "rationale": "It turns spring into a crowded trap. The best answer asks whether spring is the budget or the mood, and it will not call before the week they name."
+        },
+        {
+          "trap": "accepts_stall",
+          "text": "Spring it is. I will not calendar it, and I will not check in, so it can stay a feeling until you reach out. Enjoy the winter and we will see if it still matters when the weather turns. No week, no note, no plan.",
+          "rationale": "It agrees to a fog. The best answer asks for a specific week and also allows them to say they do not want the note."
+        },
+        {
+          "trap": "generic",
+          "text": "Spring is a natural reset for a lot of people. We can reconnect then and see where your head is at. Seasons are good boundaries. I will circle back when it feels timely.",
+          "rationale": "It promises a vague circle-back. The best answer separates money from mood and puts one week on the calendar or drops it."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "insurance"
+      ],
+      "difficulty": 2,
+      "objection": "Renewal is six months away. Let's not touch it.",
+      "hidden_concern": "Mid-term feels like paying twice or rocking a policy that is not hurting them today.",
+      "best_response": "Six months of a policy you already paid for is a fair thing to leave alone. Are you happy with it until renewal, or are you enduring it until the date feels official? If you are happy, we should not touch it, and I will say that. If you are enduring it, renewal is not magic. It is just the date on the letter. I can diary the renewal and price it then. If today is fine, staying is the recommendation.",
+      "elim_beats": [
+        "Six months of a policy you already paid for is a fair thing to leave alone.",
+        "Are you happy with it until renewal, or are you enduring it until the date feels official?",
+        "If you are happy, we should not touch it, and I will say that. If you are enduring it, renewal is not magic. It is just the date on the letter.",
+        "I can diary the renewal and price it then. If today is fine, staying is the recommendation."
+      ],
+      "follow_up_question": "What about the current policy are you putting up with until that letter?",
+      "coach_tip": "Be willing to say stay. Diary the renewal instead of mining a mid-term switch.",
+      "best_rationale": "It respects the paid months, locates happiness versus endurance, illuminates that a letter is not magic, and recommends staying when today is fine.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "Six months is a long time to leave a weak policy in place, and renewal is when your current company has the least reason to help. People who wait for the letter renew out of habit and stay stuck. I would compare it now, while a switch can still save the months you have left. Official dates are for them, not for you.",
+          "rationale": "It attacks the decision to wait. The best answer says staying is the recommendation when today is fine, and it diaries the renewal."
+        },
+        {
+          "trap": "discounts",
+          "text": "I can make a mid-term credit that beats waiting six months, so the calendar is not the reason you keep something you are only enduring. Let me price the switch as if renewal were tomorrow. You should not have to wait for their paperwork to get a fair number.",
+          "rationale": "It bribes a mid-term move. The best answer asks what they are putting up with and will still recommend staying."
+        },
+        {
+          "trap": "generic",
+          "text": "Renewals are a natural checkpoint, and six months will come quickly. We can look then and see how the market moved. No reason to stir it up if you are content. I will send a reminder so it does not sneak past you.",
+          "rationale": "It is mild and still assumes a reminder they did not shape. The best answer asks whether they are happy or merely enduring it."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "home"
+      ],
+      "difficulty": 2,
+      "objection": "We're in the middle of another project.",
+      "hidden_concern": "The house is already disrupted, and a second crew feels like chaos they will be blamed for.",
+      "best_response": "One project at a time is a sane rule. Is the other project in the way physically, or is it that the house cannot take one more decision? If they collide, we wait. If the issue is decision fatigue, we can pick a start that begins only after the other crew is gone. What week is that crew actually done? I will not put anyone in the house before then unless you ask.",
+      "elim_beats": [
+        "One project at a time is a sane rule.",
+        "Is the other project in the way physically, or is it that the house cannot take one more decision?",
+        "If they collide, we wait. If the issue is decision fatigue, we can pick a start that begins only after the other crew is gone.",
+        "What week is that crew actually done? I will not put anyone in the house before then unless you ask."
+      ],
+      "follow_up_question": "What would a second project wreck about the one you are already in?",
+      "coach_tip": "Ask what a second project would wreck. Schedule after the other crew, not over them.",
+      "best_rationale": "It honors one-at-a-time, locates physical clash versus fatigue, illuminates a start after the other crew, and waits for their week.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "Projects that wait for a perfectly empty house never start, because the next disruption shows up. We can work around the other crew and be out before they notice. I would slot it now while I still have the gap. A busy house is normal, not a reason to stall.",
+          "rationale": "It invites a collision they did not ask for. The best answer will not put anyone in the house before the other crew is done unless they ask."
+        },
+        {
+          "trap": "ignores",
+          "text": "The other project is a different trade, so there is no real conflict if we use a different entrance and a different day. I can start this week. You will barely know we are there. Two projects only feel like a lot until the schedule is written.",
+          "rationale": "It dismisses the disruption. The best answer asks what a second project would wreck."
+        },
+        {
+          "trap": "accepts_stall",
+          "text": "Say no more, we will wait until the house is quiet and you feel like thinking about it. I will not hold a date. Call me when the other crew is a memory. There is no plan to make while they are still there.",
+          "rationale": "It vanishes. The best answer asks which week that crew is done and holds the start until then."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "auto"
+      ],
+      "difficulty": 2,
+      "objection": "I just started a new job. I want to wait.",
+      "hidden_concern": "A new paycheck is not proven yet, and a car payment would make the job feel fragile.",
+      "best_response": "A new job is a shaky time to add a payment. I agree. Are you waiting for the first few paychecks, or waiting until the job feels real? If the income is not proven, a payment is a bad idea and I should say so. If the job is real and the wait is nerves, we can look at a number you could cover even in a thin month. How many paychecks would make this feel allowed? If the answer is 'a lot,' wait.",
+      "elim_beats": [
+        "A new job is a shaky time to add a payment. I agree.",
+        "Are you waiting for the first few paychecks, or waiting until the job feels real?",
+        "If the income is not proven, a payment is a bad idea and I should say so. If the job is real and the wait is nerves, we can look at a number you could cover even in a thin month.",
+        "How many paychecks would make this feel allowed? If the answer is 'a lot,' wait."
+      ],
+      "follow_up_question": "What bill would a car payment bump if the job wobbled?",
+      "coach_tip": "If the income is unproven, say a payment is a bad idea. Ask how many paychecks would make it allowed.",
+      "best_rationale": "It agrees the timing is shaky, locates paychecks versus nerves, illuminates an unproven income, and allows a long wait.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "A new job is when you need a reliable car most, and waiting until you feel settled is how the old car fails on a commute you cannot miss. Lenders like the new income. I would lock the payment while the approval is easy. Nerves are not a budget.",
+          "rationale": "It uses the new job as a reason to buy. The best answer says a payment is a bad idea if the income is not proven."
+        },
+        {
+          "trap": "overpromises",
+          "text": "We can set a payment you could skip if the job wobbles, so waiting is unnecessary. The lender is flexible in the first months, and I would not let a new paycheck scare you off a car you need for the job. You will be fine once the first deposit hits.",
+          "rationale": "It promises skip-a-pay flexibility. The best answer asks what bill a payment would bump and says to wait if they need a lot of paychecks."
+        },
+        {
+          "trap": "guilt_shame",
+          "text": "People talk themselves out of a car the moment life changes, and then they commute in something that embarrasses the job they just earned. You got the job. A payment that matches it is part of taking the job seriously. I would not drive the old story to the new office.",
+          "rationale": "It shames the wait. The best answer treats a new job as a shaky time and asks how many paychecks would make a payment feel allowed."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "general"
+      ],
+      "difficulty": 2,
+      "objection": "This quarter is too chaotic to decide anything.",
+      "hidden_concern": "They are at capacity, and a decision feels like a tax on a week that is already failing.",
+      "best_response": "A chaotic quarter is a bad week to force a decision. I believe you. Is the chaos the calendar, or is this decision one you do not want even in a quiet week? If it is the calendar, we can put a date on the first calm week and protect it. If you would not want it in a quiet week either, the quarter is not the reason. Which is it? I can book the calm week, or I can close the file.",
+      "elim_beats": [
+        "A chaotic quarter is a bad week to force a decision. I believe you.",
+        "Is the chaos the calendar, or is this decision one you do not want even in a quiet week?",
+        "If it is the calendar, we can put a date on the first calm week and protect it. If you would not want it in a quiet week either, the quarter is not the reason.",
+        "Which is it? I can book the calm week, or I can close the file."
+      ],
+      "follow_up_question": "What would a calm week need to look like before this felt fair to decide?",
+      "coach_tip": "Ask whether they would want it in a quiet week. Close the file if the answer is no.",
+      "best_rationale": "It believes the chaos, locates calendar versus lack of want, illuminates a false reason, and offers a date or a closed file.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "Chaotic quarters are when decisions rot, and the next quarter will invent its own chaos. People who wait for a clear week wait all year. I would make the small decision now so it stops taking rent in your head. Calm is not coming. A ten-minute yes is the relief.",
+          "rationale": "It denies the chaos. The best answer offers the first calm week or a closed file, and it asks whether they would want it even when it is quiet."
+        },
+        {
+          "trap": "guilt_shame",
+          "text": "Calling every quarter chaotic is how important things stay undone, and the people around you pay for the delay. A decision this small should not need a sabbatical. I would be wary of a calendar that never has room for your own plans. Pick a day.",
+          "rationale": "It shames a full quarter. The best answer asks what a calm week would need to look like and allows closing the file."
+        },
+        {
+          "trap": "accepts_stall",
+          "text": "Then we will not decide anything. Ping me next quarter if the chaos lifts, and I will assume nothing until I hear from you. No date, no note, no follow-up. You have enough.",
+          "rationale": "It is compassionate and it leaves only fog. The best answer asks them to book the calm week or close the file on purpose."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "travel"
+      ],
+      "difficulty": 2,
+      "objection": "Not until we know the wedding date.",
+      "hidden_concern": "Another family's calendar outranks the trip, and planning before it feels disrespectful or wasteful.",
+      "best_response": "A wedding date should outrank a trip. I will not fight that. Is the trip the wedding trip, or a separate one you are afraid will collide? If it is the wedding trip, we wait for the date and then build around it. If it is a separate trip, we can sketch options that move, and drop them if the wedding lands on top. Do you want a note for the week the date is announced, or should the trip wait until the wedding is over?",
+      "elim_beats": [
+        "A wedding date should outrank a trip. I will not fight that.",
+        "Is the trip the wedding trip, or a separate one you are afraid will collide?",
+        "If it is the wedding trip, we wait for the date and then build around it. If it is a separate trip, we can sketch options that move, and drop them if the wedding lands on top.",
+        "Do you want a note for the week the date is announced, or should the trip wait until the wedding is over?"
+      ],
+      "follow_up_question": "If the wedding landed on your favorite week, what would you cancel first?",
+      "coach_tip": "Ask whether this is the wedding trip or a separate one. Make the wedding the priority out loud.",
+      "best_rationale": "It yields to the wedding, locates which trip this is, illuminates movable plans versus a wait, and lets them choose the note.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "Wedding dates slip, and trips that wait for a save-the-date get booked in a panic at the worst fare. I would put a refundable plan together now so the wedding can move without taking your year with it. Waiting for someone else's stationer is how your own calendar disappears.",
+          "rationale": "It competes with the wedding. The best answer lets the wedding outrank the trip and asks whether they want a note or a full wait."
+        },
+        {
+          "trap": "ignores",
+          "text": "We can plan the trip in parallel and adjust the weekend if the wedding lands on it. Couples do this all the time. Let me hold two date ranges so you are covered either way. The wedding does not have to freeze the year.",
+          "rationale": "It plans over the wedding. The best answer asks what they would cancel first if the wedding took their favorite week."
+        },
+        {
+          "trap": "accepts_stall",
+          "text": "Whenever the date is announced, send it over and we will start from zero. I will not keep a file open or a reminder. Weddings are the priority, full stop, and the trip can be a problem for another year.",
+          "rationale": "It stops. The best answer still distinguishes a wedding trip from a separate one and offers a note the week the date exists."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "network"
+      ],
+      "difficulty": 2,
+      "objection": "Maybe after the new year, when I have bandwidth.",
+      "hidden_concern": "They are protecting a season that is already full, and 'bandwidth' may mean they do not want the commitment.",
+      "best_response": "Bandwidth after the new year is a hope, not a fact. I will not spend it for you. What would actually be lighter in January, the hours, or your willingness? If January is truly lighter, a short conversation then is enough, and it can still end in no. If willingness is the issue, a new calendar will not create it. Want a twenty-minute slot in January that you can cancel, or is the honest read that this stays off the list?",
+      "elim_beats": [
+        "Bandwidth after the new year is a hope, not a fact. I will not spend it for you.",
+        "What would actually be lighter in January, the hours, or your willingness?",
+        "If January is truly lighter, a short conversation then is enough, and it can still end in no. If willingness is the issue, a new calendar will not create it.",
+        "Want a twenty-minute slot in January that you can cancel, or is the honest read that this stays off the list?"
+      ],
+      "follow_up_question": "What is on the January calendar that you already know will still be there?",
+      "coach_tip": "Do not spend January for them. Ask what they already know will still be there. No earnings promise.",
+      "best_rationale": "It refuses to spend future bandwidth, locates hours versus willingness, illuminates a calendar that cannot create want, and offers a cancelable slot or a no.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "January bandwidth is the story everyone tells in December, and the people who start before they feel ready are the ones with a simple rhythm when the year gets loud again. I would claim a small start now. Waiting to feel spacious is how the year fills without you.",
+          "rationale": "It pressures a start and flatters early movers. The best answer asks whether January is actually lighter and offers a cancelable slot or a no."
+        },
+        {
+          "trap": "overpromises",
+          "text": "January is when this feels easy, and you will be glad you lined it up now so the bandwidth has somewhere to go. The first months are light, and people are surprised by how quickly it fits around a normal job. I can save the spot. You will have the hours.",
+          "rationale": "It promises ease and a result. The best answer says a new calendar will not create willingness, and it leaves income out."
+        },
+        {
+          "trap": "accepts_stall",
+          "text": "New year, new bandwidth, we will see. I will not book anything, and I will not check in. If January feels open, you know where to find me. Until then I will assume the answer is not yet.",
+          "rationale": "It leaves the hope untested. The best answer asks what they already know will still be on the January calendar."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "realestate"
+      ],
+      "difficulty": 2,
+      "objection": "We want to sell our place first.",
+      "hidden_concern": "They are afraid of two payments or of owning nothing in the gap, and the order feels like safety.",
+      "best_response": "Selling first is a real way to sleep. A lot of people need that order. Is the fear two payments, or a gap where you do not have a place? If it is two payments, selling first can be the right order. If it is the gap, we can talk about what a short overlap would cost and whether you even want one. We can plan the sale first and look only after it is real. Or we can price the overlap and let you reject it.",
+      "elim_beats": [
+        "Selling first is a real way to sleep. A lot of people need that order.",
+        "Is the fear two payments, or a gap where you do not have a place?",
+        "If it is two payments, selling first can be the right order. If it is the gap, we can talk about what a short overlap would cost and whether you even want one.",
+        "We can plan the sale first and look only after it is real. Or we can price the overlap and let you reject it."
+      ],
+      "follow_up_question": "What would a month with two places actually do to the household?",
+      "coach_tip": "Ask about two payments versus a gap with nowhere to go. Do not drag them into a house before the sale if that is the fear.",
+      "best_rationale": "It respects the order, locates double payments versus homelessness, illuminates a priced overlap they can reject, and lets the sale stay first.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "Sellers who wait to look end up in a temporary rental they hate, because the right house sold while their listing was pending. I would shop now so you are ready to write the week yours goes under contract. Selling first without a next house is how moves get ugly.",
+          "rationale": "It scares them out of the order they need. The best answer lets the sale stay first or prices an overlap they can reject."
+        },
+        {
+          "trap": "ignores",
+          "text": "You can buy before you sell and we will sort the old place after. The market favors people who are ready to write, and a contingent sale is a weaker offer. Let me show you houses this week. The order you wanted is the slow one.",
+          "rationale": "It flips the order. The best answer asks what a month with two places would do to the household."
+        },
+        {
+          "trap": "overpromises",
+          "text": "I can guarantee the sale lines up so you never have two payments and never have a gap. We do this constantly. You should look now, because the timing will work out once we are in control of both sides. You will not be stuck.",
+          "rationale": "It guarantees a timing outcome. The best answer prices the overlap and lets them reject it, or keeps the sale first."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "general"
+      ],
+      "difficulty": 3,
+      "objection": "Every time is a bad time. That is just our life.",
+      "hidden_concern": "They are describing a life with no spare margin, and a pep talk would feel insulting.",
+      "best_response": "If every time is a bad time, I should believe you instead of looking for a loophole. Is that true about this decision, or true about the whole season of your life? If the season has no margin, the honest answer may be not now, and not on a countdown. A smaller version only helps if it would reduce a problem, not add a task. Do you want me to leave it, or is there a version so small it would give a margin back?",
+      "elim_beats": [
+        "If every time is a bad time, I should believe you instead of looking for a loophole.",
+        "Is that true about this decision, or true about the whole season of your life?",
+        "If the season has no margin, the honest answer may be not now, and not on a countdown. A smaller version only helps if it would reduce a problem, not add a task.",
+        "Do you want me to leave it, or is there a version so small it would give a margin back?"
+      ],
+      "follow_up_question": "What would have to leave the week before this could enter it?",
+      "coach_tip": "Believe them. Ask what would have to leave the week. Do not hunt for a hidden free hour.",
+      "best_rationale": "It believes the life, locates this decision versus the season, illuminates a smaller version only if it returns margin, and allows leaving it.",
+      "wrong": [
+        {
+          "trap": "guilt_shame",
+          "text": "A life where every time is a bad time is a life that needs a decision, not another delay. People say this when they are tired of choosing, and the tiredness is the cost of not choosing. I would pick the smallest start so your week gets a spine. Waiting for margin is how the year stays shapeless.",
+          "rationale": "It shames a season with no margin. The best answer believes them and asks what would have to leave the week."
+        },
+        {
+          "trap": "pressure",
+          "text": "There will not be a good time, so the people who move pick a bad Tuesday and do it small. I can make this the smallest version and we can start this week. Waiting for life to clear is the most expensive plan you have. Bad timing is the only timing.",
+          "rationale": "It forces a bad Tuesday. The best answer allows leaving it, and only offers a smaller version if it would give margin back."
+        },
+        {
+          "trap": "generic",
+          "text": "Life stays busy, and people still find a way when it matters. We can look for a window, or we can wait until things feel lighter. You will know when the time is right. I do not want to add to the pile.",
+          "rationale": "It is soft and it still waits for a feeling. The best answer asks whether this decision is the problem or the whole season is."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "insurance"
+      ],
+      "difficulty": 3,
+      "objection": "I'll deal with it when something actually happens.",
+      "hidden_concern": "They experience insurance as imaginary until a bill arrives, and planning feels like paying for a story.",
+      "best_response": "Dealing with it in the moment is how a lot of people have gotten by. What is the something you picture, and who handles it if you are the one it happens to? If the plan is to handle a bill in cash when it arrives, that is a real plan, and it may be enough. It stops being enough only for the bill you already know you could not pay. Name that bill. If you cannot name one, you may not need this, and I should say so.",
+      "elim_beats": [
+        "Dealing with it in the moment is how a lot of people have gotten by.",
+        "What is the something you picture, and who handles it if you are the one it happens to?",
+        "If the plan is to handle a bill in cash when it arrives, that is a real plan, and it may be enough. It stops being enough only for the bill you already know you could not pay.",
+        "Name that bill. If you cannot name one, you may not need this, and I should say so."
+      ],
+      "follow_up_question": "What bill, if it arrived this year, could you not pay from the account?",
+      "coach_tip": "Ask for the bill they could not pay. If they cannot name one, say they may not need it.",
+      "best_rationale": "It respects getting by, locates the event and who handles it, illuminates cash versus a bill they cannot pay, and allows not buying.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "When something actually happens, the time to arrange coverage is already gone, and the bill is the lesson. People who wait for the event pay the event. I would put the smallest policy in place this week so the story stays boring. Later is not available on the day you need it.",
+          "rationale": "It scares them with the event. The best answer asks them to name a bill they could not pay, and says they may not need the policy if they cannot name one."
+        },
+        {
+          "trap": "guilt_shame",
+          "text": "Waiting for a crisis is a choice the people who depend on you did not make. You might be fine. They are the ones who deal with the paperwork if you are not. I would not leave them that job. A policy is the adult version of later.",
+          "rationale": "It shames the delay. The best answer treats cash-in-the-moment as a real plan that is enough until they can name an unpayable bill."
+        },
+        {
+          "trap": "overpromises",
+          "text": "If you wait and something happens, we will still be able to sort it out quickly, so do not feel cornered. I can usually get coverage in place faster than people think, even after the fact. You are not as exposed as the brochures say. We can talk when life forces it.",
+          "rationale": "It suggests coverage after the event. The best answer will not pretend later is the same, and it still allows not buying when no bill can be named."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "home"
+      ],
+      "difficulty": 3,
+      "objection": "We're about to list the house, so any work is wasted.",
+      "hidden_concern": "They think a buyer will not pay them back, and a project now feels like decorating a house they are leaving.",
+      "best_response": "Work a buyer will not notice can be wasted. I would not argue with that. Is the list soon enough that you would not enjoy the repair, or are you hoping the repair raises the sale? If you will not live with it, do only what a buyer or an inspector will require, and skip the rest. If you are hoping it raises the price, I should not promise that. I can tell you what I would skip on a listing and what I would not. You can ignore both.",
+      "elim_beats": [
+        "Work a buyer will not notice can be wasted. I would not argue with that.",
+        "Is the list soon enough that you would not enjoy the repair, or are you hoping the repair raises the sale?",
+        "If you will not live with it, do only what a buyer or an inspector will require, and skip the rest. If you are hoping it raises the price, I should not promise that.",
+        "I can tell you what I would skip on a listing and what I would not. You can ignore both."
+      ],
+      "follow_up_question": "What would an inspector write up that you already know about?",
+      "coach_tip": "Do not promise a sale-price lift. Separate what they would enjoy from what an inspector will require.",
+      "best_rationale": "It agrees some work is wasted, locates enjoyment versus a higher sale, refuses a price promise, and offers a skip list they can ignore.",
+      "wrong": [
+        {
+          "trap": "overpromises",
+          "text": "The right repair pays for itself at the closing table, so this is not wasted money, it is staging with a hammer. Buyers pay more for a house that does not show the flaw you are ignoring. I would do it before the photos. You will see it in the offer.",
+          "rationale": "It promises a sale-price return. The best answer says it will not promise that, and it separates a repair they would enjoy from one an inspector will require."
+        },
+        {
+          "trap": "pressure",
+          "text": "Listings slip, and a known flaw becomes the credit you give away in a panic the week of inspections. I would fix it while you still control the number. Waiting until a buyer demands it is the expensive timing. Photos are the deadline, whether you feel it or not.",
+          "rationale": "It creates a photo deadline. The best answer offers a skip list and lets them ignore it."
+        },
+        {
+          "trap": "argues",
+          "text": "Sellers who skip obvious work leave money on the table and then blame the market. You are about to show the house to strangers who will price the flaw for you. I would not call a repair wasted when it is the thing they will negotiate. Do the work.",
+          "rationale": "It argues with the listing. The best answer asks what an inspector would write up that they already know about."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "auto"
+      ],
+      "difficulty": 3,
+      "objection": "I don't make big decisions in the winter.",
+      "hidden_concern": "Winter is their personal freeze, and a pitch that calls the rule silly will lose them.",
+      "best_response": "A season where you do not make big decisions is a rule you have used for a reason. Is winter the problem, or is this decision big in a way the season just makes easier to postpone? If the rule is real, we wait for your season and I will not pathologize it. If the decision would feel big in June too, winter is not the cause. When does your year open for a decision like this? I can wait until that month and not call it avoidance.",
+      "elim_beats": [
+        "A season where you do not make big decisions is a rule you have used for a reason.",
+        "Is winter the problem, or is this decision big in a way the season just makes easier to postpone?",
+        "If the rule is real, we wait for your season and I will not pathologize it. If the decision would feel big in June too, winter is not the cause.",
+        "When does your year open for a decision like this? I can wait until that month and not call it avoidance."
+      ],
+      "follow_up_question": "What decision have you been glad you waited on until the weather changed?",
+      "coach_tip": "Do not call the season avoidance. Ask when their year actually opens.",
+      "best_rationale": "It respects the personal freeze, locates season versus the size of the decision, illuminates a June problem, and waits for their month.",
+      "wrong": [
+        {
+          "trap": "argues",
+          "text": "Winter is not a decision strategy, it is a mood, and moods are how cars get bought in a panic in March. You can make a clear decision in any month if the numbers are clear. I would not give the weather a vote. People who freeze the calendar pay for it in selection.",
+          "rationale": "It mocks the rule. The best answer asks what decision they have been glad they waited on, and it will not call the season avoidance."
+        },
+        {
+          "trap": "pressure",
+          "text": "Winter is when the deals are quieter and the selection is the one people miss by waiting for spring. Your rule is going to cost you the car. I would make an exception for a number this clean. A personal freeze is a luxury the inventory will not honor.",
+          "rationale": "It pressures an exception. The best answer asks when their year opens and agrees to wait until that month."
+        },
+        {
+          "trap": "generic",
+          "text": "Everyone has a season that feels wrong for big choices. We can look in the spring if that is your rhythm, and the car world will still be here. I would not force a winter decision on someone who hates them. Just do not let spring become summer.",
+          "rationale": "It agrees and then slides the date. The best answer asks them to name the month their year opens."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "travel"
+      ],
+      "difficulty": 3,
+      "objection": "We don't plan trips. They just happen.",
+      "hidden_concern": "Planning feels like the opposite of the kind of travelers they believe they are.",
+      "best_response": "Some of the best trips are the ones nobody over-planned. I will not turn you into a different kind of traveler. When a trip has 'just happened' and gone well, what was already true before you left? Spontaneous can mean flexible, or it can mean scrambled. The only piece worth deciding early is the one that has burned you when it was left to the week of. If nothing has burned you, you do not need me, and that is a fine outcome. If one piece has, we can plan only that piece.",
+      "elim_beats": [
+        "Some of the best trips are the ones nobody over-planned. I will not turn you into a different kind of traveler.",
+        "When a trip has 'just happened' and gone well, what was already true before you left?",
+        "Spontaneous can mean flexible, or it can mean scrambled. The only piece worth deciding early is the one that has burned you when it was left to the week of.",
+        "If nothing has burned you, you do not need me, and that is a fine outcome. If one piece has, we can plan only that piece."
+      ],
+      "follow_up_question": "What fell apart on a trip you booked at the last minute?",
+      "coach_tip": "Do not convert them into planners. Ask what fell apart, and plan only that piece.",
+      "best_rationale": "It respects spontaneous travel, locates what was already true, illuminates flexible versus scrambled, and allows not needing a planner.",
+      "wrong": [
+        {
+          "trap": "argues",
+          "text": "Trips that just happen are how people overpay and then tell the fun version of the story. A little planning is what makes the spontaneous part possible. I would not romanticize scrambling. The travelers who look carefree decided the bones early. Let me do the bones.",
+          "rationale": "It argues with their identity. The best answer says it will not turn them into a different kind of traveler, and it lets them not need a planner."
+        },
+        {
+          "trap": "pressure",
+          "text": "The trips that just happen are gone by the time you feel like going, because someone who planned took the fare. I would put a flexible hold on the next window so spontaneity has somewhere to land. Last-minute is a luxury that keeps getting more expensive. Decide the window now.",
+          "rationale": "It pressures a hold. The best answer asks what fell apart last time and plans only that piece, or nothing."
+        },
+        {
+          "trap": "generic",
+          "text": "Spontaneous trips can be wonderful. Whenever one is bubbling up, send me a note and I will see what is possible. I like travelers who do not over-schedule. We can keep it loose.",
+          "rationale": "It flatters and waits. The best answer asks what was already true before a good last-minute trip, and what fell apart on a bad one."
+        }
+      ]
+    }
+  ]
+}

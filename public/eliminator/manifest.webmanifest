@@ -1,0 +1,14 @@
+{
+  "name": "Objection Eliminator",
+  "short_name": "Eliminator",
+  "description": "The objection gym for relationship sellers. Five minutes a day, honest answers, more yeses.",
+  "start_url": "/eliminator",
+  "scope": "/eliminator",
+  "display": "standalone",
+  "background_color": "#f3efe6",
+  "theme_color": "#8a3d2a",
+  "icons": [
+    { "src": "/eliminator/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/eliminator/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

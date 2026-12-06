@@ -1,0 +1,720 @@
+{
+  "family": {
+    "what_the_buyer_needs": "A buyer who does not see themselves in the product needs their picture taken seriously, and a different answer if the picture is right.",
+    "elim_playbook": {
+      "empathize": "Agree they might be right. Do not recruit them into an identity.",
+      "locate": "Ask what picture comes to mind, then what they actually want from the time, the money, or the life.",
+      "illuminate": "The ship, the street, or the crowd may be the wrong picture. The better question is what they want. If this is not it, show what is.",
+      "move_forward": "Ask for the want, and be willing to show something else."
+    },
+    "coach_tip": "You might be right is a complete sentence. Ask about their favorite trip, house, or purchase before you defend the category.",
+    "avoid": [
+      "Arguing them into an identity",
+      "A brochure full of people who do not look like them, offered as proof",
+      "Making the misfit feel behind"
+    ]
+  },
+  "objections": [
+    {
+      "industries": [
+        "general"
+      ],
+      "difficulty": 1,
+      "objection": "This is not for someone like me.",
+      "hidden_concern": "They cannot see themselves in it, and a pitch that insists will feel like a costume.",
+      "best_response": "You might be right. It is not for everyone. What does someone like you need instead? If I cannot say that plainly, I am selling a costume. You should not wear it. Want to tell me the instead?",
+      "elim_beats": [
+        "You might be right. It is not for everyone.",
+        "What does someone like you need instead?",
+        "If I cannot say that plainly, I am selling a costume. You should not wear it.",
+        "Want to tell me the instead?"
+      ],
+      "follow_up_question": "Who do you picture this is for?",
+      "coach_tip": "Ask who they picture it is for, then what they need instead. Be willing to agree it is not for them.",
+      "best_rationale": "It allows the misfit, locates the alternative need, illuminates a costume, and asks for the instead.",
+      "wrong": [
+        {
+          "trap": "argues",
+          "text": "It is for people exactly like you, and the feeling of not belonging is the story that keeps you out. Let me show you the typical buyer. You match. Matching is the point. Try it and the identity catches up. You are closer than you think.",
+          "rationale": "It argues them into the identity. The best answer asks who they picture it is for and what they need instead."
+        },
+        {
+          "trap": "guilt_shame",
+          "text": "People who say it is not for them are often scared of looking new. New is allowed. I would not let a self-image block a useful thing. Hear the fit. The refusal is a costume of its own.",
+          "rationale": "It shames the self-image. The best answer says they might be right and asks for the instead."
+        },
+        {
+          "trap": "generic",
+          "text": "A lot of people feel that way at first and then love it. Give it a chance. Chances are how fit happens. We can start small. Small is friendly. You will see yourself in it soon.",
+          "rationale": "It promises they will see themselves in it. The best answer is willing to agree it is not for them."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "insurance"
+      ],
+      "difficulty": 1,
+      "objection": "We are not insurance people.",
+      "hidden_concern": "The category feels like a personality they do not have, so the policy feels like a costume.",
+      "best_response": "You do not have to become insurance people. What do you mean by that, the paperwork, the worry, or the kind of person who likes talking about it? We can deal with one of those without a new personality. If the only version requires the personality, skip it. Which of the three is the costume?",
+      "elim_beats": [
+        "You do not have to become insurance people.",
+        "What do you mean by that, the paperwork, the worry, or the kind of person who likes talking about it?",
+        "We can deal with one of those without a new personality. If the only version requires the personality, skip it.",
+        "Which of the three is the costume?"
+      ],
+      "follow_up_question": "What would a plan look like that still felt like you?",
+      "coach_tip": "Do not recruit them into the category. Ask whether it is paperwork, worry, or the personality. Offer to skip.",
+      "best_rationale": "It drops the identity, locates the meaning, illuminates a personality requirement as a reason to skip, and asks which costume.",
+      "wrong": [
+        {
+          "trap": "argues",
+          "text": "Everyone is an insurance person the year something happens, so the identity is a luxury. Become one for an hour. The hour is the application. You will feel responsible, which is the identity you actually want. Apply. Responsibility looks good on you.",
+          "rationale": "It assigns an identity. The best answer asks what a plan would look like that still felt like them, and lets them skip."
+        },
+        {
+          "trap": "pressure",
+          "text": "The category feeling can wait and the coverage cannot. Sign as you are. You do not have to like the club. The club is irrelevant. The card is the point. Get the card this week.",
+          "rationale": "It signs them into the club. The best answer says if the only version requires the personality, skip it."
+        },
+        {
+          "trap": "generic",
+          "text": "You might like it more than you think. Let me show a friendly plan. Friendly plans convert non-insurance people all the time. You will be surprised. Surprise is the close.",
+          "rationale": "It predicts a conversion. The best answer asks whether they mean paperwork, worry, or the kind of person."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "home"
+      ],
+      "difficulty": 1,
+      "objection": "We are not the kind of people who hire a contractor.",
+      "hidden_concern": "Hiring feels like a class or a helplessness they do not claim.",
+      "best_response": "You might be the kind of people who should not hire one. That is allowed. What would hiring say about you that you do not want said? If the job needs a skill you want to keep, do it yourselves. If it needs a skill you do not want, hiring is a tool, not a personality. Which skill is it?",
+      "elim_beats": [
+        "You might be the kind of people who should not hire one. That is allowed.",
+        "What would hiring say about you that you do not want said?",
+        "If the job needs a skill you want to keep, do it yourselves. If it needs a skill you do not want, hiring is a tool, not a personality.",
+        "Which skill is it?"
+      ],
+      "follow_up_question": "What job have you hired out and then felt strange about?",
+      "coach_tip": "Allow DIY. Ask what hiring would say about them. Separate a tool from a personality.",
+      "best_rationale": "It allows not hiring, locates the identity threat, illuminates skill versus personality, and asks which skill.",
+      "wrong": [
+        {
+          "trap": "argues",
+          "text": "People who hire contractors are just people who value their time, which you should. Do not make it a class thing. Class is a distraction. You are exactly the client. Sign the estimate. Valuing time is the identity upgrade.",
+          "rationale": "It upgrades their identity. The best answer asks what job they hired out and then felt strange about, and allows DIY."
+        },
+        {
+          "trap": "guilt_shame",
+          "text": "Doing it yourselves to prove a point is how weekends disappear. You are allowed to get help. Help is not helplessness. I would not let pride keep the wall open. Book the crew. Pride is the objection.",
+          "rationale": "It calls it pride. The best answer asks what hiring would say about them that they do not want said."
+        },
+        {
+          "trap": "pressure",
+          "text": "The season will not wait for an identity debate. Hire for this one job and stay whoever you are. The deposit is not a personality. Pay it. We start Thursday. Thursday is the practical answer.",
+          "rationale": "It hires them before the skill is named. The best answer says if the job needs a skill they want to keep, they should do it themselves."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "auto"
+      ],
+      "difficulty": 1,
+      "objection": "I am not a car person.",
+      "hidden_concern": "The desk assumes enthusiasm they do not have, and enthusiasm feels like being sold.",
+      "best_response": "You do not have to be a car person to need a way to get around. What do you want the car to do, and what do you want to ignore? We can shop the job it does and skip the hobby. If I drift into the hobby, stop me. What should we ignore?",
+      "elim_beats": [
+        "You do not have to be a car person to need a way to get around.",
+        "What do you want the car to do, and what do you want to ignore?",
+        "We can shop the job it does and skip the hobby. If I drift into the hobby, stop me.",
+        "What should we ignore?"
+      ],
+      "follow_up_question": "What car talk makes you want to leave?",
+      "coach_tip": "Shop the job. Ask what car talk makes them leave. Invite them to stop the hobby.",
+      "best_rationale": "It separates need from identity, locates the job versus the ignore list, illuminates hobby-talk as a stop, and asks for the ignore list.",
+      "wrong": [
+        {
+          "trap": "argues",
+          "text": "You might be more of a car person than you admit, and this one will wake that up. Let me show the features enthusiasts notice. You will notice them too. Noticing is the conversion. Sit in it and feel the click. The click is belonging.",
+          "rationale": "It tries to convert them. The best answer asks what car talk makes them want to leave and shops the job instead."
+        },
+        {
+          "trap": "pressure",
+          "text": "Car people and non-car people buy the same payment, so let us do the payment and skip the feelings. Feelings are a detour. The pencil is the fit. Sign it. You can ignore cars and still drive this one home today.",
+          "rationale": "It rushes the pencil. The best answer asks what they want the car to do and what they want to ignore."
+        },
+        {
+          "trap": "generic",
+          "text": "Plenty of buyers are not car people. I will be low-key. Low-key is my style. You will be comfortable. Comfort means we find something fun anyway. Want to see the fun one?",
+          "rationale": "It still reaches for fun. The best answer invites them to stop any drift into the hobby."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "network"
+      ],
+      "difficulty": 1,
+      "objection": "That business is not my identity.",
+      "hidden_concern": "They can see the costume, the posts, and the version of themselves they do not want to be.",
+      "best_response": "Then you should not wear it. Identity is a fair line. What part would not be you, the selling, the posts, or the way people talk about it? There is no income story that makes a wrong identity worth it. If there is no way to do this as yourself, you should not do it. Is there a way that is still you, or should we stop?",
+      "elim_beats": [
+        "Then you should not wear it. Identity is a fair line.",
+        "What part would not be you, the selling, the posts, or the way people talk about it?",
+        "There is no income story that makes a wrong identity worth it. If there is no way to do this as yourself, you should not do it.",
+        "Is there a way that is still you, or should we stop?"
+      ],
+      "follow_up_question": "Whose version of this do you least want to become?",
+      "coach_tip": "No income story. Ask whose version they least want to become. Be willing to stop.",
+      "best_rationale": "It honors the line, locates selling versus posts versus reputation, illuminates income as irrelevant, and offers a stop.",
+      "wrong": [
+        {
+          "trap": "argues",
+          "text": "The identity is an outsider's cartoon, and once you are in you will redefine it. Redefining is leadership. You are exactly the person who could make it look different. Join and be the counterexample. The income makes the cartoon irrelevant.",
+          "rationale": "It asks them to become the counterexample and mentions income. The best answer asks whose version they least want to become and will stop."
+        },
+        {
+          "trap": "pressure",
+          "text": "Identity can flex for a season, and the launch is a short costume. Wear it briefly. Brief is not a new self. Enroll for the season. You can take it off later. Later is the promise. Start the season.",
+          "rationale": "It asks them to wear it. The best answer says if there is no way to do it as themselves, they should not."
+        },
+        {
+          "trap": "guilt_shame",
+          "text": "Refusing a tool because of how it looks is vanity. You are more than a vibe. I would not let a vibe keep you stuck. Hear the practical version. Practical people join quietly. Join quietly.",
+          "rationale": "It calls the line vanity. The best answer treats identity as a fair line."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "realestate"
+      ],
+      "difficulty": 1,
+      "objection": "We are not ready to be homeowners.",
+      "hidden_concern": "Homeowner is an identity with money, maintenance, and a permanence they do not claim yet.",
+      "best_response": "Not being ready is a real status, not a stall. What would ready include that you do not have, the money, the time, or the desire to stay put? If one of those is missing, you should not buy to try on the identity. Renting can be the fit. Which one is missing?",
+      "elim_beats": [
+        "Not being ready is a real status, not a stall.",
+        "What would ready include that you do not have, the money, the time, or the desire to stay put?",
+        "If one of those is missing, you should not buy to try on the identity. Renting can be the fit.",
+        "Which one is missing?"
+      ],
+      "follow_up_question": "What would ready look like in a year?",
+      "coach_tip": "Allow renting. Ask what ready would look like in a year. Do not sell the identity.",
+      "best_rationale": "It treats not-ready as real, locates money versus time versus staying, illuminates buying as a costume, and allows renting.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "Nobody feels ready, and the market trains the feeling out of you. Buy and become a homeowner by doing it. Doing it is the readiness. Write the offer. The offer is the identity. You will grow into the mailbox.",
+          "rationale": "It tells them to become it by buying. The best answer asks what ready would look like in a year and allows renting."
+        },
+        {
+          "trap": "guilt_shame",
+          "text": "Saying you are not homeowner material is a story you inherited. You are as ready as anyone I sit with. I would not let the story win. Look at houses. Looking is how adults claim the role. Claim it.",
+          "rationale": "It shames the story. The best answer asks whether money, time, or the desire to stay is missing."
+        },
+        {
+          "trap": "argues",
+          "text": "You are more ready than renters who never ask, and asking is the sign. The sign means we tour. Touring commits you to the identity in a healthy way. Let us tour three. Three is a soft start that becomes a purchase.",
+          "rationale": "It turns the question into a tour. The best answer says if one piece is missing, they should not buy to try on the identity."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "travel"
+      ],
+      "difficulty": 1,
+      "objection": "We do resorts, not tours.",
+      "hidden_concern": "A tour is a different traveler than the one they believe they are.",
+      "best_response": "You might be resort people. That is a fine answer. What does a tour threaten, the schedule, the group, or the feeling of being managed? If that threat is the trip, I should book the resort. A tour that argues with your kind of trip is the wrong trip. Should I book the resort?",
+      "elim_beats": [
+        "You might be resort people. That is a fine answer.",
+        "What does a tour threaten, the schedule, the group, or the feeling of being managed?",
+        "If that threat is the trip, I should book the resort. A tour that argues with your kind of trip is the wrong trip.",
+        "Should I book the resort?"
+      ],
+      "follow_up_question": "What was the best resort day you have had?",
+      "coach_tip": "Offer to book the resort. Ask about the best resort day. Do not convert them into tour people.",
+      "best_rationale": "It accepts the identity, locates the threat, illuminates a converting tour as the wrong trip, and offers the resort.",
+      "wrong": [
+        {
+          "trap": "argues",
+          "text": "Tours are what resort people love once they try a good one, and you are guessing from a stereotype. Let me put a small tour inside the resort. Small is a gateway. You will reclassify yourselves. Book the hybrid. Hybrid is how identities update.",
+          "rationale": "It tries to reclassify them. The best answer asks about the best resort day and offers to book the resort."
+        },
+        {
+          "trap": "pressure",
+          "text": "The tour dates are the scarce ones, and the resort will still be there. Take the tour this season. Season is the experiment. You can go back to resorts after. After is guaranteed. Reserve the tour.",
+          "rationale": "It reserves the tour. The best answer asks whether a tour threatens the schedule, the group, or being managed."
+        },
+        {
+          "trap": "generic",
+          "text": "We can mix both. Mixing pleases everyone. Tell me you are open and I will design a surprise. Surprises are my favorite. You might discover a new side of yourselves.",
+          "rationale": "It designs a surprise conversion. The best answer says a tour that argues with their kind of trip is the wrong trip."
+        }
+      ]
+    },
+    {
+      "seed": true,
+      "industries": [
+        "travel"
+      ],
+      "difficulty": 2,
+      "objection": "Cruises are for retirees. We are not cruise people.",
+      "hidden_concern": "The picture of a cruise does not include them, and being talked into the picture feels like a costume.",
+      "best_response": "Fair, and you might be right. Cruising is not for everyone. What picture comes to mind when you think of a cruise? A lot depends on the ship and the route, so the better question is what you want from your time off: adventure, food, rest, or nightlife. Tell me that, and if a cruise is not the answer, I will show you what is.",
+      "elim_beats": [
+        "Fair, and you might be right. Cruising is not for everyone.",
+        "What picture comes to mind when you think of a cruise?",
+        "A lot depends on the ship and the route, so the better question is what you want from your time off: adventure, food, rest, or nightlife.",
+        "Tell me that, and if a cruise is not the answer, I will show you what is."
+      ],
+      "follow_up_question": "What was your favorite trip, and why?",
+      "coach_tip": "You might be right. Ask for the picture, then for what they want from time off. Be ready to show something else.",
+      "best_rationale": "It allows that they are right, locates the picture, illuminates ship and route versus the real want, and offers a non-cruise answer.",
+      "wrong": [
+        {
+          "trap": "argues",
+          "text": "Cruises are not for retirees anymore, and that picture is ten years out of date. You would love a ship. Let me show you the party deck and the younger crowd. The crowd is the correction. Book it and retire the stereotype. You are cruise people. You just have not been.",
+          "rationale": "It argues them into the identity. The best answer asks what picture comes to mind and what they want from time off, and will show something else if a cruise is not the answer."
+        },
+        {
+          "trap": "pressure",
+          "text": "The sailing that would change your mind leaves soon, and waiting keeps the old picture in charge. Hold a cabin. A hold is how non-cruise people become cruise people. Do it this week. The week is the experiment. You can tell the story after.",
+          "rationale": "It holds a cabin to change their identity. The best answer asks about their favorite trip and will show a non-cruise if that fits."
+        },
+        {
+          "trap": "generic",
+          "text": "There is a cruise for everyone. Everyone is the line I trust. Tell me you are open-minded and I will pick the ship. Open-minded is the only requirement. You will fit. Fitting is what I do.",
+          "rationale": "It says there is a cruise for everyone. The best answer says cruising is not for everyone and offers to show what is."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "general"
+      ],
+      "difficulty": 2,
+      "objection": "People like me do not buy this.",
+      "hidden_concern": "The customer in their head is a different age, class, or kind of life.",
+      "best_response": "If people like you do not buy it, forcing a sale is a bad idea. Who do you think does buy it? Tell me how you are different from that person. If the difference matters, you should not buy it. If it does not, I will say why, and you can disagree. Who is the buyer in your head?",
+      "elim_beats": [
+        "If people like you do not buy it, forcing a sale is a bad idea.",
+        "Who do you think does buy it?",
+        "Tell me how you are different from that person. If the difference matters, you should not buy it. If it does not, I will say why, and you can disagree.",
+        "Who is the buyer in your head?"
+      ],
+      "follow_up_question": "What would you lose by being seen with it?",
+      "coach_tip": "Ask who buys it and what they would lose by being seen with it. Agree if the difference matters.",
+      "best_rationale": "It refuses a forced fit, locates their picture of the buyer, illuminates a difference that might matter, and allows disagreement.",
+      "wrong": [
+        {
+          "trap": "argues",
+          "text": "People like you buy it every week, and the idea that you do not is the myth. Let me show testimonials from your demographic. The demographic is the proof. You belong in the set. Buy it and update the myth. I see you in the photos.",
+          "rationale": "It uses lookalikes as proof. The best answer asks what they would lose by being seen with it, and agrees if the difference matters."
+        },
+        {
+          "trap": "guilt_shame",
+          "text": "Deciding from a stereotype about your own group is smaller than you are. You can be the exception. Exceptions are how groups change. I would not let the group pick your purchase. Be the exception. It suits you.",
+          "rationale": "It asks them to be the exception. The best answer asks who the buyer in their head is."
+        },
+        {
+          "trap": "pressure",
+          "text": "The offer is for a limited set of buyers and you qualify, so take the qualification before we debate identity. Qualification is the fit. Sign. We can talk about image after you own it. After is when image relaxes.",
+          "rationale": "It uses qualification as urgency. The best answer says if the difference matters, they should not buy it."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "insurance"
+      ],
+      "difficulty": 2,
+      "objection": "I am too young for that policy.",
+      "hidden_concern": "The product looks like it belongs to an older life, and buying it feels like borrowing that life.",
+      "best_response": "You might be too young for it. Age is a real input. What would this policy protect that you actually have today? If the answer is an older person's life, you should not buy it yet. If it is something you have now, we can look, and you can still say the fit is off. What do you have today that you could not replace?",
+      "elim_beats": [
+        "You might be too young for it. Age is a real input.",
+        "What would this policy protect that you actually have today?",
+        "If the answer is an older person's life, you should not buy it yet. If it is something you have now, we can look, and you can still say the fit is off.",
+        "What do you have today that you could not replace?"
+      ],
+      "follow_up_question": "Who in your life made this look like an older person's product?",
+      "coach_tip": "Ask what they have today that they could not replace. If it is an older life, say do not buy it yet.",
+      "best_rationale": "It allows age as a real input, locates present assets, illuminates a borrowed life, and keeps the no available.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "Young is the best time and the price only gets worse, so buy the older product now while you are young enough to be cheap. Cheap is the strategy. The identity catches up. Apply this week. The week locks the age discount. Do not age out of the bargain.",
+          "rationale": "It uses age as urgency. The best answer asks who made it look like an older person's product and says not to buy an older life."
+        },
+        {
+          "trap": "argues",
+          "text": "Nobody is too young to be responsible, and calling it an older product is how young people stay exposed. You are the right age. The right age is any age with a pulse. Take the grown-up policy. Grown-up looks like you.",
+          "rationale": "It assigns adulthood. The best answer asks what they have today that they could not replace."
+        },
+        {
+          "trap": "generic",
+          "text": "We have a youthful version. Youthful branding fixes the feeling. Let me show the friendlier brochure. The brochure is the fit. You will see your age in it. Then we apply.",
+          "rationale": "It swaps the brochure. The best answer says if it protects an older person's life, do not buy it yet."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "realestate"
+      ],
+      "difficulty": 2,
+      "objection": "This neighborhood is not for us.",
+      "hidden_concern": "The block signals a life, a class, or a politics they do not want to join.",
+      "best_response": "A neighborhood can be not for you. I will not talk you into a block. What about it does not fit, the people, the price, or how you would spend a Saturday? If that is the life there, we look somewhere else. A house you like on a block you do not is the wrong house. Which of the three is the misfit?",
+      "elim_beats": [
+        "A neighborhood can be not for you. I will not talk you into a block.",
+        "What about it does not fit, the people, the price, or how you would spend a Saturday?",
+        "If that is the life there, we look somewhere else. A house you like on a block you do not is the wrong house.",
+        "Which of the three is the misfit?"
+      ],
+      "follow_up_question": "Where do you already feel like you live, even if you do not yet?",
+      "coach_tip": "Do not sell the block. Ask where they already feel they live. A liked house on a wrong block is the wrong house.",
+      "best_rationale": "It refuses to sell the block, locates people versus price versus Saturday, illuminates a pretty house as insufficient, and asks for the misfit.",
+      "wrong": [
+        {
+          "trap": "argues",
+          "text": "You would fit this block better than you think, and the neighbors are more mixed than the reputation. Reputation is stale. Walk it with me and the feeling will update. Updating is the tour. The house is worth the update. Offer.",
+          "rationale": "It tours them into a feeling. The best answer asks where they already feel they live and will look somewhere else."
+        },
+        {
+          "trap": "pressure",
+          "text": "Blocks like this do not wait for a comfort check, and the house is the scarce part. Offer tonight. You can build a Saturday habit after you own the street. Habit follows the key. Write the offer.",
+          "rationale": "It offers before the misfit is named. The best answer says a house they like on a block they do not is the wrong house."
+        },
+        {
+          "trap": "guilt_shame",
+          "text": "Ruling out a neighborhood from the curb is snobbery or fear, and neither should pick a home. Be braver than the curb. Bravery is the showing. I would not let a vibe veto a good kitchen. See the kitchen.",
+          "rationale": "It shames the veto. The best answer asks whether the misfit is the people, the price, or the Saturday."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "auto"
+      ],
+      "difficulty": 2,
+      "objection": "I am not a luxury buyer.",
+      "hidden_concern": "The car signals money they do not want to perform, even if the payment could work.",
+      "best_response": "Not wanting to look like a luxury buyer is a real preference. Is it the payment, or being seen in it? If it is being seen, a lower payment does not fix it. We should look at a car you would park without a story. Payment, or being seen?",
+      "elim_beats": [
+        "Not wanting to look like a luxury buyer is a real preference.",
+        "Is it the payment, or being seen in it?",
+        "If it is being seen, a lower payment does not fix it. We should look at a car you would park without a story.",
+        "Payment, or being seen?"
+      ],
+      "follow_up_question": "Who would notice, and what would they assume?",
+      "coach_tip": "Do not discount a signal problem. Ask who would notice. Look at a car they can park without a story.",
+      "best_rationale": "It honors the signal, locates payment versus being seen, illuminates a discount as the wrong fix, and changes the car.",
+      "wrong": [
+        {
+          "trap": "discounts",
+          "text": "I can bring the payment down until it stops feeling like luxury. The number is the identity. Sign the quieter payment on the same car. Nobody knows what you paid. Paid is private. Take the car at the humble number.",
+          "rationale": "It discounts the signal. The best answer says a lower payment does not fix being seen, and asks who would notice."
+        },
+        {
+          "trap": "argues",
+          "text": "You are a luxury buyer and you are talking yourself out of taste. Taste is allowed. Sit in it until the label feels like yours. The label will. People upgrade their self-image in this seat every day. Buy the image.",
+          "rationale": "It sells the image. The best answer looks for a car they would park without a story."
+        },
+        {
+          "trap": "pressure",
+          "text": "The car is here and the payment works, so the story you tell about luxury can wait. Drive it home. Home is where the label fades. Sign before someone else performs the identity you are refusing. Refusing is the stall.",
+          "rationale": "It sends them home in it. The best answer asks whether the issue is the payment or being seen."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "network"
+      ],
+      "difficulty": 2,
+      "objection": "That company is for a different kind of person.",
+      "hidden_concern": "The people already in it are the product, and they do not want that peer group.",
+      "best_response": "The people in it matter. If they are not your people, say so. What kind of person do you think it is for? I will not tell you the culture is different until you have seen it. If it is the culture you named, you should not join. There is no income that repairs a wrong room. Do you want to see one real gathering, or stop here?",
+      "elim_beats": [
+        "The people in it matter. If they are not your people, say so.",
+        "What kind of person do you think it is for?",
+        "I will not tell you the culture is different until you have seen it. If it is the culture you named, you should not join. There is no income that repairs a wrong room.",
+        "Do you want to see one real gathering, or stop here?"
+      ],
+      "follow_up_question": "What would you see in the room that would make you leave?",
+      "coach_tip": "No income repair. Offer one real gathering or a stop. Ask what they would see that would make them leave.",
+      "best_rationale": "It centers the people, locates their picture, illuminates a premature culture claim, and offers a look or a stop.",
+      "wrong": [
+        {
+          "trap": "argues",
+          "text": "The people are more like you than the internet shows, and you would raise the room. Raising it is why you belong. Join and be the different kind of person inside it. The income is just the scoreboard. You are the culture shift.",
+          "rationale": "It puts them in the room and mentions income. The best answer asks what they would see that would make them leave, and will not claim the culture is different unseen."
+        },
+        {
+          "trap": "pressure",
+          "text": "The group you want is built by people who join before they feel identical. Join this month. The month is the cohort. You can leave if the room is wrong. Leaving later is harder, so decide by joining. That is the test.",
+          "rationale": "It makes joining the test. The best answer offers one gathering or stopping here."
+        },
+        {
+          "trap": "generic",
+          "text": "Every company has all kinds of people. All kinds means you fit. Let me introduce you to a few. A few calls will fix the picture. You will feel at home. Home is the goal.",
+          "rationale": "It promises they will feel at home. The best answer says if it is the culture they named, they should not join."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "home"
+      ],
+      "difficulty": 2,
+      "objection": "We are not remodel people.",
+      "hidden_concern": "A remodel signals a kind of domestic ambition they do not claim.",
+      "best_response": "You might not be remodel people. Some jobs are still just repairs. What would make this a remodel instead of a fix? If you want a fix, I should price a fix. A remodel you do not want is a costume for the house. Do you want the fix, or should we leave it?",
+      "elim_beats": [
+        "You might not be remodel people. Some jobs are still just repairs.",
+        "What would make this a remodel instead of a fix?",
+        "If you want a fix, I should price a fix. A remodel you do not want is a costume for the house.",
+        "Do you want the fix, or should we leave it?"
+      ],
+      "follow_up_question": "Whose house are you afraid of copying?",
+      "coach_tip": "Price a fix if they want a fix. Ask whose house they are afraid of copying. Do not upsell the identity.",
+      "best_rationale": "It separates fix from remodel, locates the line, illuminates an unwanted remodel as a costume, and offers to leave it.",
+      "wrong": [
+        {
+          "trap": "argues",
+          "text": "Everyone becomes a remodel person once they see the good version of their own kitchen. Let me show the good version. The version recruits you. You will want it. Wanting it is the identity arriving. Let us design that kitchen.",
+          "rationale": "It recruits them. The best answer asks whose house they are afraid of copying and will price a fix or leave it."
+        },
+        {
+          "trap": "pressure",
+          "text": "The repair you are describing is a remodel whether you claim the label or not, and the crew can start if we name it honestly. Sign the larger scope. The scope is just vocabulary. Vocabulary should not slow the dust. Start.",
+          "rationale": "It renames a fix into a larger scope. The best answer asks what would make it a remodel instead of a fix."
+        },
+        {
+          "trap": "generic",
+          "text": "We can do a light refresh. Light is still you. You will like a little change. A little change is not a personality. Want the mood board? The board is gentle.",
+          "rationale": "It still sells a change of identity. The best answer offers the fix or leaving it."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "travel"
+      ],
+      "difficulty": 2,
+      "objection": "All-inclusive is for people who do not travel well.",
+      "hidden_concern": "The product signals inexperience, and they do not want that signal.",
+      "best_response": "You might be right about who it is for. I will not defend the category. What would feel like traveling well on this trip? If an inclusive stay cannot do that, we should build the trip another way. Saving money is not a reason to feel badly traveled. What does traveling well mean to you?",
+      "elim_beats": [
+        "You might be right about who it is for. I will not defend the category.",
+        "What would feel like traveling well on this trip?",
+        "If an inclusive stay cannot do that, we should build the trip another way. Saving money is not a reason to feel badly traveled.",
+        "What does traveling well mean to you?"
+      ],
+      "follow_up_question": "What trip made you feel like you had done it right?",
+      "coach_tip": "Do not defend the category. Ask what traveling well means. Build another way if inclusive cannot do it.",
+      "best_rationale": "It declines the defense, locates their standard, illuminates a discount as an insult, and asks for the meaning.",
+      "wrong": [
+        {
+          "trap": "argues",
+          "text": "All-inclusive is what good travelers choose when they want a week off from logistics, so the signal is wrong. You are a good traveler. Book the resort. The resort is sophistication. Sophistication is not a scavenger hunt. You will feel skilled for choosing ease.",
+          "rationale": "It redefines them as sophisticated for buying it. The best answer asks what trip made them feel they had done it right, and will build another way."
+        },
+        {
+          "trap": "discounts",
+          "text": "The value is so high that the image problem is expensive to keep. Take the package. The package is the smart-traveler move once you see the math. Math beats snobbery. Book the rate. You can travel well next time.",
+          "rationale": "It uses the discount against their standard. The best answer says saving money is not a reason to feel badly traveled."
+        },
+        {
+          "trap": "pressure",
+          "text": "The inclusive week that would change your standard is almost full. Hold it. A hold lets you try on a kind of travel you have been above. Being above it is the habit to break. Break it with a deposit.",
+          "rationale": "It asks them to break the standard. The best answer asks what traveling well means and will not defend the category."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "general"
+      ],
+      "difficulty": 3,
+      "objection": "Do not tell me I would fit in.",
+      "hidden_concern": "Fit is their conclusion, and a seller who grants it has already talked past them.",
+      "best_response": "I will not tell you that you would fit in. What would fitting in require that you do not want to do? If the offer needs that, you do not fit, and I should say so. A welcome is not a fit. What would it require?",
+      "elim_beats": [
+        "I will not tell you that you would fit in.",
+        "What would fitting in require that you do not want to do?",
+        "If the offer needs that, you do not fit, and I should say so. A welcome is not a fit.",
+        "What would it require?"
+      ],
+      "follow_up_question": "When did someone tell you that you would fit and you did not?",
+      "coach_tip": "Do not grant fit. Ask what it would require that they do not want to do. A welcome is not a fit.",
+      "best_rationale": "It obeys the instruction, locates the unwanted requirement, illuminates welcome as a substitute, and asks for the requirement.",
+      "wrong": [
+        {
+          "trap": "argues",
+          "text": "You would fit in, and I am going to say it because it is true. Truth is not pressure. Look at the overlap. The overlap is you. Stay and feel it. Feeling it is the evidence. I know fit when I see it.",
+          "rationale": "It tells them they would fit. The best answer asks when someone told them they would fit and they did not."
+        },
+        {
+          "trap": "generic",
+          "text": "I hear you, and I still think you would be comfortable. Comfortable is my careful way of saying fit. Let us proceed as if the welcome is enough. Enough is a soft fit. Shall we?",
+          "rationale": "It renames fit as comfortable. The best answer says a welcome is not a fit and asks what it would require."
+        },
+        {
+          "trap": "pressure",
+          "text": "Fit is something you discover after you start, so start and prove me right. I will not keep saying it. I will let the first week say it. The first week needs a signature. Sign. Discovery is the product.",
+          "rationale": "It starts to prove fit. The best answer will not tell them they fit."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "travel"
+      ],
+      "difficulty": 3,
+      "objection": "Show me someone who looks like us, or do not show me.",
+      "hidden_concern": "Stock diversity is not the same as a real trip taken by people like them.",
+      "best_response": "If I cannot show you someone who actually looks like you, I should not show a brochure. What would count as looking like you? A staged photo is not that. If I only have the staged one, we look at a different kind of trip, or we stop. What should the real example include?",
+      "elim_beats": [
+        "If I cannot show you someone who actually looks like you, I should not show a brochure.",
+        "What would count as looking like you?",
+        "A staged photo is not that. If I only have the staged one, we look at a different kind of trip, or we stop.",
+        "What should the real example include?"
+      ],
+      "follow_up_question": "Where have you traveled and felt the room was not for you?",
+      "coach_tip": "Do not use a staged photo. Ask where they have felt the room was not for them. Offer a different trip or a stop.",
+      "best_rationale": "It refuses the brochure test, locates their standard, illuminates a staged photo, and offers a different trip or a stop.",
+      "wrong": [
+        {
+          "trap": "generic",
+          "text": "Our brochures show all kinds of families, so you are in there. In there is the proof. Let me flip to the diverse page. The page is the someone. You will see yourselves. Then we book the ship. The ship matches the page.",
+          "rationale": "It uses the diverse page. The best answer says a staged photo does not count and asks where they have felt the room was not for them."
+        },
+        {
+          "trap": "argues",
+          "text": "You do not need a lookalike to have a good trip, and requiring one is a harder test than the vacation deserves. Deserve the trip. The trip is for anyone who pays. Pay and the room becomes yours. Ownership is the likeness.",
+          "rationale": "It argues with the test. The best answer asks what a real example should include, and will stop."
+        },
+        {
+          "trap": "pressure",
+          "text": "The cabin that fits your dates will not wait for a case study. Book it and I will find a lookalike story after. After is a gift. The cabin is the decision. Hold it. Stories can follow the deposit.",
+          "rationale": "It books before the example. The best answer will not show a brochure if it cannot show a real someone."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "network"
+      ],
+      "difficulty": 3,
+      "objection": "I will not become the person this is for.",
+      "hidden_concern": "They believe the business requires a personality change, and they are refusing the change.",
+      "best_response": "Then do not become that person. I will not coach you into it. What would you have to become? If the business requires that change, it is not for you. I will not offer income, status, or a softer script to pay for the change. Does it require that, in your eyes?",
+      "elim_beats": [
+        "Then do not become that person. I will not coach you into it.",
+        "What would you have to become?",
+        "If the business requires that change, it is not for you. I will not offer income, status, or a softer script to pay for the change.",
+        "Does it require that, in your eyes?"
+      ],
+      "follow_up_question": "What habit would you have to fake?",
+      "coach_tip": "No income, status, or softer script. Ask what habit they would have to fake. If the business requires the change, say it is not for them.",
+      "best_rationale": "It refuses the coaching, locates the required self, illuminates payment for a personality, and lets their eyes decide.",
+      "wrong": [
+        {
+          "trap": "argues",
+          "text": "You would not have to become anyone. You would become a better version of you, which is the person this is for. Better is not a costume. Join and keep your voice. The income arrives in your voice. Your voice is enough. Enroll as yourself.",
+          "rationale": "It still defines who they become and mentions income. The best answer asks what habit they would have to fake and will not coach them into it."
+        },
+        {
+          "trap": "pressure",
+          "text": "Becoming is the point of a start, and refusing to change is how people stay put. Start anyway. The person you fear is a month of practice. Practice is temporary. Enroll. You can quit if you hate who you are practicing.",
+          "rationale": "It asks them to start the change. The best answer says if it requires that change, it is not for them."
+        },
+        {
+          "trap": "guilt_shame",
+          "text": "The person this is for is just someone who tries, and refusing that is a harsh thing to say about yourself. Be kinder. Kinder means a small start. I would not let a self-attack make the decision. Try. Trying is identity enough.",
+          "rationale": "It reframes the refusal as self-attack. The best answer asks whether, in their eyes, it requires becoming that person."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "realestate"
+      ],
+      "difficulty": 3,
+      "objection": "The photos are not my life.",
+      "hidden_concern": "The listing sells a life, and they can see that the life is not theirs.",
+      "best_response": "If the photos are not your life, we should not use them as the reason to see it. What life are the photos selling? We can look at the floor plan without the life, and if the house only works inside that life, it is the wrong house. What life do you see in them?",
+      "elim_beats": [
+        "If the photos are not your life, we should not use them as the reason to see it.",
+        "What life are the photos selling?",
+        "We can look at the floor plan without the life, and if the house only works inside that life, it is the wrong house.",
+        "What life do you see in them?"
+      ],
+      "follow_up_question": "What would have to be true on a Tuesday for this house to be yours?",
+      "coach_tip": "Separate the floor plan from the staged life. Ask about a Tuesday. If the house only works inside the photos, say it is wrong.",
+      "best_rationale": "It sidelines the photos, locates the sold life, illuminates a house that only works as a set, and asks them to name the life.",
+      "wrong": [
+        {
+          "trap": "argues",
+          "text": "The photos are aspirational and your life would rise to them. That is what a good listing does. Let the aspiration pull you to the showing. The showing is where you try on the life. Try it on. You may want the Tuesday in the picture.",
+          "rationale": "It asks them to rise to the photos. The best answer asks what would have to be true on a Tuesday and will call it the wrong house if it only works as a set."
+        },
+        {
+          "trap": "pressure",
+          "text": "Photos get you in the door and the door is competitive, so tour it before we critique the styling. Styling is not the house. The house may be gone Thursday. Tour Thursday. You can decide the life later.",
+          "rationale": "It tours on the photos' urgency. The best answer will not use the photos as the reason to see it."
+        },
+        {
+          "trap": "generic",
+          "text": "Staging is just staging. Look past it. Everyone does. You will imagine your own furniture. Imagination is the skill. Want the tour? The tour fixes the photos.",
+          "rationale": "It asks them to imagine past it. The best answer asks what life the photos are selling."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "insurance"
+      ],
+      "difficulty": 3,
+      "objection": "If it only works for a personality I do not have, I am out.",
+      "hidden_concern": "They are setting a test the product must pass without changing who they are.",
+      "best_response": "Then you are out if it needs that personality. I accept the test. What personality would it require? If the plan needs you to enjoy paperwork, arguing claims, or talking about coverage at dinner, it is the wrong plan. We look for one that does not, or we stop. What personality is the one you do not have?",
+      "elim_beats": [
+        "Then you are out if it needs that personality. I accept the test.",
+        "What personality would it require?",
+        "If the plan needs you to enjoy paperwork, arguing claims, or talking about coverage at dinner, it is the wrong plan. We look for one that does not, or we stop.",
+        "What personality is the one you do not have?"
+      ],
+      "follow_up_question": "What part of you would the plan need you to fake?",
+      "coach_tip": "Accept the test. Ask what they would have to fake. Stop if the plan needs a personality they do not have.",
+      "best_rationale": "It accepts the out, locates the required personality, illuminates paperwork and dinner-talk as disqualifying, and offers another plan or a stop.",
+      "wrong": [
+        {
+          "trap": "argues",
+          "text": "It works for every personality, including yours, so the test is stricter than the product. Relax the test. The plan is paperwork-light and I will do the talking. You can stay yourself. Apply as yourself. Yourself is covered.",
+          "rationale": "It relaxes their test. The best answer asks what part of them the plan would need them to fake, and stops if it needs that."
+        },
+        {
+          "trap": "pressure",
+          "text": "Personality is a story and coverage is a fact, so buy the fact. The fact does not care who you are. Apply before the rate moves. The rate is the practical fit. Practical beats personality. Sign.",
+          "rationale": "It uses the rate to skip the test. The best answer accepts that they are out if it needs the personality."
+        },
+        {
+          "trap": "guilt_shame",
+          "text": "Saying you do not have the personality of a responsible adult is harsher than I would be. You have it. Let the plan assume the best of you. The best is the fit. Do not talk yourself out. Enroll.",
+          "rationale": "It assigns a responsible personality. The best answer asks what personality it would require and will stop."
+        }
+      ]
+    }
+  ]
+}

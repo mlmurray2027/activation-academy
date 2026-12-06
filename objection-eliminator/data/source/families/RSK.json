@@ -1,0 +1,720 @@
+{
+  "family": {
+    "what_the_buyer_needs": "A buyer who fears a wrong commitment needs the failure named before the signature, and a way to walk if the test fails.",
+    "elim_playbook": {
+      "empathize": "Call the question a good one to ask before, not after. Do not soothe the fear away.",
+      "locate": "Ask what wrong would look like: too hard, missing something, or not worth the price.",
+      "illuminate": "A named failure can be tested. An unnamed one can only be hoped past.",
+      "move_forward": "Offer a short trial with two or three checks they choose, and let a failed check end it."
+    },
+    "coach_tip": "Name the failure before you talk about getting out. If the contract does not cover it, say do not sign.",
+    "avoid": [
+      "Promising they will not be wrong",
+      "Treating a trial as a soft close",
+      "False urgency about the offer expiring"
+    ]
+  },
+  "objections": [
+    {
+      "seed": true,
+      "industries": [
+        "general"
+      ],
+      "difficulty": 2,
+      "objection": "What happens if we sign on and it turns out to be the wrong tool for us?",
+      "hidden_concern": "They are weighing the pain of a wrong yes more than the benefit of a right one.",
+      "best_response": "Good question to ask before, not after. What would wrong look like for you, too hard for the team, missing something, or not worth the price? If we can name it now, we can test for it. Let us set up a trial with two or three must-pass checks you choose. If it fails them, you walk away knowing, not guessing. Want to list those checks together?",
+      "elim_beats": [
+        "Good question to ask before, not after.",
+        "What would wrong look like for you, too hard for the team, missing something, or not worth the price?",
+        "If we can name it now, we can test for it.",
+        "Let us set up a trial with two or three must-pass checks you choose. If it fails them, you walk away knowing, not guessing. Want to list those checks together?"
+      ],
+      "follow_up_question": "What would the tool absolutely have to do in the first month for you to keep it?",
+      "coach_tip": "Ask what wrong looks like before you describe the exit. Let a failed check end the trial.",
+      "best_rationale": "It blesses the question, locates the shape of wrong, illuminates a test, and offers checks they can fail and walk from.",
+      "wrong": [
+        {
+          "trap": "overpromises",
+          "text": "It will not be the wrong tool, because we only put people in what fits, and the first month is where we prove it. You can relax about the exit. Sign and we will tune it until it is right. I do not leave clients in a mismatch. Consider the risk handled by the onboarding.",
+          "rationale": "It promises the tool will not be wrong. The best answer asks what wrong looks like and lets them walk if the checks fail."
+        },
+        {
+          "trap": "pressure",
+          "text": "Waiting to be sure is how the quarter slips, and a decision made with support is safer than a decision delayed. Sign this week and we will watch the first month together. The exit exists if you truly hate it. Do not let a hypothetical wrong tool block a real one. Start.",
+          "rationale": "It uses the calendar to push the signature. The best answer sets checks first and treats a failed check as a walk-away."
+        },
+        {
+          "trap": "accepts_stall",
+          "text": "You are right to be careful, so let us not sign anything. Think about what wrong would mean and email me when you know. There is no trial until you are comfortable. Comfort is the prerequisite. I will wait as long as you need. No checks until then.",
+          "rationale": "It waits for comfort instead of naming the failure. The best answer lists the checks now so the trial can fail cleanly."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "general"
+      ],
+      "difficulty": 1,
+      "objection": "What if I change my mind?",
+      "hidden_concern": "Changing their mind later feels like a penalty they cannot see yet.",
+      "best_response": "Changing your mind should not be a surprise penalty. What would make you change it, the result, the fit, or the cost? The [cancellation terms] are the whole answer. If they are harsh, you should not start. Want to read that line before we talk about anything else?",
+      "elim_beats": [
+        "Changing your mind should not be a surprise penalty.",
+        "What would make you change it, the result, the fit, or the cost?",
+        "The [cancellation terms] are the whole answer. If they are harsh, you should not start.",
+        "Want to read that line before we talk about anything else?"
+      ],
+      "follow_up_question": "What would have to be true for you to wish you had not started?",
+      "coach_tip": "Read the cancellation line first. Use the real terms. If they are harsh, say do not start.",
+      "best_rationale": "It treats a change of mind as legitimate, locates the cause, illuminates the actual terms, and lets harsh terms kill the start.",
+      "wrong": [
+        {
+          "trap": "overpromises",
+          "text": "You can change your mind any time, no friction, and I will make it painless personally. Do not read the fine print as the real policy. The real policy is that I take care of people. Start. If you hate it, tell me and it is over.",
+          "rationale": "It replaces the written terms with a personal promise. The best answer reads the [cancellation terms] and says not to start if they are harsh."
+        },
+        {
+          "trap": "pressure",
+          "text": "People who change their mind are usually the ones who never started, so start and decide from the inside. The terms are standard. Standard is fair. Sign and keep the option in your pocket. The option is not the decision. The start is.",
+          "rationale": "It signs before the line is read. The best answer wants that line before anything else."
+        },
+        {
+          "trap": "generic",
+          "text": "There is a cancellation window. Most people do not use it. You will probably be fine. We can look at the details later if you want. The main thing is whether you like the offer. Do you?",
+          "rationale": "It postpones the terms. The best answer asks what would make them change their mind and reads the line now."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "travel"
+      ],
+      "difficulty": 1,
+      "objection": "What if I hate the trip?",
+      "hidden_concern": "A prepaid trip that they hate is money and time they cannot get back.",
+      "best_response": "Hating a trip you already paid for is a real risk, not a mood. What would make you hate it, the pace, the place, or the people? If we cannot name that and avoid it, you should not pay. A refundable rate only helps if the [cancellation terms] actually match the moment you would know. Want to name the hate before we look at dates?",
+      "elim_beats": [
+        "Hating a trip you already paid for is a real risk, not a mood.",
+        "What would make you hate it, the pace, the place, or the people?",
+        "If we cannot name that and avoid it, you should not pay. A refundable rate only helps if the [cancellation terms] actually match the moment you would know.",
+        "Want to name the hate before we look at dates?"
+      ],
+      "follow_up_question": "At what point on a past trip did you know it was wrong?",
+      "coach_tip": "Name the hate before the dates. Check whether the cancellation moment matches when they would know.",
+      "best_rationale": "It treats hate as a risk, locates pace versus place versus people, illuminates a mismatched refund, and delays the dates.",
+      "wrong": [
+        {
+          "trap": "overpromises",
+          "text": "You will not hate this one. I know your taste and the property is a sure thing. Book the nonrefundable rate and save the money. I would not send you somewhere you would hate. Consider it chosen well. The risk is imagined.",
+          "rationale": "It promises they will not hate it and pushes a nonrefundable rate. The best answer names the hate before dates and checks the cancellation moment."
+        },
+        {
+          "trap": "pressure",
+          "text": "Every trip has a chance of disappointment, and holding out for certainty means you do not go. Book it. You can adjust on the ground. The deposit locks the good room. Do not design the vacation around a fear. Say yes to the dates.",
+          "rationale": "It books before naming what they would hate. The best answer asks when on a past trip they knew it was wrong."
+        },
+        {
+          "trap": "defensive",
+          "text": "If you hate it, that is travel, and no planner can warranty a feeling. Read the reviews yourself. I am not responsible for taste. The rate is the rate. Decide if you want the destination. I will book what you pick and that is the job.",
+          "rationale": "It shrugs off the feeling. The best answer asks whether the hate would be the pace, the place, or the people."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "insurance"
+      ],
+      "difficulty": 1,
+      "objection": "What if the policy is the wrong one?",
+      "hidden_concern": "A wrong policy is discovered on the worst day, which is too late to fix.",
+      "best_response": "A wrong policy is a fair thing to fear, because you find out on a bad day. What would make it wrong, a gap, a price you cannot keep, or a claim it would not pay? We can test those before you bind. If the [policy terms] fail the test, you should not buy it. Which of the three should we test first?",
+      "elim_beats": [
+        "A wrong policy is a fair thing to fear, because you find out on a bad day.",
+        "What would make it wrong, a gap, a price you cannot keep, or a claim it would not pay?",
+        "We can test those before you bind. If the [policy terms] fail the test, you should not buy it.",
+        "Which of the three should we test first?"
+      ],
+      "follow_up_question": "What claim are you most afraid this would not cover?",
+      "coach_tip": "Test the feared claim before they bind. If the terms fail, say do not buy.",
+      "best_rationale": "It names the bad-day discovery, locates the kind of wrong, illuminates a pretest, and refuses a failed policy.",
+      "wrong": [
+        {
+          "trap": "overpromises",
+          "text": "This is the right policy for a person like you, and the claim you are imagining is covered. I have seen it pay. Bind it and stop rehearsing the bad day. The wrong policy is the one you have. This one is the correction. I will stake that.",
+          "rationale": "It calls the policy right before the feared claim is named. The best answer tests the claim they are most afraid would not be covered."
+        },
+        {
+          "trap": "pressure",
+          "text": "The longer you wait to be sure, the longer you are on the old policy that already worries you. Bind this week. We can adjust riders later. Later is allowed. Certainty is not. The application is the move. Sign it.",
+          "rationale": "It binds before the test. The best answer says if the terms fail the test, do not buy."
+        },
+        {
+          "trap": "over_explains",
+          "text": "Let me walk the whole contract, every exclusion, every definition, so you can see it is not wrong. It will take a while and you will feel better at the end. Bring a pen. The completeness is the reassurance. Then we bind. You will have heard all of it.",
+          "rationale": "It buries them in the contract. The best answer asks which of the three to test first."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "home"
+      ],
+      "difficulty": 1,
+      "objection": "What if the remodel is a mistake?",
+      "hidden_concern": "A remodel is permanent, and a mistake stays on the wall.",
+      "best_response": "A remodel you regret is a mistake you live with. That is worth slowing down for. What would make it a mistake, the look, the cost, or a function you lose? We can write that failure down and not start if the plan causes it. A pretty drawing is not a test. Want to write the failure before I show you a design?",
+      "elim_beats": [
+        "A remodel you regret is a mistake you live with. That is worth slowing down for.",
+        "What would make it a mistake, the look, the cost, or a function you lose?",
+        "We can write that failure down and not start if the plan causes it. A pretty drawing is not a test.",
+        "Want to write the failure before I show you a design?"
+      ],
+      "follow_up_question": "What room have you already changed and wished you had not?",
+      "coach_tip": "Write the failure before the design. Ask about a room they already regret.",
+      "best_rationale": "It honors permanence, locates look versus cost versus function, illuminates a drawing as not a test, and writes the failure first.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "Regret is rarer than a house that never gets the room it needs, and the calendar is the real risk. Start the demo. You will adjust finishes as we go. Waiting for a perfect plan is how the year disappears. Sign the scope. We can tweak.",
+          "rationale": "It starts demo before the failure is written. The best answer wants the failure before any design."
+        },
+        {
+          "trap": "overpromises",
+          "text": "You will not regret this. I have an eye and the room will feel inevitable. Trust the design. The mistake would be a cheaper version. Let us lock the good one. I do not do rooms people undo. Consider it the right call.",
+          "rationale": "It promises they will not regret it. The best answer asks what room they already changed and wished they had not."
+        },
+        {
+          "trap": "generic",
+          "text": "Remodels can feel big. We will go carefully and you will have choices along the way. Nothing is final until it is. Let us look at ideas and see what you love. The process is collaborative. You will be fine.",
+          "rationale": "It offers collaboration without a written failure. The best answer says a pretty drawing is not a test."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "auto"
+      ],
+      "difficulty": 1,
+      "objection": "What if the car is the wrong one?",
+      "hidden_concern": "A car payment on the wrong car is a daily reminder.",
+      "best_response": "The wrong car on a payment is a long mistake. Ask now. What would make it wrong, the size, the cost, or how it drives? We can test that before you sign. If the test fails, you should not take it, even if the deal is good. Which of those can we test today, and which needs more time?",
+      "elim_beats": [
+        "The wrong car on a payment is a long mistake. Ask now.",
+        "What would make it wrong, the size, the cost, or how it drives?",
+        "We can test that before you sign. If the test fails, you should not take it, even if the deal is good.",
+        "Which of those can we test today, and which needs more time?"
+      ],
+      "follow_up_question": "What did the last wrong car feel like in the first week?",
+      "coach_tip": "Let a failed test kill a good deal. Ask what the last wrong car felt like in week one.",
+      "best_rationale": "It treats the payment as the length of the mistake, locates the kind of wrong, illuminates a deal that should still die, and separates today's test from a longer one.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "The right car is the one that is here at this payment, and overthinking is how it sells to someone else. Drive it, sign, and the first week will convince you. Doubt is normal at the desk. Push through. The pencil is the decision.",
+          "rationale": "It pushes through the doubt. The best answer lets a failed test beat a good deal."
+        },
+        {
+          "trap": "overpromises",
+          "text": "This is the right car for you. I can tell from how you looked at it. You will not be the person who regrets it. Sign and I will be here if a feeling wobbles. Wobbles pass. The car is the one. I do not miss these.",
+          "rationale": "It decides the car is right. The best answer asks what the last wrong car felt like in the first week."
+        },
+        {
+          "trap": "discounts",
+          "text": "If the fear is being wrong, a lower payment makes the wrong cheaper, so let me cut the price until the risk feels small. You can live with a maybe at this number. Sign the smaller commitment. The discount is the safety. Take it.",
+          "rationale": "It discounts the fear. The best answer tests size, cost, or how it drives, and will not use price as safety."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "network"
+      ],
+      "difficulty": 1,
+      "objection": "What if this business is a mistake?",
+      "hidden_concern": "They are afraid of spending time and relationships on something that does not fit, and of being sold a rescue.",
+      "best_response": "It might be a mistake. That is a fair thing to test before you tell anyone. What would make it a mistake for you, the time, the money you would spend, or having to talk to people? There is no income I can promise, and if the only way it works is a promise, you should not start. A small, cancellable try is the only honest test. Do you want that small try, or do you want to leave it?",
+      "elim_beats": [
+        "It might be a mistake. That is a fair thing to test before you tell anyone.",
+        "What would make it a mistake for you, the time, the money you would spend, or having to talk to people?",
+        "There is no income I can promise, and if the only way it works is a promise, you should not start. A small, cancellable try is the only honest test.",
+        "Do you want that small try, or do you want to leave it?"
+      ],
+      "follow_up_question": "What would you need to see in thirty days to know it was not a mistake?",
+      "coach_tip": "No income claim. Offer a small cancellable try or leaving it. Ask what thirty days would have to show.",
+      "best_rationale": "It allows that it might be a mistake, locates time versus spend versus people, illuminates a forbidden income promise, and offers leaving.",
+      "wrong": [
+        {
+          "trap": "overpromises",
+          "text": "It is not a mistake for someone who works it, and the people who say that are the ones who quit early. You will know it was right once the first results show. I have seen the income side treat doubt kindly. Start. The mistake is not starting. I will coach the fear out.",
+          "rationale": "It implies income and calls not starting the mistake. The best answer says there is no income to promise and offers leaving it."
+        },
+        {
+          "trap": "pressure",
+          "text": "The window for this kind of start does not stay open, and careful people miss it. Join this month on the usual terms. You can quiet the doubt with action. Action is the test. Do not research your way out. Enroll.",
+          "rationale": "It uses a window. The best answer asks what they would need to see in thirty days, with no urgency."
+        },
+        {
+          "trap": "guilt_shame",
+          "text": "Calling it a possible mistake before you have tried is how fear stays in charge of your life. You are more capable than this question. I would not let a hypothetical waste the chance. Hear the plan and join. The doubt is not a decision.",
+          "rationale": "It shames the question. The best answer treats the question as fair and offers a small try or an exit."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "realestate"
+      ],
+      "difficulty": 1,
+      "objection": "What if we buy the wrong house?",
+      "hidden_concern": "A house is hard to undo, and the fear is living in the regret.",
+      "best_response": "The wrong house is a long regret. It is right to ask before you offer. What would make it wrong, the layout, the money, or the life around it? We can name the failure that would make you resell, and if this house has it, you should not offer. What is that failure?",
+      "elim_beats": [
+        "The wrong house is a long regret. It is right to ask before you offer.",
+        "What would make it wrong, the layout, the money, or the life around it?",
+        "We can name the failure that would make you resell, and if this house has it, you should not offer.",
+        "What is that failure?"
+      ],
+      "follow_up_question": "What would you know in the first month that you cannot know at the showing?",
+      "coach_tip": "Name the failure that would make them resell. If the house has it, say do not offer.",
+      "best_rationale": "It honors the length of the regret, locates layout versus money versus life, illuminates a resell-level failure, and asks them to name it.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "The wrong house is the one you lose while you are deciding, and this one will not wait. Offer. You can live into the rightness. Buyers who hesitate write the regret the other way. The inspection is the safety. Write the offer tonight.",
+          "rationale": "It offers before the failure is named. The best answer asks what they would know in the first month that a showing cannot show."
+        },
+        {
+          "trap": "overpromises",
+          "text": "This is not the wrong house. I can feel it and the comps agree. You will not resell. Trust the walk-through. The fear is normal and it passes at the closing table. Offer the number. I do not let people buy regrets.",
+          "rationale": "It decides the house is right. The best answer says if the house has the failure, do not offer."
+        },
+        {
+          "trap": "generic",
+          "text": "We will be careful and look at a few more so you feel sure. Sure is the goal. Take your time in a general way. The right house announces itself. Keep touring. You will know.",
+          "rationale": "It waits for a feeling. The best answer asks them to name the failure that would make them resell."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "travel"
+      ],
+      "difficulty": 2,
+      "objection": "I am afraid of being locked in.",
+      "hidden_concern": "The booking is a lock, and flexibility is the thing they are actually buying.",
+      "best_response": "Being locked in is a real cost, even when the trip is good. What would you need to be free to change, the date, the place, or the whole trip? A cheaper rate that removes that freedom is not cheaper for you. If the [cancellation terms] do not cover the change you named, do not book that rate. Want to pick the rate by the exit, not by the price?",
+      "elim_beats": [
+        "Being locked in is a real cost, even when the trip is good.",
+        "What would you need to be free to change, the date, the place, or the whole trip?",
+        "A cheaper rate that removes that freedom is not cheaper for you. If the [cancellation terms] do not cover the change you named, do not book that rate.",
+        "Want to pick the rate by the exit, not by the price?"
+      ],
+      "follow_up_question": "What changed on a past trip that you could not undo?",
+      "coach_tip": "Pick the rate by the exit. If the terms do not cover the change they named, say do not book it.",
+      "best_rationale": "It treats the lock as a cost, locates the freedom they need, illuminates a false saving, and chooses by the exit.",
+      "wrong": [
+        {
+          "trap": "discounts",
+          "text": "The locked rate is hundreds less, and people rarely change, so the fear is expensive. Book the saver. If something huge happens we will plead with the supplier. Pleading often works. Do not pay a premium for a feeling. Take the deal.",
+          "rationale": "It sells the lock as a saving. The best answer picks the rate by the exit they named."
+        },
+        {
+          "trap": "pressure",
+          "text": "The flexible rate may disappear, so lock the trip now and buy the freedom as an add-on if you still care tomorrow. Tomorrow is a luxury. The dates are the asset. Book. You can sort the feeling after the confirmation.",
+          "rationale": "It books before the exit is chosen. The best answer asks what changed on a past trip that they could not undo."
+        },
+        {
+          "trap": "overpromises",
+          "text": "I can always get you out. The terms are a starting point and I have relationships. Book whichever rate and I will unlock it if you hate the lock. Consider it flexible in practice. Sign the cheaper one. I do not leave people stuck.",
+          "rationale": "It promises an unlock the terms do not give. The best answer says if the terms do not cover the change, do not book that rate."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "insurance"
+      ],
+      "difficulty": 2,
+      "objection": "What if I cannot get out of the policy?",
+      "hidden_concern": "The exit is the product they are shopping for, not a footnote.",
+      "best_response": "The way out matters as much as the way in. What would make you want out, a price jump, a denied claim, or a life change? Here is the actual [cancellation terms] for that case. If the way out is worse than staying, you should not bind. Want to read only that paragraph?",
+      "elim_beats": [
+        "The way out matters as much as the way in.",
+        "What would make you want out, a price jump, a denied claim, or a life change?",
+        "Here is the actual [cancellation terms] for that case. If the way out is worse than staying, you should not bind.",
+        "Want to read only that paragraph?"
+      ],
+      "follow_up_question": "Have you tried to leave a policy before, and what happened?",
+      "coach_tip": "Read only the exit paragraph for the case they named. If leaving is worse than staying, say do not bind.",
+      "best_rationale": "It centers the exit, locates the reason they would leave, illuminates the real terms, and refuses a bad exit.",
+      "wrong": [
+        {
+          "trap": "over_explains",
+          "text": "Let me explain the whole policy life cycle, renewals, riders, and grace periods, so the exit feels small in context. Context is calming. You will see leaving is rarely needed. Then we bind. The full picture is the answer to a narrow fear.",
+          "rationale": "It widens the conversation. The best answer reads only the exit paragraph."
+        },
+        {
+          "trap": "pressure",
+          "text": "You can get out later and the important move is getting in while you still qualify. Bind. Qualification is the perishable part. The exit is standard and we can review it at the first renewal. Do not stall on a paragraph. Sign.",
+          "rationale": "It binds before the paragraph. The best answer asks whether they have tried to leave a policy before."
+        },
+        {
+          "trap": "defensive",
+          "text": "People can always leave. It is the law in the ordinary sense and I would not sell a trap. You are over-reading. The terms are boring and fine. Trust the category. Let us talk about the coverage you actually want.",
+          "rationale": "It says people can always leave. The best answer puts the [cancellation terms] for their case on the table and will not bind if leaving is worse."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "home"
+      ],
+      "difficulty": 2,
+      "objection": "The deposit feels like a trap.",
+      "hidden_concern": "Money that leaves before they can see work is the trap, not the project.",
+      "best_response": "A deposit that you cannot get back is a trap. Call it that if that is what it is. What would you need to see before any money should leave? Pay only against that. If I need a deposit before it exists, you should not hire me. The [payment terms] have to match the order. Want the payment schedule written that way, or do you want to stop?",
+      "elim_beats": [
+        "A deposit that you cannot get back is a trap. Call it that if that is what it is.",
+        "What would you need to see before any money should leave?",
+        "Pay only against that. If I need a deposit before it exists, you should not hire me. The [payment terms] have to match the order.",
+        "Want the payment schedule written that way, or do you want to stop?"
+      ],
+      "follow_up_question": "What did the last deposit buy you that you never saw?",
+      "coach_tip": "Let them stop. Match payment to something they can see. Ask what the last deposit bought that never appeared.",
+      "best_rationale": "It names a trap, locates the proof they need, illuminates a backwards deposit, and allows stopping.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "Deposits are how crews start, and calling it a trap will leave the project unbuilt. A standard deposit is trust in both directions. Sign it. I am not the last contractor. The calendar is real. We can receipt every dollar.",
+          "rationale": "It defends a standard deposit. The best answer lets them stop if money has to leave before the proof exists."
+        },
+        {
+          "trap": "overpromises",
+          "text": "Your deposit is safe with me and fully refundable in spirit even if the page is stiff. I have never kept money I did not earn. Pay it. The trap is a story from other people. I will not be that story. Consider the money held, not spent.",
+          "rationale": "It replaces the written terms with a spirit. The best answer wants the [payment terms] to match the order they named."
+        },
+        {
+          "trap": "defensive",
+          "text": "It is not a trap. It is a reservation of time, and every serious client pays one. You can ask for references. References are the safety. I should not have to rebuild the trade's terms because you are cautious. Pay the deposit.",
+          "rationale": "It argues with the word trap. The best answer asks what the last deposit bought that they never saw."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "auto"
+      ],
+      "difficulty": 2,
+      "objection": "I do not want to be stuck with the payment.",
+      "hidden_concern": "The payment is the commitment they can feel, and the car is secondary.",
+      "best_response": "Being stuck with a payment is the commitment, not the car. What would make the payment stuck, a job change, a repair, or just hating the car? If the [payment terms] do not have a way through that case, you should not sign, even at a lower number. Which case should we read for?",
+      "elim_beats": [
+        "Being stuck with a payment is the commitment, not the car.",
+        "What would make the payment stuck, a job change, a repair, or just hating the car?",
+        "If the [payment terms] do not have a way through that case, you should not sign, even at a lower number.",
+        "Which case should we read for?"
+      ],
+      "follow_up_question": "What payment have you been stuck with before?",
+      "coach_tip": "Read the term for the case they name. A lower number is not a way out. Ask about a payment they already survived.",
+      "best_rationale": "It centers the payment, locates the stuck case, illuminates a discount as a false exit, and reads that case.",
+      "wrong": [
+        {
+          "trap": "discounts",
+          "text": "Then we lower the payment until stuck feels fine. A smaller number is the way out of the fear. Sign the stretched term. You will barely notice it. Notice is the test. I can get you to a comfortable dollar. Say yes to that dollar.",
+          "rationale": "It lowers the payment instead of reading the exit. The best answer says not to sign if the terms have no way through their case."
+        },
+        {
+          "trap": "pressure",
+          "text": "Everyone is stuck with something, and a car you need is a good thing to be stuck with. Sign today while the rate holds. The rate is the perishable part. Fear of a payment is how people keep a worse car. Take the pencil.",
+          "rationale": "It uses the rate as urgency. The best answer asks what payment they have been stuck with before."
+        },
+        {
+          "trap": "overpromises",
+          "text": "You will not be stuck. If life changes I will get you out of the loan. That is a promise beyond the page and I mean it. Sign. The relationship is the real term. I do not leave people in a payment they hate.",
+          "rationale": "It promises an exit the contract may not have. The best answer reads the [payment terms] for their case."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "network"
+      ],
+      "difficulty": 2,
+      "objection": "What if I sign up and it does not fit my life?",
+      "hidden_concern": "The signup is small and the life-fit is the real risk, including time and people.",
+      "best_response": "Not fitting your life is a better question than whether the signup is easy. What part of life would it collide with, time, money, or people you do not want to involve? If it only fits by borrowing those, it does not fit. There is no income figure that repairs a collision. You can look and still say no. Which collision are you protecting?",
+      "elim_beats": [
+        "Not fitting your life is a better question than whether the signup is easy.",
+        "What part of life would it collide with, time, money, or people you do not want to involve?",
+        "If it only fits by borrowing those, it does not fit. There is no income figure that repairs a collision. You can look and still say no.",
+        "Which collision are you protecting?"
+      ],
+      "follow_up_question": "What hour of your week is already full?",
+      "coach_tip": "No income claim. Ask which hour is already full. Let them say no if the fit requires borrowing time, money, or people.",
+      "best_rationale": "It upgrades the question, locates the collision, illuminates income as irrelevant, and protects the no.",
+      "wrong": [
+        {
+          "trap": "overpromises",
+          "text": "It fits around any life, and the income is what makes the time worth it. People in your spot make it work. Sign up and adjust. Adjustment is the method. You will not collide. I will show you the flexible version. The flexible version is the product.",
+          "rationale": "It claims a universal fit and points at income. The best answer asks what hour is already full and allows a no."
+        },
+        {
+          "trap": "pressure",
+          "text": "Life will not clear a space on its own, so sign up and let the start make the room. The kit is the commitment that focuses you. Waiting for a perfect week is the stall. Enroll tonight. You can sort the calendar after.",
+          "rationale": "It enrolls before the collision is named. The best answer asks whether they are protecting time, money, or people."
+        },
+        {
+          "trap": "guilt_shame",
+          "text": "Saying your life cannot fit something new is a story about being stuck. You can make an hour. I would not let the current calendar veto a change. Hear the simple start. The refusal is fear of arranging your own time.",
+          "rationale": "It shames the full life. The best answer says if it only fits by borrowing, it does not fit."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "realestate"
+      ],
+      "difficulty": 2,
+      "objection": "What if the market drops after we buy?",
+      "hidden_concern": "They are afraid of a number they cannot control after they are locked in.",
+      "best_response": "A drop after you buy is a real possibility, and I will not tell you it will not happen. How long do you expect to live there? If you might sell soon, a drop matters more, and you should not buy a house you would need to sell into it. Time in the house is the part you can choose. Is this a home you would keep through a drop, or a bet?",
+      "elim_beats": [
+        "A drop after you buy is a real possibility, and I will not tell you it will not happen.",
+        "How long do you expect to live there?",
+        "If you might sell soon, a drop matters more, and you should not buy a house you would need to sell into it. Time in the house is the part you can choose.",
+        "Is this a home you would keep through a drop, or a bet?"
+      ],
+      "follow_up_question": "What would you do if the value was down in year three?",
+      "coach_tip": "Do not predict the market. Ask how long they will live there. If they might need to sell soon, say do not buy.",
+      "best_rationale": "It refuses a prediction, locates the holding period, illuminates a short sale into a drop, and separates a home from a bet.",
+      "wrong": [
+        {
+          "trap": "overpromises",
+          "text": "The market will not drop in a way that hurts you. This street holds value and I would not let you buy a falling knife. Offer. I watch this every day. Consider the downside handled by the location. You will be glad in year three.",
+          "rationale": "It predicts the market. The best answer asks what they would do if the value was down in year three."
+        },
+        {
+          "trap": "pressure",
+          "text": "Waiting for a safer market is how buyers miss the house, and rates may be the bigger risk. Offer now. You can refinance a feeling later. Later is the hedge. The house is the decision. Write it. A drop is a headline, not a plan.",
+          "rationale": "It uses rates as urgency. The best answer asks whether this is a home they would keep or a bet."
+        },
+        {
+          "trap": "argues",
+          "text": "Markets rise over time and a drop is a blip for anyone with a mortgage and a job. You are over-weighting a chart. Buy the house you want. The math favors owners. I can show you a twenty-year graph if you need to be talked out of the fear.",
+          "rationale": "It argues them out of the fear. The best answer will not tell them a drop will not happen."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "general"
+      ],
+      "difficulty": 3,
+      "objection": "There is no undo.",
+      "hidden_concern": "They believe the decision is permanent, and a soft reassurance sounds like a sales line.",
+      "best_response": "If there is no undo, we should say that plainly. Which part feels permanent? If that part cannot be undone, you should only start if you can live with it going badly. I will not invent an undo. Can you live with that part going badly, or should we stop?",
+      "elim_beats": [
+        "If there is no undo, we should say that plainly.",
+        "Which part feels permanent?",
+        "If that part cannot be undone, you should only start if you can live with it going badly. I will not invent an undo.",
+        "Can you live with that part going badly, or should we stop?"
+      ],
+      "follow_up_question": "What would you want undone a month from now?",
+      "coach_tip": "Do not invent an undo. Ask what they would want undone in a month. Offer to stop.",
+      "best_rationale": "It says permanence plainly, locates the permanent part, illuminates a fake exit, and allows a stop.",
+      "wrong": [
+        {
+          "trap": "overpromises",
+          "text": "There is always an undo with me. I will personally reverse it if you are unhappy. Permanence is a feeling, not the contract. Start. I have never trapped a client. Consider the door open even where the page looks shut.",
+          "rationale": "It invents an undo. The best answer says it will not invent one and asks if they can live with the bad case."
+        },
+        {
+          "trap": "pressure",
+          "text": "Nothing important has a full undo, and people who require one do not move. Move. The permanent part is also the valuable part. Sign and meet it. Fear of permanence is fear of choosing. Choose today.",
+          "rationale": "It shames the need for an undo and sets today as the moment. The best answer offers to stop."
+        },
+        {
+          "trap": "generic",
+          "text": "Most things are more reversible than they feel. Let us look at the upside and keep the downside in proportion. Proportion helps. We can talk about options. You have more room than you think.",
+          "rationale": "It talks proportion. The best answer asks which part feels permanent and what they would want undone in a month."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "insurance"
+      ],
+      "difficulty": 2,
+      "objection": "A trial is still a commitment.",
+      "hidden_concern": "They see the trial as the sale in softer clothes.",
+      "best_response": "A trial is a commitment. Treating it as nothing is how people get stuck. What would the trial cost you if you walked on day one? If walking is not cheap and clean under the [cancellation terms], it is not a trial, and you should not start it. Want to price the walk before we design the test?",
+      "elim_beats": [
+        "A trial is a commitment. Treating it as nothing is how people get stuck.",
+        "What would the trial cost you if you walked on day one?",
+        "If walking is not cheap and clean under the [cancellation terms], it is not a trial, and you should not start it.",
+        "Want to price the walk before we design the test?"
+      ],
+      "follow_up_question": "What would make the trial feel like a real yes?",
+      "coach_tip": "Price the walk before the test. If it is not cheap and clean, say it is not a trial.",
+      "best_rationale": "It agrees a trial is a commitment, locates the cost of leaving, illuminates a fake trial, and prices the exit first.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "A trial is the lightest yes and the way you get data, so start it today. You are over-naming it. The form takes five minutes. Five minutes is not a commitment. Submit it. We will call it a look if that helps.",
+          "rationale": "It renames the commitment. The best answer prices the walk before designing the test."
+        },
+        {
+          "trap": "overpromises",
+          "text": "You can walk at any second and I will tear the paperwork up. That is the culture. Start the trial. The terms are less friendly than I am and I am the one who matters. I do not hold people. Consider day one free in every sense.",
+          "rationale": "It puts the person above the terms. The best answer uses the [cancellation terms] and says not to start if the walk is not clean."
+        },
+        {
+          "trap": "defensive",
+          "text": "Calling a trial a commitment is a way to avoid deciding. It is a sample. Samples are normal. You can read the exit later. Later is soon enough. Let us pick the checks and assume the exit is fine.",
+          "rationale": "It assumes the exit is fine. The best answer asks what would make the trial feel like a real yes."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "home"
+      ],
+      "difficulty": 3,
+      "objection": "Do not tell me I can cancel. Tell me the cost of being wrong.",
+      "hidden_concern": "They want the downside priced, and a cancellation speech is a dodge.",
+      "best_response": "The cost of being wrong is the right question. I will not lead with cancel. What cost are you counting, money, time, or living in the result? Here is that cost as far as I can actually name it. The part I cannot name is a reason not to start. Which cost should I put a number on?",
+      "elim_beats": [
+        "The cost of being wrong is the right question. I will not lead with cancel.",
+        "What cost are you counting, money, time, or living in the result?",
+        "Here is that cost as far as I can actually name it. The part I cannot name is a reason not to start.",
+        "Which cost should I put a number on?"
+      ],
+      "follow_up_question": "What number would make being wrong unacceptable?",
+      "coach_tip": "Price the downside they name. Say the unnameable part is a reason not to start. Do not pivot to cancel.",
+      "best_rationale": "It drops the cancel speech, locates the kind of cost, illuminates an unpriced risk, and asks for their unacceptable number.",
+      "wrong": [
+        {
+          "trap": "defensive",
+          "text": "You can cancel, which is the cost control, and I do not know why we would dwell on being wrong. The contract has an exit. Let me show you that clause and the design. The design is the fun part. The cost of wrong is theoretical.",
+          "rationale": "It returns to cancel. The best answer asks what number would make being wrong unacceptable."
+        },
+        {
+          "trap": "overpromises",
+          "text": "The cost of being wrong is zero because I will make it right for free. That is the number. Sign. I carry the downside. You carry the result you wanted. I do not leave a mistake on the wall. Consider it insured by me.",
+          "rationale": "It prices the downside at zero. The best answer says the part it cannot name is a reason not to start."
+        },
+        {
+          "trap": "pressure",
+          "text": "The cost of waiting is higher than the cost of a small wrong, and we can cap it as we go. Approve the start. A cap is a sentence we add after the deposit. The season is the deadline. Do not price yourself out of the room you want.",
+          "rationale": "It starts before the number. The best answer puts a number on the cost they chose."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "auto"
+      ],
+      "difficulty": 3,
+      "objection": "I have been burned by a decision I could not unwind.",
+      "hidden_concern": "The last permanent decision is in the room, and a new signature feels like the same door.",
+      "best_response": "A decision you could not unwind will sit in this one. I will not rush past it. What was the part you could not unwind? If this deal has that same part, you should not sign it. We can look for a version that does not. Is this the same part, or a different one?",
+      "elim_beats": [
+        "A decision you could not unwind will sit in this one. I will not rush past it.",
+        "What was the part you could not unwind?",
+        "If this deal has that same part, you should not sign it. We can look for a version that does not.",
+        "Is this the same part, or a different one?"
+      ],
+      "follow_up_question": "What did you try when you wanted out, and what stopped you?",
+      "coach_tip": "Ask what they tried and what stopped them. If this deal has the same part, say do not sign.",
+      "best_rationale": "It keeps the old decision in the room, locates the unwound part, illuminates a repeat, and distinguishes same from different.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "The last burn is why you should make a clean decision now instead of driving the consequence forever. This pencil unwinds more easily. Sign it. Easy exit, better car. Do not let an old contract drive a new Saturday. Take the keys.",
+          "rationale": "It uses the burn to close. The best answer asks what they tried and what stopped them."
+        },
+        {
+          "trap": "defensive",
+          "text": "This store is not the one that burned you, and our contracts are standard. You can read them after you pick the car. The car is the emotional repair. I am not going to inherit a stranger's paperwork. Let us find the vehicle.",
+          "rationale": "It separates the stores before comparing the part. The best answer asks if this is the same part or a different one."
+        },
+        {
+          "trap": "generic",
+          "text": "I am sorry that happened. We can go slow. Slow is available. Tell me when you feel ready and we will look at numbers. Readiness is the gate. I am patient. The right time will come.",
+          "rationale": "It waits for a feeling. The best answer says if this deal has the same locked part, do not sign."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "travel"
+      ],
+      "difficulty": 3,
+      "objection": "Show me the exit before the entrance.",
+      "hidden_concern": "They will not hear the trip until the way out is clear.",
+      "best_response": "The exit comes first. I will not describe the trip until you have it. What exit do you need, a date change, a full cancel, or a way to leave mid-trip? Here are the [cancellation terms] for that exit. If they are thin, this is the wrong booking. Is this exit enough, or do we stop?",
+      "elim_beats": [
+        "The exit comes first. I will not describe the trip until you have it.",
+        "What exit do you need, a date change, a full cancel, or a way to leave mid-trip?",
+        "Here are the [cancellation terms] for that exit. If they are thin, this is the wrong booking.",
+        "Is this exit enough, or do we stop?"
+      ],
+      "follow_up_question": "What exit did the last booking fail to give you?",
+      "coach_tip": "Show the terms for their exit before any destination. If the terms are thin, stop.",
+      "best_rationale": "It leads with the exit, locates the kind, illuminates thin terms, and allows a stop before the trip is described.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "The entrance is the fare, and the exit is a paragraph we can read after we hold the seat. Hold it. A hold is not a commitment. Then we will admire the terms. The seat is the scarce part. Book the hold. Terms are stationery.",
+          "rationale": "It holds the seat first. The best answer will not describe the trip until the exit is enough or they stop."
+        },
+        {
+          "trap": "overpromises",
+          "text": "I am the exit. Whatever the terms say, I will get you out. Book the entrance. Relationships beat rules. You will not be stuck. I have done this for years. Consider the paragraph a formality.",
+          "rationale": "It puts a person above the terms. The best answer shows the [cancellation terms] and stops if they are thin."
+        },
+        {
+          "trap": "over_explains",
+          "text": "Let me tell you the whole way the supplier handles changes, weather, credits, and names, so you feel the system. It is a lot and it is reassuring. Then we pick the trip. The system is the exit. Settle in.",
+          "rationale": "It explains the system. The best answer asks what exit the last booking failed to give them and shows only that one."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "network"
+      ],
+      "difficulty": 3,
+      "objection": "If I cannot name the failure, I should not start.",
+      "hidden_concern": "They are setting a rule, and a seller who argues with the rule has already failed it.",
+      "best_response": "That is a sound rule. I will not talk you out of it. What failure are you closest to being able to name? If we cannot name one, you should not start. There is no earnings picture I can offer instead. A start without a named failure is a leap. Do you want to try to name it, or stop?",
+      "elim_beats": [
+        "That is a sound rule. I will not talk you out of it.",
+        "What failure are you closest to being able to name?",
+        "If we cannot name one, you should not start. There is no earnings picture I can offer instead. A start without a named failure is a leap.",
+        "Do you want to try to name it, or stop?"
+      ],
+      "follow_up_question": "What would you count as a failure in the first month?",
+      "coach_tip": "Do not argue with the rule. No income picture. Offer to name a failure or stop.",
+      "best_rationale": "It accepts the rule, locates the nearest failure, illuminates a leap and a forbidden earnings pitch, and allows a stop.",
+      "wrong": [
+        {
+          "trap": "argues",
+          "text": "You can start without naming a failure because the training names it for you. Waiting to articulate the downside is perfectionism. Enroll and the failure modes are in week one. Week one is the naming. Do not make a slogan the gate. Join.",
+          "rationale": "It argues with the rule. The best answer says if they cannot name a failure, they should not start."
+        },
+        {
+          "trap": "overpromises",
+          "text": "The failure is unlikely and the income path is the reason to start anyway. People who wait for a named disaster never begin. I will watch your first month so the failure cannot hide. Sign. Consider yourself covered by the coaching.",
+          "rationale": "It offers income and coverage. The best answer asks what they would count as a failure in the first month, with no earnings picture."
+        },
+        {
+          "trap": "pressure",
+          "text": "Name it later. The start date is what makes the naming real, and later never comes for cautious people. Enroll now. You can write the failure in the notes after you have the login. The login is the commitment to think. Get the login.",
+          "rationale": "It starts before the name. The best answer offers to try to name it or to stop."
+        }
+      ]
+    }
+  ]
+}

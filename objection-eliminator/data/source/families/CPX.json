@@ -1,0 +1,720 @@
+{
+  "family": {
+    "what_the_buyer_needs": "A buyer staring at every detail at once needs two concrete stories, not a vocabulary lesson, and permission to look uninformed.",
+    "elim_playbook": {
+      "empathize": "Call the confusion fair. Insurance language, fare rules, and menus confuse people who are paying attention.",
+      "locate": "Ask what would help most: a normal case or a bad one. Do not ask them to learn the glossary first.",
+      "illuminate": "Skip the vocabulary. Two stories show the cost. A simplified slogan can hide the case they fear.",
+      "move_forward": "Offer to run the two stories, and let them say the exercise is not worth it."
+    },
+    "coach_tip": "Ask which year they are most worried about. Do not teach the glossary.",
+    "avoid": [
+      "Explaining every term before a story",
+      "Making them feel slow for asking",
+      "A simple version that skips the bad case"
+    ]
+  },
+  "objections": [
+    {
+      "industries": [
+        "general"
+      ],
+      "difficulty": 1,
+      "objection": "This is too complicated.",
+      "hidden_concern": "Every detail is arriving at once, and they are afraid of deciding while lost.",
+      "best_response": "It is too much at once. That is a fair stop. What one part, if it were clear, would make the rest tolerable? We should do only that part. A full tour of the details will make it worse. Want to clear that one part, or leave the rest for another day?",
+      "elim_beats": [
+        "It is too much at once. That is a fair stop.",
+        "What one part, if it were clear, would make the rest tolerable?",
+        "We should do only that part. A full tour of the details will make it worse.",
+        "Want to clear that one part, or leave the rest for another day?"
+      ],
+      "follow_up_question": "Where did you get lost first?",
+      "coach_tip": "Do one part. Ask where they got lost first. Offer to leave the rest.",
+      "best_rationale": "It blesses the stop, locates the one part, illuminates a full tour as harmful, and allows leaving the rest.",
+      "wrong": [
+        {
+          "trap": "over_explains",
+          "text": "Let me start at the beginning and walk every piece so the complication dissolves. It will take a bit and you will thank me. Completeness is kindness. Stay with me through the whole map. Then the decision will feel simple because you heard it all.",
+          "rationale": "It walks every piece. The best answer does the one part that would make the rest tolerable and offers to leave the rest."
+        },
+        {
+          "trap": "pressure",
+          "text": "Complicated is how important things look, and waiting until it feels simple means you never decide. Decide the outline today. I will hold the details. The details are my job. Your job is the yes. Say yes and I will carry the rest.",
+          "rationale": "It asks for a yes while they are lost. The best answer asks where they got lost first."
+        },
+        {
+          "trap": "guilt_shame",
+          "text": "It is not that complicated once you focus. A lot of people get it in one pass. You may be making it bigger than it is. Let me show you how straightforward it is. You will feel a bit silly that it worried you. Ready?",
+          "rationale": "It calls them slow. The best answer calls the stop fair and offers another day."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "travel"
+      ],
+      "difficulty": 1,
+      "objection": "I cannot follow the itinerary.",
+      "hidden_concern": "The trip is a stack of segments, and a missed connection is the picture in their head.",
+      "best_response": "An itinerary you cannot follow is not ready to book. Which leg is the one you cannot see, the flight, the transfer, or the first night? We should redraw only that leg in plain time. If it still does not make sense, do not book it. Which leg should I redraw?",
+      "elim_beats": [
+        "An itinerary you cannot follow is not ready to book.",
+        "Which leg is the one you cannot see, the flight, the transfer, or the first night?",
+        "We should redraw only that leg in plain time. If it still does not make sense, do not book it.",
+        "Which leg should I redraw?"
+      ],
+      "follow_up_question": "What time of day do you least want to be in transit?",
+      "coach_tip": "Redraw one leg. If it still does not make sense, say do not book. Ask when they least want to be in transit.",
+      "best_rationale": "It refuses a confusing booking, locates the illegible leg, illuminates a full reprint as the wrong fix, and lets them not book.",
+      "wrong": [
+        {
+          "trap": "over_explains",
+          "text": "Let me read the whole itinerary aloud, every layover and terminal, so you hear the shape. Hearing it is how it clicks. Stay with the full chain. The chain is the trip. Then we book the one I just narrated. You will have the rhythm.",
+          "rationale": "It reads the whole chain. The best answer redraws the one leg and says not to book if it still does not make sense."
+        },
+        {
+          "trap": "pressure",
+          "text": "Itineraries click after you are ticketed, and this fare will not wait for a diagram. Book it. I will send a cleaner version tonight. Tonight is soon enough. The seats are the decision. Trust the routing I picked.",
+          "rationale": "It books before the leg is clear. The best answer asks what time of day they least want to be in transit."
+        },
+        {
+          "trap": "generic",
+          "text": "Trips can look busy on paper. You will be fine once you are moving. I can simplify the email later. Later works. Do you like the destination? That is the real question.",
+          "rationale": "It postpones the redraw. The best answer asks which leg to redraw now."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "home"
+      ],
+      "difficulty": 1,
+      "objection": "The estimate has too many lines.",
+      "hidden_concern": "They cannot tell a necessary line from a padded one, so the total feels invented.",
+      "best_response": "Too many lines means you cannot see what you are buying. That is on the estimate. Which line do you not understand, or is it that you cannot tell which ones matter? We can pull the three lines that move the price and ignore the rest for now. If those three are mushy, do not approve it. Want the three lines, or a pause?",
+      "elim_beats": [
+        "Too many lines means you cannot see what you are buying. That is on the estimate.",
+        "Which line do you not understand, or is it that you cannot tell which ones matter?",
+        "We can pull the three lines that move the price and ignore the rest for now. If those three are mushy, do not approve it.",
+        "Want the three lines, or a pause?"
+      ],
+      "follow_up_question": "Which line looks like it might be padding?",
+      "coach_tip": "Pull three price-moving lines. If they are mushy, say do not approve. Ask which line looks like padding.",
+      "best_rationale": "It blames the estimate, locates confusion versus distrust, illuminates a three-line cut, and allows a pause.",
+      "wrong": [
+        {
+          "trap": "over_explains",
+          "text": "Let me justify every line from the top so you see there is no padding. It is a long sheet and each row has a reason. Reasons are the trust. Hear them all. Then initial the total. The total is the sum of reasons.",
+          "rationale": "It justifies every line. The best answer pulls the three that move the price and will not approve mushy ones."
+        },
+        {
+          "trap": "defensive",
+          "text": "The lines are the trade, and a short estimate is how contractors hide things. You should want more lines, not fewer. Trust the detail. Detail is honesty. Sign the long one. A simple bid is the suspicious bid.",
+          "rationale": "It argues for more lines. The best answer asks which line looks like padding."
+        },
+        {
+          "trap": "pressure",
+          "text": "The crew is priced for this month, and re-cutting the estimate will lose the slot. Approve the total. I can star the big lines after you sign. After is fine. The slot is the asset. Initial the bottom.",
+          "rationale": "It approves before the three lines. The best answer offers the three lines or a pause."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "auto"
+      ],
+      "difficulty": 1,
+      "objection": "The window sticker is a puzzle.",
+      "hidden_concern": "The sticker is where tricks hide, and they will not feel safe until one number is plain.",
+      "best_response": "A sticker you cannot read is a bad place to start a payment. What number on it do you actually need, the price, a fee, or what is included? We can circle that and leave the rest. If the circled number will not sit still, do not go further. Which number should I circle?",
+      "elim_beats": [
+        "A sticker you cannot read is a bad place to start a payment.",
+        "What number on it do you actually need, the price, a fee, or what is included?",
+        "We can circle that and leave the rest. If the circled number will not sit still, do not go further.",
+        "Which number should I circle?"
+      ],
+      "follow_up_question": "What number moved the last time you bought a car?",
+      "coach_tip": "Circle one number. If it will not sit still, stop. Ask what moved last time.",
+      "best_rationale": "It stops the payment talk, locates the needed number, illuminates a moving number as a stop sign, and circles only that.",
+      "wrong": [
+        {
+          "trap": "over_explains",
+          "text": "Let me decode every code on the sticker so you are an expert before we talk payment. Expertise is protection. It takes a few minutes of alphabet. Then the pencil will feel easy. Stay for the full decode.",
+          "rationale": "It decodes the whole sticker. The best answer circles one number and stops if it will not sit still."
+        },
+        {
+          "trap": "pressure",
+          "text": "Nobody reads the whole sticker, and the payment is the number that matters. Let me pencil it. The sticker is manufacturer stationery. Stationery is not the deal. Sit down. I will translate as we sign.",
+          "rationale": "It pencils before the circle. The best answer asks what number moved the last time."
+        },
+        {
+          "trap": "defensive",
+          "text": "The sticker is standard and not a puzzle if you look at the bottom line. The bottom line is the car. Fees are normal. Normal is not a trick. You are bringing the last deal into a clean window. Let us pick the car.",
+          "rationale": "It argues the sticker is standard. The best answer asks which number to circle."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "network"
+      ],
+      "difficulty": 1,
+      "objection": "The compensation plan is confusing.",
+      "hidden_concern": "A confusing pay chart feels like a place to hide a promise, and they do not want an income story.",
+      "best_response": "A confusing plan is a reason to slow down, not a reason to trust a summary. What are you trying to understand, what you would spend, or what you would have to do? I will not translate it into an income promise. If the only clear version is a promise, you should not join. Do you want the spend and the work in plain words, or do you want to leave the chart alone?",
+      "elim_beats": [
+        "A confusing plan is a reason to slow down, not a reason to trust a summary.",
+        "What are you trying to understand, what you would spend, or what you would have to do?",
+        "I will not translate it into an income promise. If the only clear version is a promise, you should not join.",
+        "Do you want the spend and the work in plain words, or do you want to leave the chart alone?"
+      ],
+      "follow_up_question": "What line on the chart is the one you do not trust?",
+      "coach_tip": "No income claim. Offer spend and work in plain words, or leaving the chart. Ask which line they do not trust.",
+      "best_rationale": "It slows down, locates spend versus work, illuminates an income promise as disqualifying, and allows leaving the chart.",
+      "wrong": [
+        {
+          "trap": "overpromises",
+          "text": "Ignore the chart and let me tell you what people actually make. The income is the simple version. You will see it is worth the confusion. Join and the chart becomes obvious after the first check. I do not hide the money. Consider the summary the real plan.",
+          "rationale": "It replaces the chart with an income story. The best answer refuses an income promise and asks which line they do not trust."
+        },
+        {
+          "trap": "over_explains",
+          "text": "Let me teach the whole plan, every rank and bonus, so you can explain it at dinner. Fluency is the goal. It is a seminar and then you will feel smart. Enroll at the end. The seminar is the antidote to confusion.",
+          "rationale": "It teaches every rank. The best answer offers the spend and the work, or leaving the chart alone."
+        },
+        {
+          "trap": "pressure",
+          "text": "Everyone finds the plan confusing until they are in it, so join and let the first month teach you. Teaching before enrollment is a stall. The login unlocks the plain-language version. Get the login tonight. Tonight is when confusion ends.",
+          "rationale": "It enrolls before the line is named. The best answer says if the only clear version is a promise, do not join."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "realestate"
+      ],
+      "difficulty": 1,
+      "objection": "The contract is too long.",
+      "hidden_concern": "Length feels like a place for a clause they will regret, and they do not know which clause.",
+      "best_response": "A long contract is hard to sign with a straight face. That is reasonable. Is there a clause you already fear, or is it the length itself? We can read the clause you fear and not perform the whole document. If there is no clause you can name, we should not pretend a skim is a reading. What clause do you want read out loud?",
+      "elim_beats": [
+        "A long contract is hard to sign with a straight face. That is reasonable.",
+        "Is there a clause you already fear, or is it the length itself?",
+        "We can read the clause you fear and not perform the whole document. If there is no clause you can name, we should not pretend a skim is a reading.",
+        "What clause do you want read out loud?"
+      ],
+      "follow_up_question": "What clause in a past contract surprised you later?",
+      "coach_tip": "Read the feared clause aloud. Do not perform the whole document. Ask what surprised them last time.",
+      "best_rationale": "It honors the length, locates a feared clause versus vague length, illuminates a skim as fake reading, and reads only the named clause.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "These contracts are long everywhere, and the house will not wait for a book club. Sign with the standard terms. I will flag anything weird after. After is how agents keep deals alive. Initial the pages. The length is normal.",
+          "rationale": "It signs before the clause. The best answer asks what clause surprised them later and reads the one they fear."
+        },
+        {
+          "trap": "over_explains",
+          "text": "Let me paraphrase all forty pages so you feel you have heard it. Hearing it is the service. Block an hour. The hour is respect. Then you sign having been walked through every heading. Headings are the map.",
+          "rationale": "It paraphrases every page. The best answer says a skim is not a reading and reads only the named clause."
+        },
+        {
+          "trap": "defensive",
+          "text": "The length protects you, and short contracts are where people get hurt. You should be glad it is long. Trust the standard form. I am not going to apologize for thoroughness. Sign it. Thorough is the brand.",
+          "rationale": "It argues the length is protection. The best answer asks whether they fear a clause or the length itself."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "insurance"
+      ],
+      "difficulty": 1,
+      "objection": "There are too many plans to compare.",
+      "hidden_concern": "Comparison is the maze, and a recommendation before a story feels like being steered.",
+      "best_response": "Too many plans is a real way to freeze. What are you comparing them on, a normal year or a bad one? Pick one of those and we look at two plans, not the shelf. If two is still noise, you should not choose today. Normal year or bad year?",
+      "elim_beats": [
+        "Too many plans is a real way to freeze.",
+        "What are you comparing them on, a normal year or a bad one?",
+        "Pick one of those and we look at two plans, not the shelf. If two is still noise, you should not choose today.",
+        "Normal year or bad year?"
+      ],
+      "follow_up_question": "What made the last comparison fall apart?",
+      "coach_tip": "Two plans, one kind of year. If that is still noise, say not today. Ask how the last comparison fell apart.",
+      "best_rationale": "It names the freeze, locates the comparison axis, illuminates the shelf as the problem, and allows not choosing.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "I can pick the plan for you in five minutes, which is how you get out of the maze. Let me choose. Choosing is the service. You can learn why later. Later is calmer. Enroll in the one I would buy. Do it while we are both here.",
+          "rationale": "It chooses for them. The best answer asks whether they are comparing a normal year or a bad one, and allows not choosing today."
+        },
+        {
+          "trap": "over_explains",
+          "text": "Let me build a grid of every plan and every benefit so the comparison is complete. Complete is the only fair way. It will look like a spreadsheet. Spreadsheets settle nerves. Then you circle one. Bring your reading glasses.",
+          "rationale": "It builds the whole grid. The best answer looks at two plans on one kind of year."
+        },
+        {
+          "trap": "generic",
+          "text": "Plans are confusing. I will narrow it when you are ready. No rush in a vague way. Tell me your budget and I will surprise you with a fit. A surprise pick is easier. Sound good?",
+          "rationale": "It offers a surprise pick. The best answer asks what made the last comparison fall apart."
+        }
+      ]
+    },
+    {
+      "seed": true,
+      "industries": [
+        "insurance"
+      ],
+      "difficulty": 2,
+      "objection": "I do not understand all these deductibles, copays, and riders. It is too much.",
+      "hidden_concern": "The vocabulary is standing in for the only question that matters: what they would pay.",
+      "best_response": "That is completely fair. Insurance language could confuse anyone. What would help most, knowing what you would pay in a normal year or in a bad one? Let us skip the vocabulary and run two stories: a regular year with a couple of doctor visits, and a rough year with a hospital stay. You will see what each plan costs you in each story. Want to try that?",
+      "elim_beats": [
+        "That is completely fair. Insurance language could confuse anyone.",
+        "What would help most, knowing what you would pay in a normal year or in a bad one?",
+        "Let us skip the vocabulary and run two stories: a regular year with a couple of doctor visits, and a rough year with a hospital stay. You will see what each plan costs you in each story.",
+        "Want to try that?"
+      ],
+      "follow_up_question": "What kind of year are you most worried about?",
+      "coach_tip": "Skip the vocabulary. Run a normal year and a bad year. Ask which year they fear.",
+      "best_rationale": "It calls the confusion fair, locates the year that matters, illuminates stories instead of terms, and lets them decline the exercise.",
+      "wrong": [
+        {
+          "trap": "over_explains",
+          "text": "Let me define deductible, copay, coinsurance, and rider before we do anything else, because the definitions are the understanding. Once the words are yours, the plan will feel light. Stay for the glossary. Then we bind the one that matches the definitions. You will be fluent.",
+          "rationale": "It teaches the glossary. The best answer skips the vocabulary and runs two cost stories, and asks which year they are worried about."
+        },
+        {
+          "trap": "pressure",
+          "text": "You do not need to understand it to be covered, and waiting for fluency leaves you exposed. Let me pick the solid plan and enroll you. Understanding can be homework. Homework is optional. Coverage is not. Sign the application while the definitions catch up.",
+          "rationale": "It enrolls them while they are lost. The best answer asks if they want to try the two stories, and a no is acceptable."
+        },
+        {
+          "trap": "guilt_shame",
+          "text": "These are basic terms and most adults get them after one explanation. Let me go slowly so it sticks. You will feel better when you can say the words. The words are the adult version. Then we choose. I am happy to tutor.",
+          "rationale": "It treats them as behind. The best answer says the language could confuse anyone and offers two stories instead of a lesson."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "general"
+      ],
+      "difficulty": 2,
+      "objection": "I do not want to look stupid asking.",
+      "hidden_concern": "The fear of looking foolish is larger than the confusion itself.",
+      "best_response": "Asking is the opposite of stupid. The design is what is unclear. What question have you been holding back? If I answer in a way that makes you feel slow, stop me. A clear offer survives a basic question. Want to ask it in one sentence?",
+      "elim_beats": [
+        "Asking is the opposite of stupid. The design is what is unclear.",
+        "What question have you been holding back?",
+        "If I answer in a way that makes you feel slow, stop me. A clear offer survives a basic question.",
+        "Want to ask it in one sentence?"
+      ],
+      "follow_up_question": "Who made you feel foolish for a question like this before?",
+      "coach_tip": "Invite the held-back question. Tell them to stop you if the answer makes them feel slow. Ask who did that last time.",
+      "best_rationale": "It removes the shame, locates the held question, illuminates a fragile offer, and keeps the ask to one sentence.",
+      "wrong": [
+        {
+          "trap": "guilt_shame",
+          "text": "There are no stupid questions, but this one is pretty standard, so let me give you the advanced version. You will catch up. Catching up is the goal. Nod if you are with me. The nod tells me we can go faster.",
+          "rationale": "It still ranks the question. The best answer asks who made them feel foolish and invites a one-sentence question."
+        },
+        {
+          "trap": "over_explains",
+          "text": "Let me preempt every question you might be embarrassed to ask, in a long preface. The preface is a gift. You will not have to speak. Silence means I covered it. Then we move to the decision. You can relax and listen.",
+          "rationale": "It talks so they do not have to ask. The best answer wants the question they have been holding back."
+        },
+        {
+          "trap": "pressure",
+          "text": "We can skip the questions and I will just do right by you. Trust replaces understanding. Sign and text me anything later. Later is a safe place for pride. The signature is the relationship. Let us do that.",
+          "rationale": "It trades trust for the question. The best answer says if the answer makes them feel slow, they should stop the seller."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "travel"
+      ],
+      "difficulty": 2,
+      "objection": "The fare rules are impossible.",
+      "hidden_concern": "Rules are where a cheap fare becomes a penalty, and they cannot see the penalty.",
+      "best_response": "Fare rules are written to be hard. You are not failing at them. What do you need to know they allow, a change, a cancel, or a bag? We look up that one rule in plain words. If I cannot say it plainly, do not buy the fare. Which one rule?",
+      "elim_beats": [
+        "Fare rules are written to be hard. You are not failing at them.",
+        "What do you need to know they allow, a change, a cancel, or a bag?",
+        "We look up that one rule in plain words. If I cannot say it plainly, do not buy the fare.",
+        "Which one rule?"
+      ],
+      "follow_up_question": "What penalty surprised you on a past ticket?",
+      "coach_tip": "One rule, plain words. If you cannot say it plainly, say do not buy. Ask about the last penalty.",
+      "best_rationale": "It blames the rules, locates the one permission, illuminates a fuzzy answer as a no, and refuses the rest of the rulebook.",
+      "wrong": [
+        {
+          "trap": "over_explains",
+          "text": "Let me read the fare basis, the change table, and the exceptions so you have the full law. The law is comforting once heard. Block twenty minutes. Then you buy informed. Informed is the whole basis text.",
+          "rationale": "It reads the basis. The best answer looks up one rule and will not sell the fare if it cannot be said plainly."
+        },
+        {
+          "trap": "pressure",
+          "text": "The rules are standard and the price is the point. Buy it before it jumps. I will summarize the spirit, which is that changes cost money. Spirit is enough. Ticket it. You can read the PDF on the plane.",
+          "rationale": "It tickets before the rule. The best answer asks what penalty surprised them last time."
+        },
+        {
+          "trap": "generic",
+          "text": "Fares are tricky. I will pick a flexible one if you want to keep it easy. Easy is available. Tell me your vibe and I will match a rule set. You do not have to look.",
+          "rationale": "It matches a vibe. The best answer asks whether they need a change, a cancel, or a bag."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "home"
+      ],
+      "difficulty": 2,
+      "objection": "I cannot picture the whole remodel.",
+      "hidden_concern": "They are trying to hold every room in their head, and the picture will not assemble.",
+      "best_response": "You do not have to picture the whole remodel to take a next step, and you should not approve what you cannot picture. Which room is the one you cannot see? We work on that room until you can picture a Tuesday in it. The other rooms can wait. If that room will not come clear, we stop. Which room is the blurry one?",
+      "elim_beats": [
+        "You do not have to picture the whole remodel to take a next step, and you should not approve what you cannot picture.",
+        "Which room is the one you cannot see?",
+        "We work on that room until you can picture a Tuesday in it. The other rooms can wait. If that room will not come clear, we stop.",
+        "Which room is the blurry one?"
+      ],
+      "follow_up_question": "What time of day do you most use that room?",
+      "coach_tip": "One room, a Tuesday in it. If it will not come clear, stop. Ask when they use the room.",
+      "best_rationale": "It separates a next step from approval, locates the blurry room, illuminates the whole-house picture as the trap, and stops if it stays blurry.",
+      "wrong": [
+        {
+          "trap": "over_explains",
+          "text": "Let me walk the entire scope, every room and phase, so the picture finally completes. Completion is a long meeting. Stay for it. Then you approve the whole. The whole is what you asked to see.",
+          "rationale": "It walks every room. The best answer stays on the blurry room and stops if a Tuesday there will not come clear."
+        },
+        {
+          "trap": "pressure",
+          "text": "Nobody pictures a remodel until the dust starts, so approve the concept and let the build teach you. The start date is perishable. Perishable means sign. You will see it when the wall is open. Open the wall.",
+          "rationale": "It opens the wall before the picture. The best answer asks what time of day they use that room."
+        },
+        {
+          "trap": "generic",
+          "text": "Pictures are hard. We have a mood board. Mood boards help most people. Want to see finishes and trust the rest? Trust is a normal shortcut. I can design the feeling.",
+          "rationale": "It offers a mood instead of one room. The best answer asks which room is blurry."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "auto"
+      ],
+      "difficulty": 2,
+      "objection": "The finance menu is a blur.",
+      "hidden_concern": "The menu is the moment add-ons appear, and blur is how they get included.",
+      "best_response": "A blurry menu is how things get added. We should slow that page down. Are you trying to understand a product, or trying to see what is already in the payment? We do one line at a time, and anything you did not ask about stays off. If the page will not go line by line, do not sign it. Product, or what is already in the payment?",
+      "elim_beats": [
+        "A blurry menu is how things get added. We should slow that page down.",
+        "Are you trying to understand a product, or trying to see what is already in the payment?",
+        "We do one line at a time, and anything you did not ask about stays off. If the page will not go line by line, do not sign it.",
+        "Product, or what is already in the payment?"
+      ],
+      "follow_up_question": "Which line do you suspect is in the payment without your say-so?",
+      "coach_tip": "One line at a time. Unasked items stay off. Ask which line they suspect is already in the payment.",
+      "best_rationale": "It names the blur as a risk, locates learning versus detection, illuminates a page that will not slow down, and refuses the signature.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "The menu is quicker if I initial the recommended ones and you nod. Nodding is normal. The payment barely moves. Let us get you to the keys. Keys are the reward for a short menu. Initial here.",
+          "rationale": "It bundles a nod. The best answer goes one line at a time and will not sign a page that will not slow down."
+        },
+        {
+          "trap": "over_explains",
+          "text": "Let me teach every product on the menu so the blur becomes expertise. You will be able to sell them yourself. Expertise takes the whole sheet. Then you pick a package. The package is the educated choice.",
+          "rationale": "It teaches the sheet. The best answer asks whether they are trying to understand a product or see what is already in the payment."
+        },
+        {
+          "trap": "defensive",
+          "text": "Nothing is in the payment that you did not agree to, and the blur is just a lot of protection. Protection is boring. Boring is safe. Sign the standard menu. I would not hide a line. The suspicion is the last deal talking.",
+          "rationale": "It denies the suspicion. The best answer asks which line they suspect is in the payment without their say-so."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "network"
+      ],
+      "difficulty": 2,
+      "objection": "I do not understand how the business works.",
+      "hidden_concern": "They will not join a machine they cannot describe, and a hype summary makes that worse.",
+      "best_response": "You should not join a business you cannot describe. What part is fuzzy, how you would spend a Tuesday, what you would pay, or who you would have to talk to? I can describe that part without an income story. If the business only makes sense as an income story, it is not clear enough to join. Which part is the fuzzy one?",
+      "elim_beats": [
+        "You should not join a business you cannot describe.",
+        "What part is fuzzy, how you would spend a Tuesday, what you would pay, or who you would have to talk to?",
+        "I can describe that part without an income story. If the business only makes sense as an income story, it is not clear enough to join.",
+        "Which part is the fuzzy one?"
+      ],
+      "follow_up_question": "What would you need to be able to explain to a skeptical friend?",
+      "coach_tip": "No income story. Describe one of Tuesday, cost, or people. Ask what a skeptical friend would need to hear.",
+      "best_rationale": "It blocks a fuzzy join, locates the fuzzy part, illuminates income as a false clarification, and asks them to pick the part.",
+      "wrong": [
+        {
+          "trap": "overpromises",
+          "text": "Here is how it works: you share, the system pays, and the income compounds. That is the clear version. You do not need the mechanics. Join and the Tuesday appears. I will not bore you with operations. The check is the explanation.",
+          "rationale": "It explains with income. The best answer describes Tuesday, cost, or people, and says not to join if only an income story makes it clear."
+        },
+        {
+          "trap": "pressure",
+          "text": "Understanding follows enrollment, and the launch is this week. Enroll so you can see the back office. The back office is the classroom. Do not require a map before the password. Get the password. Maps are for members.",
+          "rationale": "It enrolls to create understanding. The best answer asks what they would need to explain to a skeptical friend."
+        },
+        {
+          "trap": "over_explains",
+          "text": "Let me cover the history, the ranks, the products, and the culture so the business feels whole. Wholeness is a long story. Stay for it. You will leave able to recite it. Reciting is readiness. Then you sign.",
+          "rationale": "It covers everything. The best answer asks which single part is fuzzy."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "realestate"
+      ],
+      "difficulty": 2,
+      "objection": "The offer paperwork is overwhelming.",
+      "hidden_concern": "They are about to promise money inside a stack they cannot track.",
+      "best_response": "Offer paperwork should not feel like a blur you sign anyway. What are you afraid is hiding, the price, a deadline, or a way you could lose the deposit? We read that page and only that page before anything is sent. If it is still muddy, we do not send the offer. Which of the three is hiding?",
+      "elim_beats": [
+        "Offer paperwork should not feel like a blur you sign anyway.",
+        "What are you afraid is hiding, the price, a deadline, or a way you could lose the deposit?",
+        "We read that page and only that page before anything is sent. If it is still muddy, we do not send the offer.",
+        "Which of the three is hiding?"
+      ],
+      "follow_up_question": "What page do you want to understand before any signature?",
+      "coach_tip": "One page before anything is sent. If it stays muddy, do not send. Ask which page they need first.",
+      "best_rationale": "It refuses a blurry signature, locates price versus deadline versus deposit, illuminates sending as premature, and limits the read to one page.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "Offers are overwhelming and the house needs this one out tonight. I will summarize and you can sign the stack. The summary is my job. Your initials are the offer. Initial. We will unpack the pages after we have it under contract.",
+          "rationale": "It sends the offer first. The best answer reads one page and will not send it if that page stays muddy."
+        },
+        {
+          "trap": "over_explains",
+          "text": "Let me narrate every addendum so you hear the full stack. The full stack is the only responsible tour. It will feel long and then clear. Clear means we submit. Bring water. We are doing all of it now.",
+          "rationale": "It narrates every addendum. The best answer asks what page they want to understand before any signature."
+        },
+        {
+          "trap": "generic",
+          "text": "Paperwork is a lot for everyone. I will take care of it. You just tell me the price you want. Price is the human part. I am the paper part. Ready to submit?",
+          "rationale": "It takes the paper away. The best answer asks whether they fear the price, a deadline, or losing the deposit."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "insurance"
+      ],
+      "difficulty": 2,
+      "objection": "Just tell me the simple version.",
+      "hidden_concern": "They want relief, and a simple version can skip the bad year they are actually afraid of.",
+      "best_response": "A simple version is fair. A simple version that skips the bad case is not. Do you want simple for a normal year, or simple for the year that goes wrong? I will do one of those in a few sentences, not a slogan. If I cannot, we should not pick a plan on a slogan. Which simple version?",
+      "elim_beats": [
+        "A simple version is fair. A simple version that skips the bad case is not.",
+        "Do you want simple for a normal year, or simple for the year that goes wrong?",
+        "I will do one of those in a few sentences, not a slogan. If I cannot, we should not pick a plan on a slogan.",
+        "Which simple version?"
+      ],
+      "follow_up_question": "What detail are you hoping the simple version will skip?",
+      "coach_tip": "Refuse a slogan. Ask which detail they hope gets skipped. Give one year in a few sentences.",
+      "best_rationale": "It accepts simple and rejects a skip, locates the year, illuminates a slogan as a bad basis, and makes them choose the version.",
+      "wrong": [
+        {
+          "trap": "generic",
+          "text": "The simple version is that this plan takes care of you. People like you pick it. It is the balanced one. Balanced is the slogan and the slogan is true. Enroll. You can ignore the rest. I will be the details.",
+          "rationale": "It offers a slogan. The best answer asks what detail they hope the simple version will skip, and does one year in a few sentences."
+        },
+        {
+          "trap": "pressure",
+          "text": "Simple is: sign this one. I will not make you wade. Wading is why people stay uninsured. The application is the simple version. Complete it. Understanding is a luxury you can buy after the effective date.",
+          "rationale": "It makes the signature the simplification. The best answer says not to pick a plan on a slogan."
+        },
+        {
+          "trap": "over_explains",
+          "text": "The simple version is actually the full version said slowly, so let me do the full version slowly. Slow is simple. You will hear every rider. Riders are the simple truth. Then you choose. I am glad you asked for simple.",
+          "rationale": "It renames the full version. The best answer asks for a normal year or the year that goes wrong."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "general"
+      ],
+      "difficulty": 3,
+      "objection": "If I cannot explain it, I should not buy it.",
+      "hidden_concern": "They have a rule that protects them, and a seller who talks them out of it is the danger.",
+      "best_response": "That is a good rule. I will not argue with it. Who would you need to explain it to? We practice that explanation in their words. If you cannot say it, you should not buy it, even if I can. Want to try the explanation once, out loud?",
+      "elim_beats": [
+        "That is a good rule. I will not argue with it.",
+        "Who would you need to explain it to?",
+        "We practice that explanation in their words. If you cannot say it, you should not buy it, even if I can.",
+        "Want to try the explanation once, out loud?"
+      ],
+      "follow_up_question": "What sentence do you wish you could say about it?",
+      "coach_tip": "Do not argue with the rule. Practice their explanation. If they cannot say it, they should not buy.",
+      "best_rationale": "It accepts the rule, locates the audience, illuminates the seller's fluency as irrelevant, and offers one practice.",
+      "wrong": [
+        {
+          "trap": "argues",
+          "text": "You do not have to explain it. That is my job and the rule is how cautious buyers stall. Let me be the explanation. You be the buyer. Buyers sign. Sign. I will brief anyone you need briefed after the fact.",
+          "rationale": "It argues with the rule. The best answer says if they cannot say it, they should not buy it, even if the seller can."
+        },
+        {
+          "trap": "pressure",
+          "text": "The explanation can come after you own it, when it is concrete. Concrete is easier. Buy it today and I will coach the speech this weekend. The weekend is the classroom. The signature is the enrollment in that class.",
+          "rationale": "It buys first. The best answer offers one out-loud try and keeps the rule."
+        },
+        {
+          "trap": "guilt_shame",
+          "text": "Plenty of smart owners cannot explain the thing they own, so the rule is harsher than real life. Relax it. You are allowed to trust a guide. Trust is not ignorance. Let me carry the explanation. You carry the decision.",
+          "rationale": "It shames the rule. The best answer asks what sentence they wish they could say."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "insurance"
+      ],
+      "difficulty": 3,
+      "objection": "Do not simplify me into a bad decision.",
+      "hidden_concern": "They have seen simple versions that omitted the exclusion they later needed.",
+      "best_response": "I will not simplify you into a skip. What got left out the last time someone made it simple? That item stays in the short version. If the short version cannot hold it, we do not decide on the short version. What has to stay in?",
+      "elim_beats": [
+        "I will not simplify you into a skip.",
+        "What got left out the last time someone made it simple?",
+        "That item stays in the short version. If the short version cannot hold it, we do not decide on the short version.",
+        "What has to stay in?"
+      ],
+      "follow_up_question": "What did the simple version leave out that you found later?",
+      "coach_tip": "Keep the omitted item in the short version. If it will not fit, do not decide. Ask what they found later.",
+      "best_rationale": "It refuses a skip, locates the omitted item, illuminates a short version that cannot hold it, and asks what must stay.",
+      "wrong": [
+        {
+          "trap": "generic",
+          "text": "The simple version is still the right one, and I will keep it light so you can choose. Light is a service. You are safe with a summary. Choose the summary plan. I will park the scary parts in an appendix you can ignore.",
+          "rationale": "It parks the scary parts. The best answer keeps the last omitted item in the short version."
+        },
+        {
+          "trap": "pressure",
+          "text": "Simplicity is how decisions get made, and a complete version is how they die. Pick the easy plan. I am protecting you from the weeds. The weeds are why you asked for help. Let me conclude. Sign the easy one.",
+          "rationale": "It concludes by skipping. The best answer asks what the simple version left out that they found later."
+        },
+        {
+          "trap": "defensive",
+          "text": "I do not simplify people into bad decisions, and it stings to be accused of it. My short version is accurate. Accurate means you can trust the cut. Trust the cut. I would not hide an exclusion. Hear the short one and enroll.",
+          "rationale": "It defends the cut. The best answer asks what has to stay in, and will not decide if the short version cannot hold it."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "auto"
+      ],
+      "difficulty": 3,
+      "objection": "I have been confused on purpose before.",
+      "hidden_concern": "Confusion was a tactic, and any fast explanation sounds like the tactic returning.",
+      "best_response": "Then I should not be smooth. Smooth is how that worked. Where did they speed you up? We can go slower than is comfortable for me. If I speed up, stop me. A deal that needs speed is a deal to leave. Where should I slow down?",
+      "elim_beats": [
+        "Then I should not be smooth. Smooth is how that worked.",
+        "Where did they speed you up?",
+        "We can go slower than is comfortable for me. If I speed up, stop me. A deal that needs speed is a deal to leave.",
+        "Where should I slow down?"
+      ],
+      "follow_up_question": "What did they say when you asked them to repeat it?",
+      "coach_tip": "Go slower than is comfortable. Invite them to stop you. Ask what was said when they asked for a repeat.",
+      "best_rationale": "It drops smoothness, locates the speed-up, illuminates speed as a reason to leave, and lets them set the pace.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "I will be clear and quick, which is the opposite of confusing you on purpose. Quick is respect. Let us get through the numbers while they are fresh. Fresh numbers are honest numbers. Initial the sheet. Clarity is pace.",
+          "rationale": "It stays quick. The best answer goes slower than is comfortable and says a deal that needs speed should be left."
+        },
+        {
+          "trap": "defensive",
+          "text": "I do not confuse people on purpose, and painting this desk with that brush is unfair. My menu is standard. Standard is transparent. You will see if you keep up. Keep up and we will be done. I am not them.",
+          "rationale": "It tells them to keep up. The best answer asks what they said when asked to repeat it, and invites a stop."
+        },
+        {
+          "trap": "over_explains",
+          "text": "To prove I am not hiding anything I will cover every product in detail, fast enough to finish. Detail plus pace is proof. Stay locked in. The proof is exhaustion of the menu. Then you sign knowing I hid nothing.",
+          "rationale": "It uses volume as proof. The best answer asks where to slow down."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "home"
+      ],
+      "difficulty": 3,
+      "objection": "Walk me through one piece, not the system.",
+      "hidden_concern": "The system is how they get lost, and they are telling the seller the dose.",
+      "best_response": "One piece. I will not widen it. Which piece? If I drift into the system, that is me ignoring what you asked. You should stop me, and we should not price the system today. Name the piece.",
+      "elim_beats": [
+        "One piece. I will not widen it.",
+        "Which piece?",
+        "If I drift into the system, that is me ignoring what you asked. You should stop me, and we should not price the system today.",
+        "Name the piece."
+      ],
+      "follow_up_question": "What piece, if it stays confusing, kills the project?",
+      "coach_tip": "Do not widen. If you drift, they should stop you. Ask which piece kills the project if it stays confusing.",
+      "best_rationale": "It obeys the dose, locates the piece, illuminates drift as a reason not to price, and waits for the name.",
+      "wrong": [
+        {
+          "trap": "over_explains",
+          "text": "The one piece only makes sense inside the system, so let me do the system first and then your piece. Context is a gift. You will see why I widened it. The widening is the teaching. Then we price the whole. The whole is the honest scope.",
+          "rationale": "It widens anyway. The best answer says not to price the system today and asks which piece kills the project."
+        },
+        {
+          "trap": "pressure",
+          "text": "One piece is a stall and the system is the bid. Approve the system. I will highlight your piece inside it. Highlighting is the compromise. The start date needs a full scope. Sign the full scope.",
+          "rationale": "It prices the system. The best answer will not widen and will not price the system today."
+        },
+        {
+          "trap": "defensive",
+          "text": "I am already being concise, and one piece is less help than you think. Let me be the judge of the dose. The judge is the contractor. You will get the right amount. Trust the amount. Then we schedule.",
+          "rationale": "It keeps the dose. The best answer asks them to name the piece and stop any drift."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "travel"
+      ],
+      "difficulty": 3,
+      "objection": "I will not nod along.",
+      "hidden_concern": "Nodding is how they have agreed to things they did not understand.",
+      "best_response": "Do not nod. A nod is not an understanding. What would you rather do, repeat it back, or say the part you refuse to pretend you got? We stop at the first part you will not pretend. If the trip depends on that part, we do not book it. Repeat it back, or name the part you will not fake?",
+      "elim_beats": [
+        "Do not nod. A nod is not an understanding.",
+        "What would you rather do, repeat it back, or say the part you refuse to pretend you got?",
+        "We stop at the first part you will not pretend. If the trip depends on that part, we do not book it.",
+        "Repeat it back, or name the part you will not fake?"
+      ],
+      "follow_up_question": "Where do people usually expect you to nod?",
+      "coach_tip": "Treat a nod as nothing. Stop at the first unfaked part. If the trip depends on it, do not book.",
+      "best_rationale": "It retires the nod, locates repeat-back versus refusal, illuminates a booking that depends on a bluff, and offers either move.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "A nod just means we can keep moving, and we need to keep moving to hold the fare. Nod and I will explain on the confirmation. The confirmation is the real lesson. Hold the trip. Movement is the service.",
+          "rationale": "It asks for the nod. The best answer stops at the first part they will not pretend to understand."
+        },
+        {
+          "trap": "guilt_shame",
+          "text": "You do not have to perform understanding, but refusing to nod at straightforward steps slows everyone down. Meet me halfway. Halfway is a small nod. Then we book. I am not asking for a speech.",
+          "rationale": "It asks for a small nod. The best answer lets them name the part they will not fake, and will not book if the trip depends on it."
+        },
+        {
+          "trap": "generic",
+          "text": "We can go at your pace and I will check in. Check-ins are my style. You will feel heard. Feeling heard is enough to pick the trip. Shall we pick it?",
+          "rationale": "It checks in and still picks the trip. The best answer asks where people expect them to nod, and treats a nod as nothing."
+        }
+      ]
+    }
+  ]
+}

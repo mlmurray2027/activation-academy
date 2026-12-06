@@ -1,0 +1,52 @@
+/** Names and root causes from the build map. Buyer-needs and playbooks live in each family file. */
+export const FAMILY_META = [
+  ["PRC", "Price is too high", "They are reacting to a number that does not match the picture in their head. They are anchored on another figure, or they cannot yet see what the money buys."],
+  ["BUD", "Can't afford it right now", "The money may truly not be there, or the purchase has not earned a place on the priority list."],
+  ["VAL", "Not sure it's worth it", "They cannot connect the price to an outcome they care about, often because a past purchase disappointed them."],
+  ["PAY", "Payment, financing, and terms", "They are worried about how the money moves: the deposit, the monthly squeeze, hidden fees, or being stuck if plans change."],
+  ["URG", "No rush, I'll wait for a deal", "They believe waiting is free and that patience will be rewarded with a sale."],
+  ["TIM", "Bad timing", "This is a priority question, or a real constraint such as cash flow or a life event that has not been named."],
+  ["THK", "Let me think about it", "An unanswered question or an unspoken worry is still open: money, trust, fit, or someone else's opinion."],
+  ["BSY", "I'm too busy", "They have not seen enough value to make room, or they are genuinely overloaded."],
+  ["NOI", "Not interested", "A reflex to protect their time and avoid a pitch before they know what is being offered."],
+  ["INF", "Just send me information", "A polite way to end the conversation, or a real wish to review it alone."],
+  ["SPS", "I need to talk to my spouse", "A genuine shared decision, or a polite exit. Often there is a fear of being blamed at home."],
+  ["AUT", "Someone else has to approve it", "They truly lack authority, or the third party is cover for their own doubts."],
+  ["TRU", "I don't trust this yet", "Not enough evidence of reliability, a past burn, or a reaction to the seller's pace."],
+  ["SKP", "Sounds too good to be true", "They have seen hype and fine print. The promise is outrunning their experience."],
+  ["PRF", "Prove it", "They do not want to be first or alone. They want evidence from someone in a similar spot."],
+  ["NED", "I don't need it", "They do not see a gap between where they are and where they want to be."],
+  ["SQO", "What I have works fine", "Familiarity feels safe. Changing means effort, risk, and admitting a past choice was not ideal."],
+  ["CMP", "I'm comparing options", "They want to avoid a bad decision, and comparing feels like the responsible move."],
+  ["DIY", "I can do it myself", "They see the product as a commodity and the rep as markup they could skip."],
+  ["FEA", "Missing something I need", "They have spotted a gap between the offer and a specific requirement."],
+  ["BAD", "I had a bad experience", "A past company, product, or salesperson let them down, so this is self-protection."],
+  ["RSK", "I'm afraid to commit", "They weigh the pain of a wrong decision more heavily than the benefit of a right one."],
+  ["CPX", "It seems too complicated", "They are picturing every detail at once and fear looking foolish while they learn."],
+  ["FIT", "Not for someone like me", "They do not see themselves in the product: age, stage, identity, or money."],
+  ["CAP", "I can't do it", "They believe the thing works, just not for them. Past attempts wrote a story about who they are."],
+];
+
+export const TRAPS = new Set([
+  "argues",
+  "defensive",
+  "discounts",
+  "pressure",
+  "ignores",
+  "over_explains",
+  "accepts_stall",
+  "guilt_shame",
+  "overpromises",
+  "generic",
+  "incomplete",
+]);
+
+export const INDUSTRIES = new Set([
+  "travel",
+  "insurance",
+  "home",
+  "network",
+  "realestate",
+  "auto",
+  "general",
+]);

@@ -1,0 +1,720 @@
+{
+  "family": {
+    "what_the_buyer_needs": "A buyer who thinks it is too good needs the real ask said in one sentence, including the time or the limit, and a clean way to skip it.",
+    "elim_playbook": {
+      "empathize": "Agree they should be suspicious. Do not act hurt that a generous offer looks like a trick.",
+      "locate": "Ask whether the catch is the time, the fine print, or the feeling of being worked.",
+      "illuminate": "Say exactly what you want in return. If that trade is not worth it, they should skip it. A hidden ask is the trick.",
+      "move_forward": "Offer the plain trade and let them decline it. Never add a fake deadline to make the gift feel scarce."
+    },
+    "coach_tip": "Name the real ask in one sentence before they have to find it. Then tell them they can skip it.",
+    "avoid": [
+      "Hiding the presentation, the meeting, or the limit",
+      "Pretending a gift has no ask",
+      "Using a countdown to outrun their suspicion"
+    ]
+  },
+  "objections": [
+    {
+      "seed": true,
+      "industries": [
+        "travel"
+      ],
+      "difficulty": 2,
+      "objection": "Nobody gives away a free trip without wanting something.",
+      "hidden_concern": "The gift is the bait, and a denial will make them feel tricked later.",
+      "best_response": "You are right, and I would be suspicious too. Here is exactly what we want in return: [the real ask, like attending a ninety minute presentation]. Is that something you would be okay with, or is it the part that bothers you? If it is not worth your time, skip it. I would rather you know the deal than feel tricked later.",
+      "elim_beats": [
+        "You are right, and I would be suspicious too.",
+        "Here is exactly what we want in return: [the real ask, like attending a ninety minute presentation].",
+        "Is that something you would be okay with, or is it the part that bothers you? If it is not worth your time, skip it.",
+        "I would rather you know the deal than feel tricked later."
+      ],
+      "follow_up_question": "What would make the trade worth it for you?",
+      "coach_tip": "Say the real ask, including the ninety minutes, before they discover it. Tell them to skip it if the time is not worth it.",
+      "best_rationale": "It agrees with the suspicion, names the ask, illuminates the time as the possible bother, and blesses skipping it.",
+      "wrong": [
+        {
+          "trap": "overpromises",
+          "text": "It really is free, and the presentation is just a nice overview you will probably enjoy, so there is no real catch to disclose. People worry about this and then have a wonderful trip. I would not overthink a gift. Come. You do not owe anyone a yes. The ninety minutes fly.",
+          "rationale": "It hides the ask inside 'you will enjoy it.' The best answer names the ninety-minute presentation and tells them to skip the trip if that time is not worth it."
+        },
+        {
+          "trap": "pressure",
+          "text": "The free trip is limited, and the people who dissect the ask lose the seats to people who can take a simple yes. The presentation is painless. I would claim it before the allocation goes. Suspicion is expensive. Say yes and you can always sit in the back. The window is the point.",
+          "rationale": "It adds a fake shortage. The best answer says they would rather the buyer know the deal than feel tricked, and skipping is allowed."
+        },
+        {
+          "trap": "defensive",
+          "text": "We are not a timeshare trap, and the suspicion is the tired part of this conversation. The trip is a thank-you. I should not have to itemize a gift. If you do not want it, fine, but do not make it sound like a con. Most people are grateful. You would be too.",
+          "rationale": "It is hurt by the suspicion. The best answer agrees and states the real ask in one sentence."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "general"
+      ],
+      "difficulty": 1,
+      "objection": "What's the catch?",
+      "hidden_concern": "They can feel an unsaid condition, and a joke answer will confirm it.",
+      "best_response": "There is a catch if I am hiding one. Let me say it plainly. What catch are you expecting, a fee, a meeting, or a limit on what you actually get? The real one is [the real limit or ask]. If that is too much, this is not a deal, it is a no. Want me to write that limit down so it cannot change later?",
+      "elim_beats": [
+        "There is a catch if I am hiding one. Let me say it plainly.",
+        "What catch are you expecting, a fee, a meeting, or a limit on what you actually get?",
+        "The real one is [the real limit or ask]. If that is too much, this is not a deal, it is a no.",
+        "Want me to write that limit down so it cannot change later?"
+      ],
+      "follow_up_question": "What catch have you found too late before?",
+      "coach_tip": "Name the limit they are most likely to find too late. Offer to write it down.",
+      "best_rationale": "It admits a hidden catch would be real, locates the kind they fear, illuminates the actual limit, and writes it down.",
+      "wrong": [
+        {
+          "trap": "generic",
+          "text": "No catch. It is just a good offer, and people ask that because they have been burned. You are safe here. The price is the price. Enjoy it. I would not risk my name on a trick.",
+          "rationale": "It denies a catch without naming the limit. The best answer asks what catch they have found too late and writes the real one down."
+        },
+        {
+          "trap": "over_explains",
+          "text": "There are ordinary conditions, of course, eligibility and availability and the usual terms, and I can walk the whole policy so you see nothing is lurking. It is pages long and boring. The short version is you are fine. Let me summarize. You do not need the scary reading.",
+          "rationale": "It summarizes past the catch. The best answer names the limit and lets them call it a no."
+        },
+        {
+          "trap": "pressure",
+          "text": "The only catch is waiting, because the offer is real and it will not sit while we hunt for a hidden clause. I will note the terms in the email after you say yes. Asking 'what is the catch' is how good offers expire. Take it. The paper matches the promise.",
+          "rationale": "It defers the paper. The best answer writes the limit before they decide so it cannot change later."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "travel"
+      ],
+      "difficulty": 1,
+      "objection": "Free is never free.",
+      "hidden_concern": "The word free is the alarm, and they want the price named in time or money.",
+      "best_response": "Free is a word I should be careful with. Your version is safer. Do you mean it costs time, or it costs money later? Here is the cost: [the real ask or the real later fee]. If I cannot name it, do not take the free thing. You can skip it and pay for the trip the ordinary way. That is an honest option.",
+      "elim_beats": [
+        "Free is a word I should be careful with. Your version is safer.",
+        "Do you mean it costs time, or it costs money later?",
+        "Here is the cost: [the real ask or the real later fee]. If I cannot name it, do not take the free thing.",
+        "You can skip it and pay for the trip the ordinary way. That is an honest option."
+      ],
+      "follow_up_question": "What did the last 'free' thing end up costing you?",
+      "coach_tip": "Replace the word free with the actual cost. Offer the ordinary paid trip as the clean option.",
+      "best_rationale": "It retires the word free, locates time versus later money, illuminates the real cost, and offers skipping it.",
+      "wrong": [
+        {
+          "trap": "overpromises",
+          "text": "This one really is free, which is why it feels strange, and you will not get a bill later. I checked. Take it and prove the rule wrong. I will cover anything that tries to sneak in. You are not the customer who pays. Enjoy the exception.",
+          "rationale": "It promises a free that cannot grow a bill. The best answer names the cost and offers the ordinary paid trip."
+        },
+        {
+          "trap": "argues",
+          "text": "Free is sometimes free, and the rule is how skeptical people miss a straightforward perk. There is no later fee. I would not say the word if I did not mean it. Take the perk. Cynicism is not the same as being careful. You are over-applying the scar.",
+          "rationale": "It argues with the scar. The best answer asks what the last free thing cost them."
+        },
+        {
+          "trap": "pressure",
+          "text": "The free allotment is small, so the philosophy can wait until you are on the trip. I will explain the details in the welcome note. Say yes while the certificates last. You can decide it was not free and we will sort it. Do not debate the word. Grab it.",
+          "rationale": "It postpones the cost. The best answer says if the seller cannot name the cost, do not take the free thing."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "auto"
+      ],
+      "difficulty": 1,
+      "objection": "That price can't be real.",
+      "hidden_concern": "A low number signals a fee they have met before, and excitement would confirm the trick.",
+      "best_response": "If a price looks unreal, we should find the missing piece before anyone celebrates. What do you think is missing, fees, a worse car, or a payment that is longer than it looks? Here is the out-the-door number, including [the fee people miss]. If I cannot make it one number, the pretty price is not real. Want that one number in writing? If it is not the deal you heard, do not take it.",
+      "elim_beats": [
+        "If a price looks unreal, we should find the missing piece before anyone celebrates.",
+        "What do you think is missing, fees, a worse car, or a payment that is longer than it looks?",
+        "Here is the out-the-door number, including [the fee people miss]. If I cannot make it one number, the pretty price is not real.",
+        "Want that one number in writing? If it is not the deal you heard, do not take it."
+      ],
+      "follow_up_question": "Which fee showed up last time after the price looked finished?",
+      "coach_tip": "Put the missed fee inside one out-the-door number. Do not celebrate the low price.",
+      "best_rationale": "It pauses the celebration, locates the missing piece, illuminates one number, and lets them refuse the pretty price.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "The price is real and it is why the car will not last the weekend. I can show you the ad. Fees are disclosed at signing like everywhere else. Do not talk yourself out of a real number. Let us sit down before it is gone. You can read the rest in the office.",
+          "rationale": "It celebrates and defers fees. The best answer asks which fee showed up last time and puts it in the one number."
+        },
+        {
+          "trap": "defensive",
+          "text": "Our prices are real, and the disbelief is about other lots. I do not advertise a car I cannot sell at the number on the page. You can trust the board. The fees are ordinary. I am not going to itemize a suspicion. The price is the price.",
+          "rationale": "It refuses to itemize. The best answer says if they cannot make it one number, the pretty price is not real."
+        },
+        {
+          "trap": "discounts",
+          "text": "If it looks too low to trust, I must have room, so tell me the number that would feel real and I will see if we can land there. A price you believe is better than a price you suspect. I would rather adjust. What feels honest?",
+          "rationale": "It treats suspicion as a negotiation. The best answer includes the missed fee and lets them walk if the written number is not the deal they heard."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "insurance"
+      ],
+      "difficulty": 1,
+      "objection": "If it were that good, everyone would already have it.",
+      "hidden_concern": "Popularity is their proof, and a rare deal sounds like a reason it is flawed.",
+      "best_response": "A lot of people not having it is a fair clue. It can also be a clue about awareness, not about quality. What would everyone having it prove to you? If the answer is 'that it pays a claim,' we should look at whether it pays, not at how famous it is. Fame is not a claim. Want the claim example, or do you want to stay with what everyone already has?",
+      "elim_beats": [
+        "A lot of people not having it is a fair clue. It can also be a clue about awareness, not about quality.",
+        "What would everyone having it prove to you?",
+        "If the answer is 'that it pays a claim,' we should look at whether it pays, not at how famous it is. Fame is not a claim.",
+        "Want the claim example, or do you want to stay with what everyone already has?"
+      ],
+      "follow_up_question": "What did 'everyone' buy that still disappointed you?",
+      "coach_tip": "Do not sell uniqueness. Ask what popularity would prove, and offer staying with the common choice.",
+      "best_rationale": "It treats rarity as a clue, locates what popularity means to them, illuminates fame versus a paid claim, and allows the common choice.",
+      "wrong": [
+        {
+          "trap": "argues",
+          "text": "Everyone does not have the good version because most people buy the commercial and then complain. You are not everyone. The fact that it is less common is the advantage. I would not wait for a crowd to validate a policy. Crowds buy late. Take the better one.",
+          "rationale": "It flatters them past the clue. The best answer asks what everyone having it would prove, and lets them stay with the common choice."
+        },
+        {
+          "trap": "overpromises",
+          "text": "It is that good, and the reason everyone does not have it is simply that nobody explained it well until now. Claims get paid. You will see. Being early is the benefit. I will show you the stories. You will wonder why it is still quiet.",
+          "rationale": "It promises the claims and the stories. The best answer separates fame from a claim and asks what the popular product did that disappointed them."
+        },
+        {
+          "trap": "pressure",
+          "text": "By the time everyone has it, the price and the rules will be worse, so the quiet is the window. I would not wait to be normal. Normal is the expensive version. Enroll while it is still the good form. The crowd is the lagging indicator.",
+          "rationale": "It makes rarity a deadline. The best answer offers the claim example or staying with what everyone already has."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "home"
+      ],
+      "difficulty": 1,
+      "objection": "You're leaving something out.",
+      "hidden_concern": "The quote feels smooth, and smoothness is how a change order arrived last time.",
+      "best_response": "I might be. A smooth quote is worth poking. What do you think is missing, a mess we might find, a permit, or who pays if it takes longer? I will add the one you name, even if it makes the number worse. A quote that cannot survive the missing line is not finished. If the new number is too much, do not hire me.",
+      "elim_beats": [
+        "I might be. A smooth quote is worth poking.",
+        "What do you think is missing, a mess we might find, a permit, or who pays if it takes longer?",
+        "I will add the one you name, even if it makes the number worse. A quote that cannot survive the missing line is not finished.",
+        "If the new number is too much, do not hire me."
+      ],
+      "follow_up_question": "What got added to the last job after you had already said yes?",
+      "coach_tip": "Ask what was added last time. Put it in the quote even if the number gets worse.",
+      "best_rationale": "It allows the suspicion, locates the missing line, illuminates a worse honest number, and lets them walk.",
+      "wrong": [
+        {
+          "trap": "defensive",
+          "text": "I am not leaving anything out, and the smoothness is because I already included the usual surprises. You are bracing for a contractor I am not. The quote is complete. I will not pad it to look cautious. Sign the number you have. It will not grow.",
+          "rationale": "It promises the number will not grow. The best answer asks what was added last time and puts that line in, even if the price rises."
+        },
+        {
+          "trap": "over_explains",
+          "text": "Let me walk every allowance, exclusion, and hourly rate so you see the quote is a system and not a trap. The completeness is in the thickness. I can stay and read it all. You will be bored and reassured. Thickness is honesty. Let us start at page one.",
+          "rationale": "It equates thickness with honesty. The best answer asks them to name the missing piece and adds that one."
+        },
+        {
+          "trap": "pressure",
+          "text": "If we add every fear the number becomes a number you will not like, and the job waits. The quote is the likely job. Surprises get handled if they appear. Do not punish a clean bid. Sign it and we will be fair later. Fair later is the relationship.",
+          "rationale": "It defers the missing line. The best answer says a quote that cannot survive the missing line is not finished."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "network"
+      ],
+      "difficulty": 1,
+      "objection": "The guarantee sounds fake.",
+      "hidden_concern": "A big promise with no visible limit sounds like the trick, and they are listening for income language.",
+      "best_response": "A guarantee with no limit is a fake. I will not talk about it that way. What would a real guarantee have to cover, the product, the time, or your money back? Here is the actual one: [the real refund or return rule]. It does not cover earnings, because I am not promising any. If that rule is thinner than the word guarantee, do not buy on the word.",
+      "elim_beats": [
+        "A guarantee with no limit is a fake. I will not talk about it that way.",
+        "What would a real guarantee have to cover, the product, the time, or your money back?",
+        "Here is the actual one: [the real refund or return rule]. It does not cover earnings, because I am not promising any.",
+        "If that rule is thinner than the word guarantee, do not buy on the word."
+      ],
+      "follow_up_question": "What did a past guarantee refuse to cover?",
+      "coach_tip": "Read the real return rule. Say it does not cover earnings. Tell them not to buy the word.",
+      "best_rationale": "It retires the big word, locates the coverage they need, illuminates earnings as excluded, and lets the thin rule kill the sale.",
+      "wrong": [
+        {
+          "trap": "overpromises",
+          "text": "The guarantee is real, and people who use the products are glad they did, including the ones who were unsure about the business side. You are covered. I would not say guarantee if the company did not stand behind the result. Try it. The word means what you hope.",
+          "rationale": "It lets the word mean a result and edges toward the business. The best answer reads the return rule and says it does not cover earnings."
+        },
+        {
+          "trap": "defensive",
+          "text": "It is not fake, and the suspicion is about the industry, not the policy. I can send the document. It is standard and strong. You are hearing a scam because of the category. Read it later if you want. I would not work with a fake promise. Trust the company on this one.",
+          "rationale": "It postpones the document. The best answer asks what a past guarantee refused to cover and tells them not to buy the word."
+        },
+        {
+          "trap": "pressure",
+          "text": "Guarantees are the safety net, and debating the wording is how you miss the enrollment that includes the better return window. I will note it in the welcome email. Say yes under the guarantee. The details are friendlier than your worry. The window is this month.",
+          "rationale": "It uses the guarantee as a push. The best answer says if the rule is thinner than the word, do not buy on the word."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "realestate"
+      ],
+      "difficulty": 1,
+      "objection": "Show me the asterisk.",
+      "hidden_concern": "The headline number is the ad, and the asterisk is where the real price lives.",
+      "best_response": "The asterisk is the part you should see first. What do you expect to find there, a fee, a rate that changes, or a condition on the price? Here it is: [the real condition]. If the headline cannot survive that sentence, ignore the headline. Want it in the same size as the price? If it spoils the number, do not write the offer.",
+      "elim_beats": [
+        "The asterisk is the part you should see first.",
+        "What do you expect to find there, a fee, a rate that changes, or a condition on the price?",
+        "Here it is: [the real condition]. If the headline cannot survive that sentence, ignore the headline.",
+        "Want it in the same size as the price? If it spoils the number, do not write the offer."
+      ],
+      "follow_up_question": "Which asterisk has changed a price for you after you were already interested?",
+      "coach_tip": "Read the condition before the headline. Put it in the same size as the price.",
+      "best_rationale": "It leads with the asterisk, locates the expected catch, illuminates a headline that cannot survive it, and lets them skip the offer.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "The asterisk is standard and the house is not, so I would not let a footnote run the tour. I will email the disclosure after you have seen the rooms. The headline is the real range. Footnotes are for lawyers. Let us go inside. You can read tonight.",
+          "rationale": "It saves the asterisk for later. The best answer shows the condition first and says not to write the offer if it spoils the number."
+        },
+        {
+          "trap": "defensive",
+          "text": "Our asterisks are boring, and the request treats a normal listing like a scam. I will send the page. You will see it is a financing example, not a trick. Do not lead with suspicion. The house is the point. I am not hiding a fee in eight-point type.",
+          "rationale": "It is offended. The best answer asks which asterisk has changed a price after they were already interested, and reads this one first."
+        },
+        {
+          "trap": "over_explains",
+          "text": "Asterisks exist because advertising rules require an example, and I can explain the whole disclosure culture so the star stops looking sinister. The context is the trust. Give me a few minutes on how listings work. Then the number will feel normal. It is compliance, not a catch.",
+          "rationale": "It explains the culture. The best answer puts the condition in the same size as the price."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "travel"
+      ],
+      "difficulty": 2,
+      "objection": "This is how timeshares start.",
+      "hidden_concern": "They can smell a presentation, and a denial will make the vacation feel like a trap.",
+      "best_response": "Some free trips are exactly how a sales meeting starts. I should say if this is one. It is [the real format, including how long you sit and what is being sold]. If sitting through that is the cost of the trip, you deserve to know before you pack. If you do not want the meeting, do not take the trip. Want it written next to the offer so the fun part cannot bury it?",
+      "elim_beats": [
+        "Some free trips are exactly how a sales meeting starts. I should say if this is one.",
+        "It is [the real format, including how long you sit and what is being sold].",
+        "If sitting through that is the cost of the trip, you deserve to know before you pack. If you do not want the meeting, do not take the trip.",
+        "Want it written next to the offer so the fun part cannot bury it?"
+      ],
+      "follow_up_question": "How long are you actually willing to sit, if at all?",
+      "coach_tip": "Say it is a sales meeting if it is one, including the length. Write it next to the offer.",
+      "best_rationale": "It admits the pattern, states the format, illuminates the sit as the cost, and lets them refuse the trip.",
+      "wrong": [
+        {
+          "trap": "defensive",
+          "text": "This is not a timeshare, and I am glad to kill that rumor. It is a vacation with a brief orientation that people actually like. You are reacting to a stereotype. The orientation is painless. Come and you will see it is not the trap. I would not book a trap.",
+          "rationale": "It renames the meeting. The best answer states how long they sit and what is being sold, and tells them not to take the trip if they do not want the meeting."
+        },
+        {
+          "trap": "pressure",
+          "text": "The seats that include the presentation go first, and the pure vacations cost more, so the suspicion has a price. I would take the meeting and the trip. Ninety minutes is a small toll. You can say no at the end. Do not pay extra to avoid a conversation. Book the included one.",
+          "rationale": "It pressures the toll. The best answer asks how long they are willing to sit, if at all, and writes the meeting next to the offer."
+        },
+        {
+          "trap": "overpromises",
+          "text": "You will not be sold anything, and if a meeting appears I will get you out of it, so take the trip as a pure vacation. I control the agenda. There is no pitch. I promise the fun part is the only part. Pack. I will handle the rest.",
+          "rationale": "It promises no pitch. The best answer names the format, including what is being sold."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "general"
+      ],
+      "difficulty": 2,
+      "objection": "The discount is the bait.",
+      "hidden_concern": "The cut price is how they get pulled into a worse version or a longer commitment.",
+      "best_response": "A discount can be bait. We should see what it is attached to. Are you worried the cheap version is worse, or that the cheap price expires into a yes? The discount applies to [the real item and term]. It does not require a longer commitment unless I just failed to say so. If it does, that is the bait, and you should skip it. Want the full-price option next to it so the discount has to earn its place?",
+      "elim_beats": [
+        "A discount can be bait. We should see what it is attached to.",
+        "Are you worried the cheap version is worse, or that the cheap price expires into a yes?",
+        "The discount applies to [the real item and term]. It does not require a longer commitment unless I just failed to say so. If it does, that is the bait, and you should skip it.",
+        "Want the full-price option next to it so the discount has to earn its place?"
+      ],
+      "follow_up_question": "What discount pulled you into something you later disliked?",
+      "coach_tip": "Show full price beside the discount. Say if a longer term is required. Let them skip the bait.",
+      "best_rationale": "It allows the bait theory, locates quality versus a trap yes, illuminates the real term, and shows full price.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "The discount is the offer, and full price is what cautious people pay after the window. Nothing is attached except the date. I would take the cut. Waiting to see the trick is how you pay the regular number. Say yes while it is bait-free. The date is real.",
+          "rationale": "It denies an attachment and adds a window. The best answer shows the full-price option beside the discount and says to skip it if a longer commitment was hiding."
+        },
+        {
+          "trap": "discounts",
+          "text": "If the discount feels like bait, I can make the full price closer so you do not have to use the promotion at all. Tell me the number that feels clean. I would rather you trust the price. Let me adjust. A believed number beats a suspected sale.",
+          "rationale": "It moves the price instead of showing what the discount is attached to. The best answer asks what discount pulled them into something they later disliked."
+        },
+        {
+          "trap": "defensive",
+          "text": "I do not bait people, and the discount is a published price, not a lure. You can see it on the page. The suspicion is a habit. Take the sale or leave it, but do not accuse the number. I am not hiding a worse version. The item is the item.",
+          "rationale": "It is offended. The best answer puts the full-price option next to the discount so the cut has to earn its place."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "insurance"
+      ],
+      "difficulty": 2,
+      "objection": "No company is that generous.",
+      "hidden_concern": "Generosity from an insurer sounds like a benefit that will be denied later.",
+      "best_response": "Generosity is the wrong word for a benefit. I should not have used a warm one if I did. Which part sounded generous, the price, the coverage, or a promise about claims? Here is the limit on that part: [the real cap or exclusion]. If the warm version was bigger than this sentence, the warm version was wrong. Do you want the cold sentence only, and should we drop the benefit if the limit makes it ordinary?",
+      "elim_beats": [
+        "Generosity is the wrong word for a benefit. I should not have used a warm one if I did.",
+        "Which part sounded generous, the price, the coverage, or a promise about claims?",
+        "Here is the limit on that part: [the real cap or exclusion]. If the warm version was bigger than this sentence, the warm version was wrong.",
+        "Do you want the cold sentence only, and should we drop the benefit if the limit makes it ordinary?"
+      ],
+      "follow_up_question": "Which generous-sounding benefit was denied for you or someone you know?",
+      "coach_tip": "Replace the warm word with the cap. Offer to drop the benefit if the cap makes it ordinary.",
+      "best_rationale": "It retires generosity, locates the warm part, illuminates the cap, and lets them drop an ordinary benefit.",
+      "wrong": [
+        {
+          "trap": "defensive",
+          "text": "We are not pretending to be generous, we are priced fairly, and the tone you heard was me being human. The benefit is real. I should not have to talk like a policy to be believed. Read the brochure later. The warmth is not a trick. Take the coverage.",
+          "rationale": "It defends the warmth. The best answer replaces it with the cap and asks which generous benefit was denied before."
+        },
+        {
+          "trap": "overpromises",
+          "text": "The benefit is as generous as it sounded, and claims honor it, so the limit you are hunting is not the story. I will advocate if anyone tries to shrink it. You are safe in the warm version. Enroll. I do not overstate this one.",
+          "rationale": "It keeps the warm version. The best answer says if the warm version is bigger than the cold sentence, the warm version was wrong."
+        },
+        {
+          "trap": "generic",
+          "text": "Insurance is not a gift, I agree. The value is the coverage. Let us look at the brochure and you will see it is standard and solid. Nothing too good. Nothing too thin. It is a normal policy. That should help.",
+          "rationale": "It retreats to 'normal' without the cap. The best answer asks them to name the part that sounded generous and states its limit."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "home"
+      ],
+      "difficulty": 2,
+      "objection": "The before-and-after looks edited.",
+      "hidden_concern": "The photos are the proof, and if the photos are dressed, the whole quote is dressed.",
+      "best_response": "If the photos look edited, they are bad proof. I should not lean on them. What looks edited, the light, the mess that vanished, or the problem itself? I can show you a job in person, or I can take the photos off the table. A picture you do not believe should not be in the conversation. Which do you want? If neither, we can decide without pictures, or not at all.",
+      "elim_beats": [
+        "If the photos look edited, they are bad proof. I should not lean on them.",
+        "What looks edited, the light, the mess that vanished, or the problem itself?",
+        "I can show you a job in person, or I can take the photos off the table. A picture you do not believe should not be in the conversation.",
+        "Which do you want? If neither, we can decide without pictures, or not at all."
+      ],
+      "follow_up_question": "What has a before-and-after hidden that you later had to live with?",
+      "coach_tip": "Take the photos off the table if they do not believe them. Offer a live job or no pictures.",
+      "best_rationale": "It demotes the photos, locates the tell, illuminates unused proof, and allows deciding without pictures or not at all.",
+      "wrong": [
+        {
+          "trap": "defensive",
+          "text": "Those photos are not edited, and I am happy to show you the originals, the timestamps, and the address. The work looks like that. Suspicion of a picture is not suspicion of a job. Let me walk the gallery. You will see the mess was real. Then we can price yours.",
+          "rationale": "It defends the gallery. The best answer asks what a before-and-after has hidden and offers to take the photos out of the conversation."
+        },
+        {
+          "trap": "over_explains",
+          "text": "Phone cameras process light automatically, which is why after photos look brighter, and I can teach the difference between editing and exposure. The science is reassuring. Give me a minute on the camera. You will trust the next photo. It is not a trick. It is a sensor.",
+          "rationale": "It teaches cameras. The best answer offers a job in person or no pictures."
+        },
+        {
+          "trap": "pressure",
+          "text": "The photos are why people hire, and waiting for a live job will push your project behind the ones who believed the pictures. I will send more. Volume answers the doubt. Book the estimate. You can drive by a finished house later if you are still unsure. The calendar is the constraint.",
+          "rationale": "It adds photos and a booking. The best answer lets them decide without pictures or not at all."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "auto"
+      ],
+      "difficulty": 2,
+      "objection": "A warranty that broad is a lie.",
+      "hidden_concern": "Wide coverage sounds like the exclusion is hiding in a definition.",
+      "best_response": "A warranty that sounds broad should be read at its narrowest point. What do you think it will refuse, wear, electronics, or the way you drive? Here is the refusal: [the real exclusion]. If the broad version cannot survive that sentence, the broad version is the lie, and I will not use it. Want the exclusion in the same size type as the promise? If it is still too wide to believe, do not buy the warranty.",
+      "elim_beats": [
+        "A warranty that sounds broad should be read at its narrowest point.",
+        "What do you think it will refuse, wear, electronics, or the way you drive?",
+        "Here is the refusal: [the real exclusion]. If the broad version cannot survive that sentence, the broad version is the lie, and I will not use it.",
+        "Want the exclusion in the same size type as the promise? If it is still too wide to believe, do not buy the warranty."
+      ],
+      "follow_up_question": "What did a broad warranty refuse to pay for a car you actually owned?",
+      "coach_tip": "Read the exclusion in the same size as the promise. Drop the word broad.",
+      "best_rationale": "It starts at the narrow point, locates the feared refusal, illuminates the broad wording as the lie, and lets them skip the warranty.",
+      "wrong": [
+        {
+          "trap": "overpromises",
+          "text": "It is as broad as it sounds, and the exclusions are technicalities that do not hit normal drivers. You are covered. I would not sell a warranty I thought was a lie. Take the wide one. The peace is the product. Claims are reasonable here.",
+          "rationale": "It keeps the broad version. The best answer reads the refusal and says not to buy the warranty if it is still too wide to believe."
+        },
+        {
+          "trap": "defensive",
+          "text": "It is not a lie, it is a bumper-to-bumper with the usual carve-outs, and calling it a lie is the internet talking. I will email the booklet. You will see it is standard. Do not make me the villain of a normal contract. Buy the coverage. The booklet is thick because it is real.",
+          "rationale": "It emails a booklet instead of saying the refusal. The best answer asks what a broad warranty refused to pay on a car they owned."
+        },
+        {
+          "trap": "pressure",
+          "text": "The broad warranty is included only on this pencil, and shrinking it to feel honest will cost you the inclusion. Take the wide one. You can read the booklet in the car. I will not highlight a fear. Sign the pencil. The coverage is the gift.",
+          "rationale": "It hides the exclusion inside a pencil. The best answer puts the exclusion in the same size type as the promise."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "network"
+      ],
+      "difficulty": 2,
+      "objection": "People only talk like that when they are selling something.",
+      "hidden_concern": "The enthusiasm is the tell, and matching it will prove them right.",
+      "best_response": "You are hearing a sale. I should talk like a person who can also say do not buy. What sentence sounded like selling? I will drop that sentence. The product is [the plain product]. I am not offering an income, a rank, or a timeline. If the plain product is not interesting, we are done. Want the plain version, or was the tone already the no?",
+      "elim_beats": [
+        "You are hearing a sale. I should talk like a person who can also say do not buy.",
+        "What sentence sounded like selling?",
+        "I will drop that sentence. The product is [the plain product]. I am not offering an income, a rank, or a timeline. If the plain product is not interesting, we are done.",
+        "Want the plain version, or was the tone already the no?"
+      ],
+      "follow_up_question": "Which word made you sure this was a pitch?",
+      "coach_tip": "Drop the sentence they flag. Name the product. Say there is no income, rank, or timeline.",
+      "best_rationale": "It admits the sale-sound, locates the sentence, illuminates a plain product with no income, and allows the tone to be the no.",
+      "wrong": [
+        {
+          "trap": "defensive",
+          "text": "I am enthusiastic because I like it, not because I am selling you, and there is a difference you would hear if you were not braced. Let me finish the story. The tone is the truth. People who love a thing sound like this. Do not punish genuine. Hear the rest.",
+          "rationale": "It keeps the tone. The best answer drops the sentence they flag and asks which word made it a pitch."
+        },
+        {
+          "trap": "overpromises",
+          "text": "The reason it sounds like a sale is that the results are exciting, and once you see the income examples the tone will make sense. I am not performing. The numbers do that. Stay for the examples. You will hear it differently. Excitement is the evidence.",
+          "rationale": "It offers income examples. The best answer says there is no income, rank, or timeline, and the plain product can be a no."
+        },
+        {
+          "trap": "pressure",
+          "text": "Every true thing sounds like a sale to a skeptical ear, so the test is useless. Let me show you the kit and the calendar. You can decide after the facts. The tone is not the product. Give me five plain minutes. Then judge. Do not leave on a vibe.",
+          "rationale": "It demands five more minutes of the same conversation. The best answer lets the tone already be the no."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "realestate"
+      ],
+      "difficulty": 2,
+      "objection": "I have seen this exact pitch.",
+      "hidden_concern": "The script is familiar, and familiarity means the house is being dressed the same way as a disappointment.",
+      "best_response": "If you have heard this pitch, I should stop using it. Which line did you recognize? I will not say that line again. The house still has to stand on the facts you have not heard dressed up. If I cannot describe it without the script, I do not know the house well enough. Want the facts only, or do you want to end the tour?",
+      "elim_beats": [
+        "If you have heard this pitch, I should stop using it.",
+        "Which line did you recognize?",
+        "I will not say that line again. The house still has to stand on the facts you have not heard dressed up. If I cannot describe it without the script, I do not know the house well enough.",
+        "Want the facts only, or do you want to end the tour?"
+      ],
+      "follow_up_question": "What did the last version of this pitch talk you into?",
+      "coach_tip": "Stop the recognized line. Ask what it talked them into. Offer facts only or an ended tour.",
+      "best_rationale": "It retires the pitch, locates the line, illuminates a script as a sign the agent may not know the house, and allows ending the tour.",
+      "wrong": [
+        {
+          "trap": "defensive",
+          "text": "It may sound familiar because the good points are the same in every honest showing, and familiarity is not a script. Let me finish the thought. You are pattern-matching a normal tour. The house is specific. Stay with the rest. I am not reading a card.",
+          "rationale": "It finishes the pitch. The best answer will not say the recognized line again and asks what the last version talked them into."
+        },
+        {
+          "trap": "over_explains",
+          "text": "I will switch to a more sophisticated version with market context and a story so it does not sound like the pitch you know. Same house, better framing. Give me the rest of the rooms. The new framing will feel fresh. You will hear the difference.",
+          "rationale": "It reframes instead of dropping the script. The best answer offers facts only or ending the tour."
+        },
+        {
+          "trap": "pressure",
+          "text": "You have seen the pitch because the house type is popular and it will not be here if we stand on the sidewalk critiquing my sentences. The facts are in the offer. Write it. Familiar language is not a reason to lose a specific house. Let us go inside and finish.",
+          "rationale": "It pushes the offer. The best answer says if the house cannot be described without the script, the agent does not know it well enough."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "general"
+      ],
+      "difficulty": 3,
+      "objection": "I would rather pay more and not feel tricked.",
+      "hidden_concern": "The emotional cost of a trick is higher than the discount, and they want the dull expensive version.",
+      "best_response": "Paying more to avoid the feeling of a trick is rational. What part of this price feels like the trick, the discount, the bundle, or the deadline? We can take that part off and you can pay the plain price. If the plain price is not worth it, the discount was doing the work, and you should not buy either version. Want the plain price, or neither?",
+      "elim_beats": [
+        "Paying more to avoid the feeling of a trick is rational.",
+        "What part of this price feels like the trick, the discount, the bundle, or the deadline?",
+        "We can take that part off and you can pay the plain price. If the plain price is not worth it, the discount was doing the work, and you should not buy either version.",
+        "Want the plain price, or neither?"
+      ],
+      "follow_up_question": "What did you pay extra for, last time, just to feel clean?",
+      "coach_tip": "Offer the plain price with the suspicious part removed. Accept neither.",
+      "best_rationale": "It honors the preference, locates the trick piece, illuminates a discount that was doing all the work, and offers plain or neither.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "Paying more to feel clean is how careful people fund the trick they were avoiding, because the higher price has its own padding. Take the lower one and read it. I will sit with you. The feeling will pass. Do not buy the expensive comfort. The deal is the lower number.",
+          "rationale": "It pushes the suspicious price. The best answer offers the plain price or neither."
+        },
+        {
+          "trap": "discounts",
+          "text": "If feeling tricked is the issue, I can make the lower price even cleaner so you do not have to pay more to relax. Tell me the fee that feels dirty and I will remove it and keep the discount. You can have both. I would rather you feel smart than merely safe.",
+          "rationale": "It tries to keep the discount and the feeling. The best answer removes the suspicious part and lets the plain price fail."
+        },
+        {
+          "trap": "defensive",
+          "text": "You would not be tricked, and paying more somewhere else is the actual trick. I am offended on behalf of a clear offer. The lower price is the honest one. Do not insult it by paying a competitor for a feeling. Take the deal. Your caution is being marketed to.",
+          "rationale": "It argues with the feeling. The best answer asks what they paid extra for last time just to feel clean."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "insurance"
+      ],
+      "difficulty": 3,
+      "objection": "Explain the catch in one sentence or I am out.",
+      "hidden_concern": "They are testing whether the seller can be brief, because length is where the catch hides.",
+      "best_response": "One sentence is the right length. If I need two, I am hiding. The catch is [one sentence: the real limit, exclusion, or ask]. If that sentence is enough to make you leave, leave. I would rather lose it here than in the policy. Do you want that sentence written under the price, or are you already out?",
+      "elim_beats": [
+        "One sentence is the right length. If I need two, I am hiding.",
+        "The catch is [one sentence: the real limit, exclusion, or ask].",
+        "If that sentence is enough to make you leave, leave. I would rather lose it here than in the policy.",
+        "Do you want that sentence written under the price, or are you already out?"
+      ],
+      "follow_up_question": "What sentence, if you had heard it sooner, would have saved you last time?",
+      "coach_tip": "Say one sentence and stop. Do not add a softer second sentence. Write it under the price if they stay.",
+      "best_rationale": "It accepts the length test, states the catch, illuminates leaving as success, and offers the sentence in writing or an exit.",
+      "wrong": [
+        {
+          "trap": "over_explains",
+          "text": "The only catch is that, like any policy, it has conditions, and if I unpack them you will see they are reasonable, so the one-sentence version would actually mislead you. Give me three minutes. The nuance is the honesty. You will not want to leave once you hear the shape. Let me start.",
+          "rationale": "It refuses the one sentence. The best answer says if it needs two sentences, the seller is hiding, and it lets them leave."
+        },
+        {
+          "trap": "defensive",
+          "text": "There is no catch, so the sentence is 'there is no catch,' and the test is a little hostile. I will not invent a flaw to satisfy a slogan. The policy is clean. Stay and read it. A demand for a catch assumes I have one. I do not.",
+          "rationale": "It uses the test as an insult. The best answer gives the real limit in one sentence and asks if they are already out."
+        },
+        {
+          "trap": "pressure",
+          "text": "The catch is waiting, because the rate is the good one and the sentence you want is in the brochure you can read after you enroll. Say you are in. I will write the limit in the email. One sentence later is the same sentence. Do not walk over a format.",
+          "rationale": "It enrolls first. The best answer writes the sentence under the price or accepts that they are out."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "travel"
+      ],
+      "difficulty": 3,
+      "objection": "The gift is the manipulation.",
+      "hidden_concern": "They have named the mechanism, and any delight about the gift will confirm it.",
+      "best_response": "A gift can be manipulation. I will not be delighted about it. What would make this gift clean, a stated cost, a no-strings version, or not taking it? The strings are [the real ask]. If those strings are the manipulation, do not take the gift. A paid trip with no meeting is the clean version, if you want one. Which do you want, the gift with the strings showing, the paid trip, or neither?",
+      "elim_beats": [
+        "A gift can be manipulation. I will not be delighted about it.",
+        "What would make this gift clean, a stated cost, a no-strings version, or not taking it?",
+        "The strings are [the real ask]. If those strings are the manipulation, do not take the gift. A paid trip with no meeting is the clean version, if you want one.",
+        "Which do you want, the gift with the strings showing, the paid trip, or neither?"
+      ],
+      "follow_up_question": "What gift have you accepted that you wish you had refused?",
+      "coach_tip": "Do not smile about the gift. State the strings. Offer a paid trip or neither.",
+      "best_rationale": "It agrees a gift can manipulate, locates a clean version, illuminates the strings, and offers three exits including neither.",
+      "wrong": [
+        {
+          "trap": "defensive",
+          "text": "A gift is not a manipulation, it is a promotion, and calling it that makes a simple perk sound sinister. The meeting is light. You are allowed to enjoy a deal. I am not working you. Take the trip. The suspicion is the exhausting part, not the gift.",
+          "rationale": "It defends the gift. The best answer does not act delighted and asks what gift they wish they had refused."
+        },
+        {
+          "trap": "pressure",
+          "text": "The gift is the only reason the trip is affordable, so refusing it on principle pays a tax to your suspicion. Take it, sit through the ask, and say no. You will have the vacation. Principle is expensive. I will note you as a reluctant guest. Book the gift.",
+          "rationale": "It tells them to endure the manipulation. The best answer offers the paid trip with no meeting, or neither."
+        },
+        {
+          "trap": "overpromises",
+          "text": "There is no string worth naming, and if you feel manipulated at any point I will undo the booking and pay the difference. Take the gift as a clean one. I will be the guarantee. You will not sit through a pitch. I promise the feeling will stay clean.",
+          "rationale": "It denies the strings. The best answer states them and lets the buyer choose the gift, the paid trip, or neither."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "home"
+      ],
+      "difficulty": 3,
+      "objection": "If I have to sit through something, say it now.",
+      "hidden_concern": "They are bracing for a table, a seminar, or a financing chat they did not request.",
+      "best_response": "You should hear it now, not at the kitchen table. The sit, if there is one, is [the real meeting, financing chat, or none]. If that is more than you want, we can do the work with no meeting, or we can not do the work. A surprise sit is the thing I will not do. Which is it, the stated sit, no meeting, or no job?",
+      "elim_beats": [
+        "You should hear it now, not at the kitchen table.",
+        "The sit, if there is one, is [the real meeting, financing chat, or none].",
+        "If that is more than you want, we can do the work with no meeting, or we can not do the work. A surprise sit is the thing I will not do.",
+        "Which is it, the stated sit, no meeting, or no job?"
+      ],
+      "follow_up_question": "What have you been sat through that you are trying not to repeat?",
+      "coach_tip": "Say the meeting now, including if there is none. Do not save it for the kitchen.",
+      "best_rationale": "It discloses the sit up front, names it, illuminates a surprise sit as forbidden, and offers no meeting or no job.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "There is a short financing conversation because that is how the payment works, and it is easier to do it after you have seen the quote than to warn you like it is a trap. Sit for it at the end. It is fifteen minutes. You will want the number. Do not make me spoil a good quote with a warning.",
+          "rationale": "It saves the sit for the end. The best answer says it now and offers no meeting or no job."
+        },
+        {
+          "trap": "defensive",
+          "text": "I do not make people sit through presentations, and the question assumes a timeshare. This is a repair. You will not be pitched. I am almost insulted. Let us look at the work. The suspicion does not fit the trade. You can relax.",
+          "rationale": "It is insulted instead of stating the sit. The best answer names the meeting or says there is none."
+        },
+        {
+          "trap": "generic",
+          "text": "Nothing painful, I promise. We will keep any conversation short and relevant. You are in control. If something feels long, say so. Let us just get into the estimate. It will be straightforward.",
+          "rationale": "It promises brevity without saying what the conversation is. The best answer asks what they have been sat through and names this sit now."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "network"
+      ],
+      "difficulty": 3,
+      "objection": "Do not tell me this is a limited miracle.",
+      "hidden_concern": "Scarcity plus a big claim is the pattern they are refusing, and any countdown will end the talk.",
+      "best_response": "Then I will not call it limited, and I will not call it a miracle. What claim did you hear that was too big? The plain version is a product you can buy or not buy. It is not a limited seat and it is not income. If the plain version is dull, that is useful information. Do you want the dull version, or are you done?",
+      "elim_beats": [
+        "Then I will not call it limited, and I will not call it a miracle.",
+        "What claim did you hear that was too big?",
+        "The plain version is a product you can buy or not buy. It is not a limited seat and it is not income. If the plain version is dull, that is useful information.",
+        "Do you want the dull version, or are you done?"
+      ],
+      "follow_up_question": "What limited miracle have you been offered that was neither?",
+      "coach_tip": "Drop limited and miracle. Offer a dull product choice. No countdown and no income.",
+      "best_rationale": "It retires both words, locates the too-big claim, illuminates a plain product, and allows being done.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "It is not a miracle, and it is actually limited, so I would separate the two and still tell you the date. The seat is the scarce part. The product is ordinary and good. Do not throw out the deadline because the advertising was loud. Enroll in the ordinary version today. The date is the only hype I will keep.",
+          "rationale": "It keeps the deadline. The best answer will not call it limited and will not call it a miracle."
+        },
+        {
+          "trap": "overpromises",
+          "text": "The results are unusual enough that people use big words, and I understand why you hate them. Let me show the income quietly instead. No miracle, just the numbers. You will see why the language happens. Stay for the quiet version. It is still special.",
+          "rationale": "It swaps in a quiet income claim. The best answer says it is not income and offers a dull buy-or-not choice."
+        },
+        {
+          "trap": "defensive",
+          "text": "I did not say miracle, and I do not like the word either. The offer is straightforward. You are reacting to other people. Let me continue without the label. The eye-roll is about the industry. I am the exception. Hear the rest of it.",
+          "rationale": "It claims to be the exception and continues. The best answer asks what claim was too big and lets them be done."
+        }
+      ]
+    }
+  ]
+}

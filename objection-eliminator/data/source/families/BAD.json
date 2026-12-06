@@ -1,0 +1,720 @@
+{
+  "family": {
+    "what_the_buyer_needs": "A buyer with a scar needs the specific failure named, a difference they can check, and no promise that this time will feel better.",
+    "elim_playbook": {
+      "empathize": "Call the last experience frustrating. Do not defend a stranger or rush past the story.",
+      "locate": "Ask which part bothered them more. Two failures are often tangled.",
+      "illuminate": "A thing you can vet line by line is different from how a person behaves when something breaks. Separate them.",
+      "move_forward": "Offer to show how you would handle the part that hurt, and let them decide it is not enough."
+    },
+    "coach_tip": "Ask which part bothered them more before you say you are different.",
+    "avoid": [
+      "Saying 'we are not them' before hearing the story",
+      "Promising the feeling will be different",
+      "Treating the scar as a stall"
+    ]
+  },
+  "objections": [
+    {
+      "seed": true,
+      "industries": [
+        "travel"
+      ],
+      "difficulty": 2,
+      "objection": "The last travel agent booked us into a terrible hotel and then never called back.",
+      "hidden_concern": "The trip failed twice: the place was wrong, and they were alone when it was wrong.",
+      "best_response": "That is frustrating, especially on a trip you had been looking forward to. It sounds like two things went wrong, the hotel pick and the follow-through. Which bothered you more? A hotel is something we can vet together, line by line, but being left on your own is about how someone works. Want me to show you how I would stay in touch from booking until you are home?",
+      "elim_beats": [
+        "That is frustrating, especially on a trip you had been looking forward to.",
+        "It sounds like two things went wrong, the hotel pick and the follow-through. Which bothered you more?",
+        "A hotel is something we can vet together, line by line, but being left on your own is about how someone works.",
+        "Want me to show you how I would stay in touch from booking until you are home?"
+      ],
+      "follow_up_question": "What does great communication look like to you while you are traveling?",
+      "coach_tip": "Separate the hotel from the silence. Ask which bothered them more. Then show the contact plan, and let them reject it.",
+      "best_rationale": "It names the frustration, locates hotel versus abandonment, illuminates vetting versus behavior, and offers a contact plan they can refuse.",
+      "wrong": [
+        {
+          "trap": "defensive",
+          "text": "I would never book that hotel, and I always call back, so this is not the same relationship. You got a bad agent. I am careful. Let me rebuild the trip and you will feel the difference. Do not punish a profession for one person. Book with me. The last one is not the pattern.",
+          "rationale": "It says it is different before asking which part hurt. The best answer asks whether the hotel or the silence bothered them more, and shows a contact plan they can reject."
+        },
+        {
+          "trap": "overpromises",
+          "text": "That will not happen with me. I will call you every day of the trip and move you if the hotel is wrong, no questions. You will not be alone. I promise the feeling. Let us book the repair trip. I do not disappear. Consider it guaranteed.",
+          "rationale": "It promises a feeling and a rescue. The best answer asks what great communication looks like to them and does not guarantee the feeling."
+        },
+        {
+          "trap": "pressure",
+          "text": "The way out of a bad trip is a good one, and waiting will keep the story in charge. Let me book a refundable replacement this week. Action is the healing. You can vet as we go. Do not let one agent retire you from travel. Say yes to the next plan.",
+          "rationale": "It uses the scar as urgency. The best answer lets them decide the contact plan is not enough."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "general"
+      ],
+      "difficulty": 1,
+      "objection": "I had a bad experience with this kind of company.",
+      "hidden_concern": "The category is guilty, and a cheerful contrast will sound like the same category.",
+      "best_response": "A bad experience with this kind of company is a reason to go slow. What did they do, specifically? If I cannot show you a concrete difference from that, you should not hire the category, including me. Tell me the specific part. If I start defending before you finish, stop me.",
+      "elim_beats": [
+        "A bad experience with this kind of company is a reason to go slow.",
+        "What did they do, specifically?",
+        "If I cannot show you a concrete difference from that, you should not hire the category, including me.",
+        "Tell me the specific part. If I start defending before you finish, stop me."
+      ],
+      "follow_up_question": "What would you need to see so this was not a repeat?",
+      "coach_tip": "Ask what they did, specifically. Invite the buyer to stop you if you defend too early.",
+      "best_rationale": "It slows down, locates the specific act, illuminates a concrete difference, and gives them permission to stop a defense.",
+      "wrong": [
+        {
+          "trap": "defensive",
+          "text": "We are not that kind of company, and the category gets blamed for the worst actors. I can tell you our values. You will hear the difference. Do not let one story indict everyone. Give me a fair look. The good ones are tired of the bad ones too.",
+          "rationale": "It defends the category. The best answer asks what they would need to see so this was not a repeat, and invites them to stop a premature defense."
+        },
+        {
+          "trap": "generic",
+          "text": "I am sorry that happened. We try to do it right. Give us a chance to show you. A lot of people come in cautious and leave fine. The next experience can be the good one. Let us start small.",
+          "rationale": "It asks for a chance without the specific. The best answer says if it cannot show a concrete difference, they should not hire the category."
+        },
+        {
+          "trap": "guilt_shame",
+          "text": "Holding every company responsible for one bad actor is how you stay stuck with the problem. You can be careful without being closed. I would not let a scar make the decision. Hear me out. The refusal is costing you the fix.",
+          "rationale": "It shames the scar. The best answer calls the scar a reason to go slow."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "insurance"
+      ],
+      "difficulty": 1,
+      "objection": "The last claim was a nightmare.",
+      "hidden_concern": "The product is judged at the claim, and a sales conversation that skips that day is not about the product.",
+      "best_response": "A nightmare claim is the part that matters. I am sorry that was yours. What made it a nightmare, the denial, the delay, or how you were treated? If I cannot say how a claim here would be different in that exact way, you should stay away. I will not promise a painless claim. Which of the three was it?",
+      "elim_beats": [
+        "A nightmare claim is the part that matters. I am sorry that was yours.",
+        "What made it a nightmare, the denial, the delay, or how you were treated?",
+        "If I cannot say how a claim here would be different in that exact way, you should stay away. I will not promise a painless claim.",
+        "Which of the three was it?"
+      ],
+      "follow_up_question": "What did you need someone to do in the first day of that claim?",
+      "coach_tip": "Ask denial, delay, or treatment. Do not promise a painless claim.",
+      "best_rationale": "It centers the claim, locates the kind of nightmare, illuminates an unprovable promise, and asks them to pick the failure.",
+      "wrong": [
+        {
+          "trap": "overpromises",
+          "text": "Our claims are smooth, and you will not relive that. I will personally watch it if you ever file. The nightmare is why people switch. Switch. I do not run people through mazes. Consider the next claim handled.",
+          "rationale": "It promises a smooth claim and a personal watch. The best answer asks what they needed in the first day and will not promise painless."
+        },
+        {
+          "trap": "defensive",
+          "text": "Claims are hard everywhere, and one nightmare does not mean the product failed. You may have hit an edge case. Let me explain how claims usually go. The usual path is the fair comparison. Do not judge the industry by the worst file.",
+          "rationale": "It minimizes the file. The best answer asks whether it was the denial, the delay, or the treatment."
+        },
+        {
+          "trap": "pressure",
+          "text": "The longer you wait to switch, the longer you are with the company that hurt you. Move the policy this week. A new card in your wallet is the clean break. Do not research your way back into the same delay. Bind it.",
+          "rationale": "It uses the nightmare as a deadline. The best answer lets them stay away if the difference is not specific."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "home"
+      ],
+      "difficulty": 1,
+      "objection": "The last contractor disappeared.",
+      "hidden_concern": "Payment and absence are tied together, and a new deposit feels like funding another disappearance.",
+      "best_response": "Disappearing after the work starts is a serious failure. I get why a deposit sounds bad. Did they vanish after being paid, or after a problem they did not want to face? You should only pay as finished work appears. If I cannot write that, do not hire me. Want the payment tied to what you can see, before any money moves?",
+      "elim_beats": [
+        "Disappearing after the work starts is a serious failure. I get why a deposit sounds bad.",
+        "Did they vanish after being paid, or after a problem they did not want to face?",
+        "You should only pay as finished work appears. If I cannot write that, do not hire me.",
+        "Want the payment tied to what you can see, before any money moves?"
+      ],
+      "follow_up_question": "How much had you paid when they stopped showing up?",
+      "coach_tip": "Tie pay to work you can see. Ask how much they had paid when the contractor vanished.",
+      "best_rationale": "It takes the disappearance seriously, locates money versus avoidance, illuminates pay-as-you-see, and withholds money until that is written.",
+      "wrong": [
+        {
+          "trap": "defensive",
+          "text": "I do not disappear, and I am not the contractor who took the money. My reviews say I finish. A deposit is still how jobs start. You can ask around. I should not have to work for free because someone else ran. Sign the normal deposit.",
+          "rationale": "It asks for a normal deposit. The best answer wants payment tied to visible work before any money moves."
+        },
+        {
+          "trap": "overpromises",
+          "text": "I will not vanish, and if I did you would get every dollar back the same week, so the risk is gone. Pay the deposit. I stake the company on finishing. You will see me until the last day. That is the difference. Let us schedule.",
+          "rationale": "It promises a refund and a presence. The best answer asks how much they had paid when the work stopped and writes pay against what they can see."
+        },
+        {
+          "trap": "pressure",
+          "text": "The longer the job sits, the more the house pays for their disappearance. Hire a finisher this month. I can start on a standard deposit and a handshake. Waiting for a perfect contract is how the hole stays. Book the crew.",
+          "rationale": "It rushes a standard deposit. The best answer says if the pay schedule cannot be written, do not hire them."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "auto"
+      ],
+      "difficulty": 1,
+      "objection": "The last car purchase felt like a trick.",
+      "hidden_concern": "The paperwork is where the trick lived, and a friendly new desk sounds like the setup.",
+      "best_response": "A purchase that felt like a trick should make you suspicious of the next desk. That is fair. Where did the trick show up, the payment, a fee, or something added after you thought you were done? We can look at that line on paper before you sit down to buy. If the line is slippery, do not buy the car. Want to start with the line that tricked you last time?",
+      "elim_beats": [
+        "A purchase that felt like a trick should make you suspicious of the next desk. That is fair.",
+        "Where did the trick show up, the payment, a fee, or something added after you thought you were done?",
+        "We can look at that line on paper before you sit down to buy. If the line is slippery, do not buy the car.",
+        "Want to start with the line that tricked you last time?"
+      ],
+      "follow_up_question": "What number changed between the conversation and the signature?",
+      "coach_tip": "Start with the line that moved. Do not start with rapport. If it is slippery, say do not buy.",
+      "best_rationale": "It blesses the suspicion, locates the trick, illuminates paper before the sit-down, and leads with the old line.",
+      "wrong": [
+        {
+          "trap": "defensive",
+          "text": "This desk does not trick people, and I am not going to wear a stranger's paperwork. The deal will be clear. You can relax. Ask around the store. I would not last if I played games. Let us find the car and do the numbers the right way.",
+          "rationale": "It asks them to relax. The best answer starts with the number that changed last time."
+        },
+        {
+          "trap": "pressure",
+          "text": "The way to replace a bad deal is a clean one today, while the car you like is here. I will be transparent. You have my word. Do not let the last store drive this visit. Sit down. A good pencil fixes the memory.",
+          "rationale": "It rushes the pencil. The best answer says if the line is slippery, do not buy the car."
+        },
+        {
+          "trap": "generic",
+          "text": "Sorry the last one felt dirty. We can do better. Take a look around and we will talk numbers when you are ready. No tricks here. You will see. Enjoy the car first.",
+          "rationale": "It leads with the car. The best answer leads with the line that tricked them."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "network"
+      ],
+      "difficulty": 1,
+      "objection": "A salesperson burned me.",
+      "hidden_concern": "The burn was personal, and any enthusiasm will sound like the same person in a new shirt.",
+      "best_response": "Being burned by a person is different from disliking a product. I am sorry. What did they do, push you, hide a cost, or use a friendship? I will not do that thing. If this only works by pressure or by a story about income, it is not something you should touch. Do you want to tell me the move they used, or stop here?",
+      "elim_beats": [
+        "Being burned by a person is different from disliking a product. I am sorry.",
+        "What did they do, push you, hide a cost, or use a friendship?",
+        "I will not do that thing. If this only works by pressure or by a story about income, it is not something you should touch.",
+        "Do you want to tell me the move they used, or stop here?"
+      ],
+      "follow_up_question": "What sentence did they use that you still hear?",
+      "coach_tip": "Ask for the sentence they still hear. Do not get enthusiastic. No income story.",
+      "best_rationale": "It separates person from product, locates the move, illuminates pressure and income as disqualifying, and allows a stop.",
+      "wrong": [
+        {
+          "trap": "defensive",
+          "text": "I am not that salesperson, and it stings to be put in their clothes. My approach is soft. You will feel it. Do not transfer the burn. Give me ten minutes. The product is separate. I am careful with people.",
+          "rationale": "It asks for ten minutes of feeling. The best answer asks what sentence they still hear and will stop if they want."
+        },
+        {
+          "trap": "overpromises",
+          "text": "You will not get burned here, and the income side is the part they hid, which I will show honestly. People recover from a bad seller by meeting a good one. I am the good one. Stay. The next chapter is better. You will see the numbers without the trick.",
+          "rationale": "It offers income as the honest version. The best answer says if it only works by pressure or an income story, they should not touch it."
+        },
+        {
+          "trap": "pressure",
+          "text": "The burn is why you should see a straight version now, before the story hardens. Let me show the product and the start. Avoidance is the scar talking. Five minutes. You can leave if I sound like them. I will not. Sit.",
+          "rationale": "It uses the scar to keep them. The best answer lets them stop here."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "realestate"
+      ],
+      "difficulty": 1,
+      "objection": "The last house sale was miserable.",
+      "hidden_concern": "The process, not the house, is what they remember, and a new agent who rushes will replay it.",
+      "best_response": "A miserable sale is a reason to be picky about the next process. What made it miserable, the surprises, the people, or the way it ended? We can design the next one around that, and if I cannot prevent the part that hurt, you should not list with me. Which part was it?",
+      "elim_beats": [
+        "A miserable sale is a reason to be picky about the next process.",
+        "What made it miserable, the surprises, the people, or the way it ended?",
+        "We can design the next one around that, and if I cannot prevent the part that hurt, you should not list with me.",
+        "Which part was it?"
+      ],
+      "follow_up_question": "What would you want an agent to do in the week it goes wrong?",
+      "coach_tip": "Ask what they want in the week it goes wrong. Do not promise a smooth sale.",
+      "best_rationale": "It respects the misery, locates surprises versus people versus the ending, illuminates prevention as a test, and lets them not list.",
+      "wrong": [
+        {
+          "trap": "overpromises",
+          "text": "This sale will not be miserable. I run a calm process and I do not do surprises. You will feel taken care of from listing to close. That is the repair. Sign the listing. I will not let it become the last one. Consider the tone guaranteed.",
+          "rationale": "It promises the feeling. The best answer asks what they would want in the week it goes wrong and does not promise smooth."
+        },
+        {
+          "trap": "pressure",
+          "text": "Miserable sales happen and the market will not wait for you to feel ready. List it and I will handle the tone. Delay is how the last story keeps costing you. The house is ready even if you are tender. Sign. We will go gently and quickly.",
+          "rationale": "It lists them while they are tender. The best answer says if the painful part cannot be prevented, they should not list with this agent."
+        },
+        {
+          "trap": "generic",
+          "text": "I hate that the last one was hard. Sales can be better. I would love to be the better one. Let us look at the house and talk timeline. You will get a different energy. I am easy to work with.",
+          "rationale": "It offers energy. The best answer asks whether it was the surprises, the people, or the ending."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "travel"
+      ],
+      "difficulty": 1,
+      "objection": "I do not want to be stranded again.",
+      "hidden_concern": "The last trip ended with them alone, and a new booking is a chance to be left that way again.",
+      "best_response": "Not wanting to be stranded again is a fair line to draw. What did stranded look like, a missed connection, a hotel, or nobody answering? If I cannot say who answers when that happens, you should keep booking in the way that felt safer. Which of those three is the one you are protecting against?",
+      "elim_beats": [
+        "Not wanting to be stranded again is a fair line to draw.",
+        "What did stranded look like, a missed connection, a hotel, or nobody answering?",
+        "If I cannot say who answers when that happens, you should keep booking in the way that felt safer.",
+        "Which of those three is the one you are protecting against?"
+      ],
+      "follow_up_question": "Who did you try to reach, and what happened?",
+      "coach_tip": "Ask who they tried to reach. Do not promise they will never be stranded. Name who answers.",
+      "best_rationale": "It honors the line, locates the kind of stranding, illuminates an unnamed answerer, and lets them keep the safer way.",
+      "wrong": [
+        {
+          "trap": "overpromises",
+          "text": "You will not be stranded with me. I answer. I move hotels. I rebuild connections. That is the job. Book the trip and retire the fear. I do not leave people. Consider the last agent the exception and this one the rule.",
+          "rationale": "It promises they will not be stranded. The best answer asks who they tried to reach and names who answers, without a guarantee."
+        },
+        {
+          "trap": "pressure",
+          "text": "The way to stop being the person who got stranded is to travel again with someone competent. The next departure is the repair. Do not design your life around one airport. Send the dates. I will watch them. Action is the opposite of stranded.",
+          "rationale": "It uses the fear to book. The best answer lets them keep booking the way that felt safer."
+        },
+        {
+          "trap": "defensive",
+          "text": "Stranding is the airline, not the agent, and I should not inherit a delay I did not cause. I am reachable during business hours. That is professional. Book the fare. You will have a number. The last silence was a bad person, not a reason to doubt the category.",
+          "rationale": "It limits reachability to business hours and blames the airline. The best answer asks what stranded looked like and who they tried to reach."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "general"
+      ],
+      "difficulty": 2,
+      "objection": "They overpromised and underdelivered.",
+      "hidden_concern": "The gap between the sentence and the result is the scar, and a new promise is the trigger.",
+      "best_response": "Overpromising is the part I should not repeat, even a little. What did they promise that did not show up? I will not promise that. If I cannot do a smaller, specific thing, I will say I cannot. A modest truth is the difference. Want me to say what I will not promise, out loud?",
+      "elim_beats": [
+        "Overpromising is the part I should not repeat, even a little.",
+        "What did they promise that did not show up?",
+        "I will not promise that. If I cannot do a smaller, specific thing, I will say I cannot. A modest truth is the difference.",
+        "Want me to say what I will not promise, out loud?"
+      ],
+      "follow_up_question": "Which sentence was the one that did not come true?",
+      "coach_tip": "Say what you will not promise. Ask for the sentence that failed. Do not replace it with a bigger one.",
+      "best_rationale": "It refuses a new promise, locates the failed sentence, illuminates modest truth, and says the non-promise out loud.",
+      "wrong": [
+        {
+          "trap": "overpromises",
+          "text": "I deliver what I say, so the promise can be big and still be safe. You will get the result they described. That is the difference. Let me say the same sentence and mean it. Watch. The delivery is the brand. Sign for the result.",
+          "rationale": "It repeats the big promise. The best answer asks which sentence did not come true and says what it will not promise."
+        },
+        {
+          "trap": "defensive",
+          "text": "Underdelivery is a them problem, and my clients would tell you the work matches the words. I should not have to shrink a true promise because someone else was loose. Hear the full version. It is accurate. Do not make me whisper a result I can hit.",
+          "rationale": "It keeps the full promise. The best answer offers a modest truth."
+        },
+        {
+          "trap": "pressure",
+          "text": "The way to answer underdelivery is to start and watch me deliver, not to negotiate the words forever. A small deposit starts the proof. You will see it this month. Words are cheap until there is a job. Start the job.",
+          "rationale": "It asks them to fund the proof. The best answer says the non-promise out loud before any start."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "insurance"
+      ],
+      "difficulty": 2,
+      "objection": "I am still angry.",
+      "hidden_concern": "The anger is current, and a sales process that steps over it will become part of the injury.",
+      "best_response": "Then we should not step over the anger. It is still in the room. Do you want to say what happened, or do you want the anger left alone and the product conversation stopped? I can listen without turning the story into a reason to buy. If the story becomes a pitch, you should stop me. Which do you want, to tell it, or to stop?",
+      "elim_beats": [
+        "Then we should not step over the anger. It is still in the room.",
+        "Do you want to say what happened, or do you want the anger left alone and the product conversation stopped?",
+        "I can listen without turning the story into a reason to buy. If the story becomes a pitch, you should stop me.",
+        "Which do you want, to tell it, or to stop?"
+      ],
+      "follow_up_question": "What do people usually do with your anger that makes it worse?",
+      "coach_tip": "Do not convert the story into a pitch. Ask what makes the anger worse. Offer to stop.",
+      "best_rationale": "It leaves the anger in the room, locates telling versus stopping, illuminates a pitch as further injury, and lets them stop.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "Anger is a sign you are ready to move, and staying angry at the old company is expensive. Let me channel it into a switch. You will feel better when the old card is cancelled. Tell me the short version and we bind. Action cools it.",
+          "rationale": "It uses the anger. The best answer asks what people do with the anger that makes it worse, and will not turn the story into a buy."
+        },
+        {
+          "trap": "generic",
+          "text": "I am sorry you are still angry. That is valid. Whenever you are ready, we can look at options. No rush. Healing takes time. I am here. A better company might help.",
+          "rationale": "It ties a better company to the healing. The best answer offers telling the story or stopping, with no product attached."
+        },
+        {
+          "trap": "guilt_shame",
+          "text": "Staying angry keeps you in the old policy, which is the opposite of what the anger wants. You can be mad and still move. I would not let the feeling be the strategy. Hear a calmer option. The grudge is the cost. Drop it into a new plan.",
+          "rationale": "It tells them to drop the grudge. The best answer lets them leave the anger alone and stop the product conversation."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "home"
+      ],
+      "difficulty": 2,
+      "objection": "The repair made it worse.",
+      "hidden_concern": "They paid to be damaged, and a new scope sounds like another chance to lose.",
+      "best_response": "A repair that made it worse is a hard thing to pay for twice. I am sorry. What got worse, the original problem or something next to it? I will not touch it unless we write what done looks like and what happens if it gets worse again. If I cannot write the second part, do not hire me. Want that written before I look, or do you want me to leave it alone?",
+      "elim_beats": [
+        "A repair that made it worse is a hard thing to pay for twice. I am sorry.",
+        "What got worse, the original problem or something next to it?",
+        "I will not touch it unless we write what done looks like and what happens if it gets worse again. If I cannot write the second part, do not hire me.",
+        "Want that written before I look, or do you want me to leave it alone?"
+      ],
+      "follow_up_question": "What did the last person say when you told them it was worse?",
+      "coach_tip": "Write what happens if it gets worse again. Ask what the last person said. Offer to leave it alone.",
+      "best_rationale": "It honors the double loss, locates the damage, illuminates an unwritten consequence, and allows leaving it alone.",
+      "wrong": [
+        {
+          "trap": "overpromises",
+          "text": "I will fix what they worsened and I will not make it worse, full stop. You will not pay twice for the same pain. I guarantee the direction. Let me open it up. The repair is how this ends. I am not them.",
+          "rationale": "It guarantees direction. The best answer writes the consequence before looking, or leaves it alone."
+        },
+        {
+          "trap": "defensive",
+          "text": "A lot of so-called worse is the old problem finally being visible, and the last contractor may have been mid-job. Let me diagnose before we tell a story. I am not here to insult them. I am here to see the wall. Book the look. The narrative can wait.",
+          "rationale": "It reopens the wall before the terms. The best answer asks what the last person said when told it was worse."
+        },
+        {
+          "trap": "pressure",
+          "text": "Worse does not get better by waiting, and the next season will charge you. Hire the correction now. I will be careful. Careful is the difference. A written novel of terms will not dry the wall. Start. We can note the risks on site.",
+          "rationale": "It starts before the writing. The best answer offers to leave it alone."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "auto"
+      ],
+      "difficulty": 2,
+      "objection": "I was talked into add-ons I did not want.",
+      "hidden_concern": "The menu of extras is the scene of the last trick, and a friendly finance chat is the same room.",
+      "best_response": "Add-ons you did not want are a real way to feel tricked. Which one was the one you still resent? We can look at the car with that menu closed. If an extra is not something you asked for, it does not go on the page. Want to name the resented one so I do not even offer it?",
+      "elim_beats": [
+        "Add-ons you did not want are a real way to feel tricked.",
+        "Which one was the one you still resent?",
+        "We can look at the car with that menu closed. If an extra is not something you asked for, it does not go on the page.",
+        "Want to name the resented one so I do not even offer it?"
+      ],
+      "follow_up_question": "At what moment did you realize the add-on was in the payment?",
+      "coach_tip": "Close the menu. Ask the moment they realized it was in the payment. Do not offer the resented extra.",
+      "best_rationale": "It names the trick, locates the extra, illuminates a closed menu, and bans the resented offer.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "Some add-ons are the ones people regret declining, so let me show the menu fast and you can say no. A closed menu is how you miss the warranty. I will be brief. Brief is not the last time. Glance and initial the ones you want. The car is the main event.",
+          "rationale": "It opens the menu. The best answer asks them to name the resented one so it is not offered."
+        },
+        {
+          "trap": "defensive",
+          "text": "I do not talk people into products, and a menu is just information. You are free to decline. The last desk was the problem. Look at the list like an adult. I will not be hurt. Information is not pressure. Then we sign the car.",
+          "rationale": "It calls the menu information. The best answer keeps the menu closed unless they ask."
+        },
+        {
+          "trap": "discounts",
+          "text": "If the add-ons were the pain, I can discount the car so the extras feel like they were free last time and absent this time. You will feel the repair in the payment. Let me build a clean pencil. No menu. The discount is the apology.",
+          "rationale": "It uses a discount as the apology. The best answer asks the moment they realized the add-on was in the payment, and leaves it off."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "network"
+      ],
+      "difficulty": 2,
+      "objection": "They used my friends.",
+      "hidden_concern": "The product became a tax on relationships, and any new conversation sounds like another list.",
+      "best_response": "Using your friends is a serious thing to do to you. I will not ask for them. What did they have you say, or do, to people you care about? You can look at a product without a list of names. If there is no product you want for yourself, we stop. There is no income in a friendship. Do you want to stop, or talk only about something you would use yourself?",
+      "elim_beats": [
+        "Using your friends is a serious thing to do to you. I will not ask for them.",
+        "What did they have you say, or do, to people you care about?",
+        "You can look at a product without a list of names. If there is no product you want for yourself, we stop. There is no income in a friendship.",
+        "Do you want to stop, or talk only about something you would use yourself?"
+      ],
+      "follow_up_question": "Which relationship do you still feel awkward about?",
+      "coach_tip": "Do not ask for names. Ask which relationship still feels awkward. Offer a personal product or a stop. No income.",
+      "best_rationale": "It names the harm, locates the script they were given, illuminates friendships as off limits, and offers a stop.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "Sharing with friends is optional and also how it works, so a softer script is the repair for the last experience. You will not use people. You will offer. I will write the gentle version. Try three. The last person was clumsy. You can be different.",
+          "rationale": "It asks for three people. The best answer will not ask for friends and says there is no income in a friendship."
+        },
+        {
+          "trap": "defensive",
+          "text": "I do not use people, and a product recommendation is not using them. The last seller was greedy. Mine is a favor. You can tell the story better. Do not swear off everyone you know because one person was clumsy. Hear the difference.",
+          "rationale": "It reframes using friends as a favor. The best answer asks which relationship still feels awkward."
+        },
+        {
+          "trap": "overpromises",
+          "text": "Your friends will thank you this time, so the awkwardness was the seller, not the act. I will show you how it lands well. The relationships improve. That is the opposite of last time. Stay for the method. You will want to tell them.",
+          "rationale": "It promises the friendships improve. The best answer offers stopping, or a product they would use themselves, with no list."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "realestate"
+      ],
+      "difficulty": 2,
+      "objection": "The listing photos were a lie.",
+      "hidden_concern": "They walked into a house that did not exist, and the next set of photos is guilty.",
+      "best_response": "Photos that lie are a real betrayal of a Saturday. What was the lie, the light, the size, or a problem the picture hid? We can look for that problem first, in person, before I talk about anything pretty. If I lead with photos, stop me. What should we check in the first five minutes?",
+      "elim_beats": [
+        "Photos that lie are a real betrayal of a Saturday.",
+        "What was the lie, the light, the size, or a problem the picture hid?",
+        "We can look for that problem first, in person, before I talk about anything pretty. If I lead with photos, stop me.",
+        "What should we check in the first five minutes?"
+      ],
+      "follow_up_question": "What did you see in person that the photo had erased?",
+      "coach_tip": "Check the erased thing first. Invite them to stop you if you lead with photos.",
+      "best_rationale": "It honors the wasted Saturday, locates the kind of lie, illuminates photos as the wrong lead, and starts with a check.",
+      "wrong": [
+        {
+          "trap": "defensive",
+          "text": "My photos are accurate, and one bad listing should not indict the camera. Let me show you the gallery. You will see I do not hide. The house is what the pictures say. Do not arrive suspicious. The last agent was the editor.",
+          "rationale": "It leads with the gallery. The best answer asks what they saw in person that the photo erased, and checks that first."
+        },
+        {
+          "trap": "pressure",
+          "text": "Photos get you in the door and the house is the truth, so do not over-index on a bad shoot. This one will not last through a skeptical week. Tour it today. Your eyes will settle it. I will not debate the last photographer. The appointment is the proof.",
+          "rationale": "It rushes the tour. The best answer asks what to check in the first five minutes before anything pretty."
+        },
+        {
+          "trap": "generic",
+          "text": "Photos can disappoint. We will look carefully. I want you to trust what you see. Take your time on the next one. I will be honest. Let us set the tour and go in with open eyes.",
+          "rationale": "It sets a tour without naming the lie. The best answer asks whether it was the light, the size, or a hidden problem."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "travel"
+      ],
+      "difficulty": 2,
+      "objection": "Nobody called when the flight changed.",
+      "hidden_concern": "The failure was silence during a change, and a new booking without a contact plan is the same risk.",
+      "best_response": "Not being called when a flight changes is a lonely way to travel. What did you need in that hour, a new plan, or just a human who knew? I can tell you exactly when I would call and when I would not. If that plan is thin, do not book through me. Want the plan in writing before we look at flights?",
+      "elim_beats": [
+        "Not being called when a flight changes is a lonely way to travel.",
+        "What did you need in that hour, a new plan, or just a human who knew?",
+        "I can tell you exactly when I would call and when I would not. If that plan is thin, do not book through me.",
+        "Want the plan in writing before we look at flights?"
+      ],
+      "follow_up_question": "How did you find out the flight had changed?",
+      "coach_tip": "Write when you would call and when you would not. Ask how they found out. Let a thin plan kill the booking.",
+      "best_rationale": "It names the loneliness, locates a new plan versus a human, illuminates a written contact plan, and allows not booking.",
+      "wrong": [
+        {
+          "trap": "overpromises",
+          "text": "I will call you before you even see the airline text, every time, day or night. You will not be the last to know. That is the service. Book it. I watch the flights personally. Consider the silence impossible.",
+          "rationale": "It promises the impossible watch. The best answer writes when it would call and when it would not, and lets a thin plan end the booking."
+        },
+        {
+          "trap": "defensive",
+          "text": "Airlines change flights and the app is the notification, so a call is a courtesy, not the product. I am responsive when you call me. Do not expect a desk to beat an app. Book the good fare. You will have my number if you need it.",
+          "rationale": "It makes the silence their job. The best answer asks how they found out and puts the plan in writing first."
+        },
+        {
+          "trap": "pressure",
+          "text": "The fare will not wait for a communication policy. Book it and I will text you the plan tonight. You already know I am not the last agent. Silence is fixed by hiring a person. Hire the person. The flight is the deadline.",
+          "rationale": "It books before the plan. The best answer wants the plan before they look at flights."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "general"
+      ],
+      "difficulty": 3,
+      "objection": "You sound like the last person.",
+      "hidden_concern": "The voice is the trigger, and sounding caring will make it worse.",
+      "best_response": "Then I should sound different, starting now. Thank you for saying it. What am I saying that they said? I will drop that sentence. If I cannot talk about this without it, I am the same pitch, and you should leave. What should I stop saying?",
+      "elim_beats": [
+        "Then I should sound different, starting now. Thank you for saying it.",
+        "What am I saying that they said?",
+        "I will drop that sentence. If I cannot talk about this without it, I am the same pitch, and you should leave.",
+        "What should I stop saying?"
+      ],
+      "follow_up_question": "Which word was the one that made you sure?",
+      "coach_tip": "Drop the sentence they name. Do not add warmth. Ask which word made them sure.",
+      "best_rationale": "It changes course immediately, locates the repeated sentence, illuminates sameness as a reason to leave, and asks them to name the stop.",
+      "wrong": [
+        {
+          "trap": "defensive",
+          "text": "I am not the last person, and sounding professional is not a crime. A lot of careful people use similar words. Listen for the substance. The resemblance is your scar talking. I will not change a clear sentence to soothe a tone. Hear the offer.",
+          "rationale": "It keeps the sentence. The best answer asks which word made them sure and drops it."
+        },
+        {
+          "trap": "generic",
+          "text": "I can change my tone. I want you to feel safe. Let me soften it and keep going. We are on the same side. You will hear the difference if you stay. I am glad you told me.",
+          "rationale": "It softens and continues. The best answer says if it cannot talk without that sentence, the buyer should leave."
+        },
+        {
+          "trap": "pressure",
+          "text": "The last person spoiled the vocabulary, and we do not have time to invent a new one. The offer is different even if a sentence rhymes. Stay for the facts. Tone is the distraction. The facts are the break. Let us get back to the price.",
+          "rationale": "It returns to the pitch. The best answer asks what it should stop saying and stops."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "insurance"
+      ],
+      "difficulty": 3,
+      "objection": "I will not give a second company the same trust.",
+      "hidden_concern": "Trust was the thing that got spent, and a new company asking for it is the same request.",
+      "best_response": "You do not have to give a second company the same trust. I will not ask for it. What would you be willing to give instead, a small fact you can check, or nothing? A policy you cannot check without trusting me is a policy you should not buy. We can stay at the public record. Do you want that record, or nothing at all?",
+      "elim_beats": [
+        "You do not have to give a second company the same trust. I will not ask for it.",
+        "What would you be willing to give instead, a small fact you can check, or nothing?",
+        "A policy you cannot check without trusting me is a policy you should not buy. We can stay at the public record.",
+        "Do you want that record, or nothing at all?"
+      ],
+      "follow_up_question": "What trust did you give last time that you want back?",
+      "coach_tip": "Do not ask for trust. Offer a public record or nothing. Ask what trust they want back.",
+      "best_rationale": "It retires the trust request, locates a checkable fact, illuminates an uncheckable policy, and allows nothing.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "Trust is rebuilt by starting, not by withholding forever. Give this company a smaller yes. You will not be naive. You will be in motion. The small policy is the new trust. Bind a modest one. Waiting keeps you with the company that spent it.",
+          "rationale": "It asks for a smaller trust. The best answer offers a public record or nothing, and does not ask them to trust."
+        },
+        {
+          "trap": "guilt_shame",
+          "text": "Refusing every company because one spent your trust leaves you uncovered on principle. You can be bitter and still insured. I would not let the principle be the plan. Hear a careful option. The grudge is not coverage.",
+          "rationale": "It shames the refusal. The best answer asks what trust they gave last time that they want back."
+        },
+        {
+          "trap": "overpromises",
+          "text": "You can trust this one specifically, and I will earn it fast. We are built for people who got burned. Give me the story and the application. I will not spend it. The difference is cultural. You will feel the trust return.",
+          "rationale": "It asks for the story and the application. The best answer stays at the public record or stops."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "home"
+      ],
+      "difficulty": 3,
+      "objection": "Do not tell me you are different until I say how.",
+      "hidden_concern": "Difference is their conclusion to reach, and a seller who claims it first has already lost.",
+      "best_response": "I will not tell you I am different until you say how. What would different have to include? If I cannot meet the how, I am not different, and I should say that instead of pitching around it. Tell me the how. I will answer only that.",
+      "elim_beats": [
+        "I will not tell you I am different until you say how.",
+        "What would different have to include?",
+        "If I cannot meet the how, I am not different, and I should say that instead of pitching around it.",
+        "Tell me the how. I will answer only that."
+      ],
+      "follow_up_question": "What did the last person claim was different that was not?",
+      "coach_tip": "Wait for their how. Answer only that. Do not claim difference first.",
+      "best_rationale": "It yields the word different, locates their test, illuminates a failed claim, and limits the answer.",
+      "wrong": [
+        {
+          "trap": "defensive",
+          "text": "I am different, and waiting for you to define it is a stall I do not need. My process, my warranty, and my crew are the how. Let me show those. You will recognize the difference. I am not going to pretend I might be the same. Look at the work.",
+          "rationale": "It claims difference first. The best answer waits for their how and answers only that."
+        },
+        {
+          "trap": "pressure",
+          "text": "Different shows up on the job, so hire the start and judge the how in the first week. Definitions are a delay. I will let you cancel if the how is missing. The crew is the sentence. Book them. You can define it while they work.",
+          "rationale": "It starts before the definition. The best answer asks what the last person claimed was different that was not."
+        },
+        {
+          "trap": "generic",
+          "text": "I want to be different in the way you care about. Tell me, and I will also share how other clients describe it. Both can be true. We will land on a fit. I am listening. Then we can talk scope.",
+          "rationale": "It adds other clients' descriptions. The best answer answers only their how."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "travel"
+      ],
+      "difficulty": 3,
+      "objection": "The bad trip is why I book alone now.",
+      "hidden_concern": "Solitude is the safety system, and a new agent is a request to take the safety away.",
+      "best_response": "Booking alone makes sense if the last trip left you on your own anyway. What part of booking alone is protecting you? You should keep that part. I am only useful if there is a piece you still do not want to carry, and I will not ask you to hand over the whole trip. Is there one piece, or should you keep booking alone?",
+      "elim_beats": [
+        "Booking alone makes sense if the last trip left you on your own anyway.",
+        "What part of booking alone is protecting you?",
+        "You should keep that part. I am only useful if there is a piece you still do not want to carry, and I will not ask you to hand over the whole trip.",
+        "Is there one piece, or should you keep booking alone?"
+      ],
+      "follow_up_question": "What piece, if any, do you still dread doing yourself?",
+      "coach_tip": "Let them keep booking alone. Ask if one piece is still dreadful. Do not ask for the whole trip.",
+      "best_rationale": "It honors solo booking, locates the protection, illuminates a partial handoff, and allows keeping the whole thing.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "Booking alone is how the bad trip stays in charge, and a good agent is the way back. Give me the next itinerary. You can approve every step. Control plus help is the repair. Do not do another trip as a referendum. Send the dates.",
+          "rationale": "It asks for the itinerary. The best answer lets them keep booking alone."
+        },
+        {
+          "trap": "guilt_shame",
+          "text": "Doing it alone to avoid being hurt again is a lonely kind of safety, and you deserve a trip you do not have to white-knuckle. Let someone competent carry it. The independence is the scar. Put it down. I can hold the plan.",
+          "rationale": "It calls independence a scar. The best answer asks what piece they still dread and does not ask for the whole trip."
+        },
+        {
+          "trap": "overpromises",
+          "text": "With me you will not be alone and you will not be managed, so you can stop booking solo. I will mirror your style perfectly. You will forget the last trip. Hand it over. The safety is included. I do not disappear and I do not take control.",
+          "rationale": "It asks them to hand it over. The best answer says they should keep the part that protects them."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "auto"
+      ],
+      "difficulty": 3,
+      "objection": "I want the failure in writing before I hire anyone.",
+      "hidden_concern": "They want the bad case on paper, because the last good case was only verbal.",
+      "best_response": "The failure should be in writing. A verbal happy path is how the last one worked. Which failure do you want written, a breakdown, a fee, or someone not calling back? I will write what happens in that case, including what I will not do. If I cannot write it, do not hire me. Which failure goes on the page?",
+      "elim_beats": [
+        "The failure should be in writing. A verbal happy path is how the last one worked.",
+        "Which failure do you want written, a breakdown, a fee, or someone not calling back?",
+        "I will write what happens in that case, including what I will not do. If I cannot write it, do not hire me.",
+        "Which failure goes on the page?"
+      ],
+      "follow_up_question": "What was said out loud last time that never made it onto paper?",
+      "coach_tip": "Write the failure, including what you will not do. Ask what was said aloud and never put on paper.",
+      "best_rationale": "It puts the bad case on paper, locates which failure, illuminates a verbal happy path, and refuses the hire if it cannot be written.",
+      "wrong": [
+        {
+          "trap": "overpromises",
+          "text": "I will write that nothing goes wrong, which is stronger than a failure plan. You want protection and the protection is performance. The page can say I stand behind it. That covers the breakdown, the fee, and the call. Sign the stand-behind. It is the failure plan.",
+          "rationale": "It writes a slogan instead of the failure. The best answer asks what was said aloud and never put on paper, and writes the specific case."
+        },
+        {
+          "trap": "defensive",
+          "text": "Putting failure in writing is a gloomy way to start, and the contract already has the normal clauses. Read those later. I am not planning to fail. Let us pick the car. The happy path is the likely one. The clauses are standard.",
+          "rationale": "It postpones the page. The best answer says if it cannot write the failure, do not hire them."
+        },
+        {
+          "trap": "pressure",
+          "text": "We can add a sentence after you agree, because the car is the decision and the failure paragraph is legal. I will email it tonight. Do not lose the car to a paragraph. Sign. The writing will match what I just said. You have my word until the PDF lands.",
+          "rationale": "It signs before the writing. The best answer wants the failure on the page first."
+        }
+      ]
+    }
+  ]
+}

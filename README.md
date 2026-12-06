@@ -49,6 +49,22 @@ npm test
 npm run build
 ```
 
+## Objection Eliminator (private preview)
+
+The rehearsal gym lives at `/eliminator`. It is confidential until release.
+
+Deploy it only as a **private or password-protected** site. Do not publish it on the public web, do not list it in an app store, and do not turn off the noindex rules. `robots.txt` disallows `/eliminator`. Set `OE_PREVIEW_CODE` so the preview asks for a code. Leave the Supabase and Anthropic keys blank to run the demo: progress stays in the browser and spoken answers use the built-in rubric.
+
+```bash
+npm run objections
+npm run seed
+npm run dev
+```
+
+`npm run seed` checks that the library is 25 families and 500 objections, then upserts into Supabase when `NEXT_PUBLIC_SUPABASE_URL` and `SUPABASE_SERVICE_ROLE_KEY` are set. The SQL migration is `supabase/migrations/20261202120000_objection_eliminator.sql`. Stripe Checkout is intentionally not connected.
+
+Owner: No Time To Waste LLC, Troy, Michigan.
+
 ## On the podcast site
 
 When you are ready to add the button on notimetowastepodcast.com, point **100 Ways to Recognize Your Next** at this academy’s home page. This repo does not change the live podcast site.

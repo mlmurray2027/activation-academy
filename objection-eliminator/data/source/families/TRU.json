@@ -1,0 +1,720 @@
+{
+  "family": {
+    "what_the_buyer_needs": "A buyer who does not trust yet needs proof they can check without the seller in the room, a payment that follows the work, and permission to walk.",
+    "elim_playbook": {
+      "empathize": "Call the question a good one. They should ask it of anyone they hire.",
+      "locate": "Ask whether someone vanished before, and what a fair schedule would look like to them.",
+      "illuminate": "Name the real protection: milestones, a license or bond, reviews they can verify. Do not ask them to trust a feeling.",
+      "move_forward": "Offer the protection in writing before any further step. No is acceptable if the page is not enough."
+    },
+    "coach_tip": "Put the payment after the work. Invite them to verify you when you are not there.",
+    "avoid": [
+      "Asking them to trust you because you seem nice",
+      "Taking full payment before any work exists",
+      "Arguing with a past betrayal"
+    ]
+  },
+  "objections": [
+    {
+      "seed": true,
+      "industries": [
+        "home"
+      ],
+      "difficulty": 2,
+      "objection": "How do I know you won't just disappear after I pay?",
+      "hidden_concern": "They have paid someone who vanished, and a new deposit feels like the same door.",
+      "best_response": "Good question, and you should ask it of anyone you hire. Has someone vanished on you before? Here is what protects you: [your payment schedule tied to milestones] and [your license or bond]. You would only pay as the work gets done. Would it help to see that laid out in writing before we go any further?",
+      "elim_beats": [
+        "Good question, and you should ask it of anyone you hire.",
+        "Has someone vanished on you before?",
+        "Here is what protects you: [your payment schedule tied to milestones] and [your license or bond]. You would only pay as the work gets done.",
+        "Would it help to see that laid out in writing before we go any further?"
+      ],
+      "follow_up_question": "What would a fair payment schedule look like to you?",
+      "coach_tip": "Ask who vanished, then show milestone pay and the license in writing. Do not ask them to feel safe.",
+      "best_rationale": "It honors the question, locates the past disappearance, illuminates milestones and a license, and stops until the page exists.",
+      "wrong": [
+        {
+          "trap": "defensive",
+          "text": "I do not disappear, and I am sorry someone else did, but it is not fair to price my deposit as if I were them. I have been here [years in business] years. Ask the neighbors. My reputation is the protection. I need the deposit to start, and I am not going to apologize for a normal business. You will see.",
+          "rationale": "It defends the deposit. The best answer asks who vanished and puts the payment after the work, in writing, before going further."
+        },
+        {
+          "trap": "overpromises",
+          "text": "I will not disappear, and if I did you would get every dollar back the same day, so the risk is zero. You can pay the full amount and sleep. I stake my name on it. The writing is a formality. Let us start. I have never left a job.",
+          "rationale": "It promises a refund and a character it has not shown on paper. The best answer shows the milestone schedule and the license before any further step."
+        },
+        {
+          "trap": "pressure",
+          "text": "If we wait to feel perfectly safe, the start date moves and the materials do not sit. A standard deposit is how every real company begins. I can take it now and email the schedule tonight. Waiting for a perfect trust is how the leak gets worse. Sign the deposit. The paper can follow.",
+          "rationale": "It takes the money first. The best answer asks what a fair schedule looks like and will not go further until it is in writing."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "general"
+      ],
+      "difficulty": 1,
+      "objection": "I don't know you.",
+      "hidden_concern": "Stranger is the whole objection, and friendliness will not retire it.",
+      "best_response": "You do not know me. That is a reason to go slow, not a reason I should talk faster. What would you need to know before a next step felt fair? We can start with that one fact, checked by you, and stop there. A relationship is not a prerequisite for a small, reversible step. If even that fact is not enough, we should not take the step.",
+      "elim_beats": [
+        "You do not know me. That is a reason to go slow, not a reason I should talk faster.",
+        "What would you need to know before a next step felt fair?",
+        "We can start with that one fact, checked by you, and stop there. A relationship is not a prerequisite for a small, reversible step.",
+        "If even that fact is not enough, we should not take the step."
+      ],
+      "follow_up_question": "Who have you trusted with something like this, and how did they earn it?",
+      "coach_tip": "Ask how someone earned trust before. Offer one checkable fact, then stop.",
+      "best_rationale": "It agrees they do not know the seller, locates the one fact, illuminates a small reversible step, and allows no step.",
+      "wrong": [
+        {
+          "trap": "generic",
+          "text": "You will get to know me. People are unsure at first and then they see. I am easy to work with, and the fit shows up quickly. Give it a little time. Trust is a feeling we can build. Let us just begin.",
+          "rationale": "It asks for a feeling. The best answer asks who earned their trust before and offers one fact they can check."
+        },
+        {
+          "trap": "pressure",
+          "text": "Not knowing me is true of every new person, and if you wait to know someone you will never start. The next step is small. I would not overthink a stranger. Say yes to the small version today. Familiarity comes after, not before.",
+          "rationale": "It rushes past stranger. The best answer says if the one fact is not enough, they should not take the step."
+        },
+        {
+          "trap": "defensive",
+          "text": "I am not a stranger in this business, and the way you said that stings a little. I have clients and a record. You could have looked me up. I should not have to audition for a basic conversation. Let me do my job.",
+          "rationale": "It takes offense. The best answer slows down and asks what they would need to know."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "home"
+      ],
+      "difficulty": 1,
+      "objection": "You are a stranger on my porch.",
+      "hidden_concern": "The doorway is the risk, and any pitch from a stranger feels like a test of the lock.",
+      "best_response": "A stranger on the porch should not be invited in. I agree. Would a card with a license number be useful, or would you rather I leave? I can leave the card and go. You can check the number when I am not standing here. If it does not check out, throw the card away. Do you want the card, or the sidewalk?",
+      "elim_beats": [
+        "A stranger on the porch should not be invited in. I agree.",
+        "Would a card with a license number be useful, or would you rather I leave?",
+        "I can leave the card and go. You can check the number when I am not standing here. If it does not check out, throw the card away.",
+        "Do you want the card, or the sidewalk?"
+      ],
+      "follow_up_question": "What would you need to see before a stranger got even one more sentence?",
+      "coach_tip": "Offer the card or the sidewalk. Do not finish the pitch from the porch.",
+      "best_rationale": "It agrees not to come in, locates card versus leaving, illuminates a check done after they leave, and lets the buyer choose.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "I am only a stranger for another minute, and the thing I noticed is worth one sentence before you decide I am a threat. Step back if you want, but hear it. Porch conversations are normal here. Give me the sentence. Then I will go if you still want.",
+          "rationale": "It takes the sentence. The best answer offers a card or the sidewalk and stops the pitch."
+        },
+        {
+          "trap": "defensive",
+          "text": "I am not a threat, and I hate that a porch visit gets treated like one. I live and work around here. You can see the truck. Suspicion is understandable and it is also exhausting. I am allowed to knock. Let me tell you why I did.",
+          "rationale": "It argues with the doorway. The best answer asks what they would need before a stranger got one more sentence."
+        },
+        {
+          "trap": "generic",
+          "text": "No worries, here is my card, and I will be in the area. Call if you want an estimate. We are a local company. Have a good day. Maybe I will see you next time.",
+          "rationale": "It hints at coming back. The best answer lets them check the license when the seller is gone and throw the card away."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "insurance"
+      ],
+      "difficulty": 1,
+      "objection": "I have never heard of your company.",
+      "hidden_concern": "An unknown name feels like a place a claim goes to die.",
+      "best_response": "An unheard-of name is a fair reason to pause. What would make a name real to you, a license, a local address, or someone you know who has filed a claim with them? I can point you at the public record and stop talking. A name you cannot check is not a name you should buy. Want the record, or do you want to stay with a name you already know?",
+      "elim_beats": [
+        "An unheard-of name is a fair reason to pause.",
+        "What would make a name real to you, a license, a local address, or someone you know who has filed a claim with them?",
+        "I can point you at the public record and stop talking. A name you cannot check is not a name you should buy.",
+        "Want the record, or do you want to stay with a name you already know?"
+      ],
+      "follow_up_question": "Which company do you already trust, and what did they do to earn it?",
+      "coach_tip": "Point at a public record and stop. Offer staying with the known name as a real option.",
+      "best_rationale": "It pauses on the unknown name, locates the proof they want, illuminates an unchecked name, and allows staying put.",
+      "wrong": [
+        {
+          "trap": "defensive",
+          "text": "Not having heard of us says more about advertising than about claims. We pay claims. The big names spend more on commercials. I would not confuse fame with safety. Let me show you our story. You will feel better about the name in ten minutes.",
+          "rationale": "It argues with fame. The best answer asks which company they already trust and offers the public record or staying there."
+        },
+        {
+          "trap": "overpromises",
+          "text": "You will hear of us after the first claim, because that is when we shine, and I can promise the experience will be better than the brand you know. Take the unknown name. It is the advantage. I will personally watch the policy. You will not be a number.",
+          "rationale": "It promises a claim experience. The best answer says a name they cannot check is a name they should not buy."
+        },
+        {
+          "trap": "pressure",
+          "text": "The names you have heard of are the expensive ones, and waiting until a company feels famous is how you overpay. I can enroll you now and you can research tonight. The license is real. Do not let an unfamiliar logo be the reason you stay underinsured. Sign and look later.",
+          "rationale": "It sells first and verifies later. The best answer offers the record or staying with the known company."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "travel"
+      ],
+      "difficulty": 1,
+      "objection": "Let me read the reviews first.",
+      "hidden_concern": "They want strangers' words more than the seller's, and a guided review tour feels edited.",
+      "best_response": "Read the reviews. You should, without me picking them. What do you look for, the bad ones, the recent ones, or people who took a trip like yours? I can send the unfiltered page, including the bad reviews. If I only send the good ones, do not trust the packet. Read them alone. If they are not enough, do not book.",
+      "elim_beats": [
+        "Read the reviews. You should, without me picking them.",
+        "What do you look for, the bad ones, the recent ones, or people who took a trip like yours?",
+        "I can send the unfiltered page, including the bad reviews. If I only send the good ones, do not trust the packet.",
+        "Read them alone. If they are not enough, do not book."
+      ],
+      "follow_up_question": "What does a review have to say before you believe the rest?",
+      "coach_tip": "Send the page with the bad reviews included. Do not narrate them.",
+      "best_rationale": "It sends them to reviews alone, locates which reviews matter, illuminates a filtered packet, and allows not booking.",
+      "wrong": [
+        {
+          "trap": "over_explains",
+          "text": "I will walk you through the reviews and explain the negative ones so you do not misread a one-off. Context is everything. The overall score is what matters. Let me narrate the page. You will see the complaints are not about us. I know which ones to skip.",
+          "rationale": "It narrates and skips. The best answer sends the unfiltered page and says if only the good ones arrive, do not trust the packet."
+        },
+        {
+          "trap": "defensive",
+          "text": "The bad reviews are from people we could not please, and I would not give them equal time. Read the recent five-star ones. That is the company we are now. Old complaints are a different staff. I will send the highlights. Do not let one angry guest plan your trip.",
+          "rationale": "It filters. The best answer asks what a review has to say before they believe the rest, and includes the bad ones."
+        },
+        {
+          "trap": "pressure",
+          "text": "Reviews take a night and the room may not be there tomorrow. I can read you the best two right now and we book the refundable rate. You can keep reading after. Research is the delay. The page is long. Let us hold it and you can cancel if the reviews turn.",
+          "rationale": "It books before the reading. The best answer tells them to read alone and not book if the reviews are not enough."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "auto"
+      ],
+      "difficulty": 1,
+      "objection": "I want a local person, not a call center.",
+      "hidden_concern": "A distant voice feels like nobody will be there when the car has a problem.",
+      "best_response": "A local person is a fair thing to want when a car breaks. What does local need to mean, a face you can sit with, or a number that a person answers? If I cannot give you that, you should buy somewhere that can. A friendly distant process is not local. Want to meet the person who would actually pick up, or should we stop here?",
+      "elim_beats": [
+        "A local person is a fair thing to want when a car breaks.",
+        "What does local need to mean, a face you can sit with, or a number that a person answers?",
+        "If I cannot give you that, you should buy somewhere that can. A friendly distant process is not local.",
+        "Want to meet the person who would actually pick up, or should we stop here?"
+      ],
+      "follow_up_question": "When a car problem hit before, who did you reach, and who did you wish you could reach?",
+      "coach_tip": "Introduce the person who would pick up, or say you cannot and stop.",
+      "best_rationale": "It agrees local matters, locates face versus a real phone, illuminates a fake local process, and offers a meeting or a stop.",
+      "wrong": [
+        {
+          "trap": "defensive",
+          "text": "We are not a call center, and I am tired of that comparison. You are talking to a person. The building is local. The support is structured so you do not depend on one human. That is better. Do not romanticize a guy with a cell phone. Buy the process.",
+          "rationale": "It argues with the want. The best answer asks who they reached last time and who they wished they could reach."
+        },
+        {
+          "trap": "overpromises",
+          "text": "You will always get me, not a queue, any hour, so the local fear is handled. I do not do call centers. Put my cell in the deal and you will never hit a menu. I answer. That is the promise. Sign and save the number.",
+          "rationale": "It promises personal access it may not keep. The best answer offers a meeting with the person who would actually pick up, or a stop."
+        },
+        {
+          "trap": "generic",
+          "text": "We are local and we have support too. You get the best of both. People like that we pick up. You will be in good hands. Let us look at the car. The team is great.",
+          "rationale": "It claims local without defining it. The best answer asks whether they need a face or a number a person answers."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "network"
+      ],
+      "difficulty": 1,
+      "objection": "How long have you been doing this?",
+      "hidden_concern": "A new seller feels like an experiment, and tenure is the only proof they know how to ask for.",
+      "best_response": "You should ask how long, and you should also ask what the time actually proves. Are you looking for years, or for proof I will not invent a result? I have been at this [years in business]. Years are not income, and I will not tell you what you could make. The useful proof is what I will not promise. If years are the only proof you want, and mine are not enough, we should stop.",
+      "elim_beats": [
+        "You should ask how long, and you should also ask what the time actually proves.",
+        "Are you looking for years, or for proof I will not invent a result?",
+        "I have been at this [years in business]. Years are not income, and I will not tell you what you could make. The useful proof is what I will not promise.",
+        "If years are the only proof you want, and mine are not enough, we should stop."
+      ],
+      "follow_up_question": "What would a long time in this have to include for you to relax?",
+      "coach_tip": "Answer the years honestly. Refuse an income implication. Stop if years are the only test and you fail it.",
+      "best_rationale": "It answers the tenure question, locates years versus honesty, illuminates income as the wrong proof, and allows a stop.",
+      "wrong": [
+        {
+          "trap": "overpromises",
+          "text": "Long enough to see people replace their income, which is the only tenure that matters. The years are full of stories you will want. Stick with someone who has the results. I can show you the rank. Time plus income is the trust. You are in the right chair.",
+          "rationale": "It uses income as proof. The best answer says years are not income and will not say what they could make."
+        },
+        {
+          "trap": "defensive",
+          "text": "I have been doing this [years in business] years, and the question usually means you think I am new and unqualified. I am not. Ask my customers. Tenure is not the only credibility, but mine is fine. Let us move past the resume and talk about you.",
+          "rationale": "It bristles and pivots. The best answer asks what a long time would have to include for them to relax, and stops if years are the only test."
+        },
+        {
+          "trap": "pressure",
+          "text": "Years are a stall question, and the people who start do not audit the seller's birthday. I can do this. The length is enough. Do not shop for a veteran when the next step is a product you can try. Decide. The resume is not the product.",
+          "rationale": "It dodges the question. The best answer answers with the real years and allows a stop."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "realestate"
+      ],
+      "difficulty": 1,
+      "objection": "Can I see your license before we go any further?",
+      "hidden_concern": "The credential is the minimum, and a stall around it feels like there is nothing to show.",
+      "best_response": "Yes. You should see it before we go further. Do you want the number so you can look it up yourself, or do you want to watch me pull the public record? Either way, if it does not match my name, stop. A license you cannot check is not a license. Here is [your license]. Want to look it up while I wait, or after I leave?",
+      "elim_beats": [
+        "Yes. You should see it before we go further.",
+        "Do you want the number so you can look it up yourself, or do you want to watch me pull the public record?",
+        "Either way, if it does not match my name, stop. A license you cannot check is not a license.",
+        "Here is [your license]. Want to look it up while I wait, or after I leave?"
+      ],
+      "follow_up_question": "What would a license have to show for you to keep talking?",
+      "coach_tip": "Hand over the number and let them look it up without narrating. Offer to wait or to leave.",
+      "best_rationale": "It shows the license immediately, locates a solo lookup versus a watched one, illuminates a mismatch as a stop, and lets them check after the agent is gone.",
+      "wrong": [
+        {
+          "trap": "defensive",
+          "text": "I am licensed, and the request usually comes from someone who has already decided not to trust me. I will send a photo later so we do not waste the showing on a website. The brokerage is real. You can see the sign. Let us look at the house. The paper can wait until the car.",
+          "rationale": "It delays the license. The best answer shows it before going further and says a license they cannot check is not a license."
+        },
+        {
+          "trap": "pressure",
+          "text": "We can verify the license after the tour, because the house is the scarce thing and the credential is not going to change in an hour. I will text it. Get in the car. You can cancel me if the number is fake. The order should be the house, then the paperwork. We are late.",
+          "rationale": "It tours first. The best answer lets them look it up while the agent waits or after the agent leaves, before any further step."
+        },
+        {
+          "trap": "over_explains",
+          "text": "A license means I completed the hours, passed the exam, and hung it at the brokerage, and I can explain each of those so you understand what it does and does not prove. The education is the trust. Let me tell you the story of the credential. Then the number will mean something. It is more than a digit.",
+          "rationale": "It lectures the credential. The best answer asks what a license would have to show for them to keep talking, and hands over the number."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "travel"
+      ],
+      "difficulty": 2,
+      "objection": "You are moving too fast for me.",
+      "hidden_concern": "Pace feels like pressure, and a fast seller is the thing they do not trust.",
+      "best_response": "Then I will slow down. Speed is a fair thing to distrust. Where did it get too fast, the questions, the options, or the ask? We can stay on the slow side of that line. A trip that only works if we hurry is a trip we should not book. Want to pick the pace back up only when you say so?",
+      "elim_beats": [
+        "Then I will slow down. Speed is a fair thing to distrust.",
+        "Where did it get too fast, the questions, the options, or the ask?",
+        "We can stay on the slow side of that line. A trip that only works if we hurry is a trip we should not book.",
+        "Want to pick the pace back up only when you say so?"
+      ],
+      "follow_up_question": "What does too fast look like in the first minute, so I can see it?",
+      "coach_tip": "Ask what too fast looks like in the first minute. Do not resume until they say so.",
+      "best_rationale": "It slows down, locates the fast part, illuminates a hurry-only trip, and gives them the throttle.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "I move fast so you do not lose the dates, and the pace is the service. If we slow down the fare changes. Trust the speed. I have done this enough to skip the wandering part. Stay with me for ten more minutes. You will be glad we did not drift.",
+          "rationale": "It defends the speed. The best answer says a trip that only works if they hurry should not be booked."
+        },
+        {
+          "trap": "defensive",
+          "text": "I am not moving fast, I am being efficient, and there is a difference. You are reading pace as pressure. I can pause, but the plan was not a rush. Tell me what felt fast if you need to, and then we should get back to the dates. I am not that agent.",
+          "rationale": "It argues with their read. The best answer asks where it got too fast and waits for them to restart."
+        },
+        {
+          "trap": "generic",
+          "text": "We can slow down. No problem. I want you comfortable. Take a breath and we will keep going at your pace. I am flexible. Let us continue whenever you are ready, even if that is in a minute.",
+          "rationale": "It says slow and then continues. The best answer asks what too fast looks like in the first minute and does not pick the pace back up until they say so."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "insurance"
+      ],
+      "difficulty": 2,
+      "objection": "I got burned by a company that sounded like you.",
+      "hidden_concern": "The voice matches a bad memory, and reassurance in that voice makes it worse.",
+      "best_response": "Then my sounding like them is a problem, not a comfort. What did they say that I just sounded like? If I am repeating their sentence, I should stop saying it. The useful difference is a thing you can check, not a warmer tone. Tell me the sentence to retire. If I cannot show a difference without it, do not buy.",
+      "elim_beats": [
+        "Then my sounding like them is a problem, not a comfort.",
+        "What did they say that I just sounded like?",
+        "If I am repeating their sentence, I should stop saying it. The useful difference is a thing you can check, not a warmer tone.",
+        "Tell me the sentence to retire. If I cannot show a difference without it, do not buy."
+      ],
+      "follow_up_question": "What did they promise that failed?",
+      "coach_tip": "Ask which sentence to retire, and retire it. Do not say 'we are different' in the old voice.",
+      "best_rationale": "It treats the similar sound as a problem, locates the sentence, illuminates a checkable difference, and allows not buying.",
+      "wrong": [
+        {
+          "trap": "defensive",
+          "text": "We are not them, and it is frustrating to wear a stranger's failure. I sound like a person who explains coverage. That is the job. Do not transfer the burn. Look at our complaint record. I am not going to talk in a different voice to make you comfortable. We are different.",
+          "rationale": "It says 'we are different' in the same voice. The best answer asks what they promised that failed and retires that sentence."
+        },
+        {
+          "trap": "overpromises",
+          "text": "You will not get burned here. I will put that in writing in whatever words you need, and I will personally fix a claim if it goes sideways. The last company was the lesson. This one is the correction. You can trust the contrast. Sign and let me prove it.",
+          "rationale": "It promises a personal claim rescue. The best answer says if the difference is only tone, do not buy."
+        },
+        {
+          "trap": "generic",
+          "text": "I am sorry that happened. A lot of companies sound alike. Give us a chance to show you otherwise. The proof is in the experience. Let us start small. You will feel the difference.",
+          "rationale": "It asks for a chance and a feeling. The best answer asks them to name the sentence to retire."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "general"
+      ],
+      "difficulty": 2,
+      "objection": "The reviews look planted.",
+      "hidden_concern": "The social proof is the thing they distrust, so more of it will backfire.",
+      "best_response": "If the reviews look planted, I should not hand you more of them. What makes them look planted, the tone, the timing, or that they never mention a problem? A review that never mentions a problem is bad evidence. You can ignore our page and look somewhere I do not control. Want a place I do not control, or do you want to decide the reviews are not evidence and move on without them?",
+      "elim_beats": [
+        "If the reviews look planted, I should not hand you more of them.",
+        "What makes them look planted, the tone, the timing, or that they never mention a problem?",
+        "A review that never mentions a problem is bad evidence. You can ignore our page and look somewhere I do not control.",
+        "Want a place I do not control, or do you want to decide the reviews are not evidence and move on without them?"
+      ],
+      "follow_up_question": "Where would you look if you wanted a review I could not touch?",
+      "coach_tip": "Send them somewhere you cannot touch. Do not stack more testimonials.",
+      "best_rationale": "It stops stacking reviews, locates the tell, illuminates problem-free reviews as weak, and offers an uncontrolled source or none.",
+      "wrong": [
+        {
+          "trap": "defensive",
+          "text": "They are not planted, and I can show you the platform behind them. Real clients wrote those. The suspicion is cynical. Read the names. I am happy to connect you with one, which is more than a planted page would risk. Do not dismiss a record because it is positive.",
+          "rationale": "It defends the page. The best answer asks where they would look that the seller cannot touch."
+        },
+        {
+          "trap": "over_explains",
+          "text": "I will explain how each review was collected so you see the system is legitimate, including the timing and the invitations. The pattern is a process, not a plant. Give me ten minutes on the method. You will trust the page once you see the funnel. It is standard.",
+          "rationale": "It explains the machine. The best answer says a review that never mentions a problem is bad evidence."
+        },
+        {
+          "trap": "pressure",
+          "text": "Perfect-looking reviews are what good companies earn, and waiting for a messy page is how you miss a clean offer. I will send three more from this month. Volume should settle it. Do not overthink the tone. Book and you will write the next honest one.",
+          "rationale": "It sends more reviews. The best answer lets them decide the reviews are not evidence and move on without them."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "auto"
+      ],
+      "difficulty": 2,
+      "objection": "I don't trust the fine print.",
+      "hidden_concern": "The spoken deal and the paper feel like two different sellers.",
+      "best_response": "You should not trust fine print you have not read. I include mine in that. Which part do you expect to bite, the fees, the warranty, or the right to change the payment? We can read that section together, slowly, and the paper version wins if it fights what I said. If the section is ugly, do not sign. I will not talk you past an ugly clause.",
+      "elim_beats": [
+        "You should not trust fine print you have not read. I include mine in that.",
+        "Which part do you expect to bite, the fees, the warranty, or the right to change the payment?",
+        "We can read that section together, slowly, and the paper version wins if it fights what I said.",
+        "If the section is ugly, do not sign. I will not talk you past an ugly clause."
+      ],
+      "follow_up_question": "What clause burned you last time?",
+      "coach_tip": "Read the clause that burned them. Say you will not talk them past an ugly one.",
+      "best_rationale": "It distrusts unread print, locates the bite, illuminates the paper as the winner, and refuses to talk past an ugly clause.",
+      "wrong": [
+        {
+          "trap": "defensive",
+          "text": "Our fine print is standard, and the fear is really about other dealers. I would not hide a fee. You can skim it later. The spoken deal is the deal. Do not let a generic distrust tax this car. Initial the standard pages. They are boring on purpose.",
+          "rationale": "It postpones the reading. The best answer reads the section and says not to sign if it is ugly."
+        },
+        {
+          "trap": "over_explains",
+          "text": "Fine print exists for regulators, and I can teach you how to ignore the boilerplate and find the three lines that matter in every dealer contract. Once you know the pattern, you will not need to fear paper. Let me teach the pattern. Then we sign the usual set.",
+          "rationale": "It teaches them to skip. The best answer asks what clause burned them and reads that one."
+        },
+        {
+          "trap": "pressure",
+          "text": "If we read every clause you will be here all afternoon, and the car will not wait for a law seminar. The important parts are the payment and the term. Initial the rest. I will tell you if something is unusual. Trust the summary. The paper is a formality.",
+          "rationale": "It summarizes past the print. The best answer says the paper wins if it fights the spoken deal."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "network"
+      ],
+      "difficulty": 2,
+      "objection": "Why should I trust you with the people I know?",
+      "hidden_concern": "Their relationships are the asset, and a pitch that spends those relationships is the danger.",
+      "best_response": "You should not trust me with people you know until you know what I would say to them. What are you afraid I would say, or ask you to say? I will not give you a script for your friends, and I will not ask you to spend a friendship on a product. There is no income in a list of names. If you want, look at the product alone. If this only works by borrowing your people, do not do it.",
+      "elim_beats": [
+        "You should not trust me with people you know until you know what I would say to them.",
+        "What are you afraid I would say, or ask you to say?",
+        "I will not give you a script for your friends, and I will not ask you to spend a friendship on a product. There is no income in a list of names.",
+        "If you want, look at the product alone. If this only works by borrowing your people, do not do it."
+      ],
+      "follow_up_question": "Which relationship would you hate to make awkward?",
+      "coach_tip": "Refuse the script and the list of names. Offer the product alone or a stop. No income.",
+      "best_rationale": "It protects the relationships, locates the feared sentence, illuminates a borrowed friendship, and allows product-only or nothing.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "The people you know are how this becomes real, and trusting the process means letting them hear it. I will give you a soft script so it does not feel awkward. Start with the warm ones. You are not spending the friendship. You are offering them something. Send three names.",
+          "rationale": "It asks for names and a script. The best answer says if it only works by borrowing people, do not do it, and it leaves income out."
+        },
+        {
+          "trap": "overpromises",
+          "text": "Your friends will thank you, so the trust problem solves itself after the first conversation. Nobody gets awkward when the product is good. I have seen the worry vanish. Share it. The relationships get stronger. You will not lose anyone.",
+          "rationale": "It promises the friendships improve. The best answer asks which relationship they would hate to make awkward."
+        },
+        {
+          "trap": "defensive",
+          "text": "I would never burn a friendship, and the question assumes I am reckless with people. I teach a respectful approach. You can trust the method. Let me show you the script. It is not salesy. Your people will be fine with me. Do not hold them back.",
+          "rationale": "It offers the script. The best answer will not give them a script for their friends."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "home"
+      ],
+      "difficulty": 2,
+      "objection": "You showed up without an appointment.",
+      "hidden_concern": "The unannounced visit is the trust problem, before any word about the work.",
+      "best_response": "Showing up without an appointment was a bad way to start. I am sorry. Do you want me to leave and request a time, or is there a one-minute version that is still respectful? If the visit itself is the problem, the work cannot fix it today. I should go. Your call. I will not keep talking on a step I was not invited onto.",
+      "elim_beats": [
+        "Showing up without an appointment was a bad way to start. I am sorry.",
+        "Do you want me to leave and request a time, or is there a one-minute version that is still respectful?",
+        "If the visit itself is the problem, the work cannot fix it today. I should go.",
+        "Your call. I will not keep talking on a step I was not invited onto."
+      ],
+      "follow_up_question": "What would a respectful second try look like, if you even want one?",
+      "coach_tip": "Apologize and stop talking. Ask if a second try is even wanted.",
+      "best_rationale": "It apologizes, locates leave versus one minute, illuminates that the work cannot repair the visit, and gets off the step.",
+      "wrong": [
+        {
+          "trap": "defensive",
+          "text": "Knocking is how this work gets found, and an appointment for a first hello is not realistic. I was in the area. You are not obligated, but the surprise is normal. Do not punish a local contractor for a doorbell. Give me a minute now that I am here. I meant well.",
+          "rationale": "It defends the surprise. The best answer apologizes and will not keep talking on an uninvited step."
+        },
+        {
+          "trap": "pressure",
+          "text": "I am already here, so a minute is cheaper than scheduling a return that you will forget. Let me look at the thing I came about and then I will book the real appointment. The unannounced part is over. Use the visit. It is the efficient version.",
+          "rationale": "It spends the visit. The best answer says if the visit is the problem, the work cannot fix it today."
+        },
+        {
+          "trap": "generic",
+          "text": "Sorry for the drop-in. Here is my card and a flyer. I will be around. Call me if you want to set something up. No pressure. Have a good one.",
+          "rationale": "It leaves a flyer and a promise to be around. The best answer asks what a respectful second try would look like, including none."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "realestate"
+      ],
+      "difficulty": 2,
+      "objection": "I need to verify you independently.",
+      "hidden_concern": "Any packet the agent hands them is contaminated, and they want a source the agent does not control.",
+      "best_response": "Verify me independently. You should. What do you want to verify, the license, the brokerage, or what a past client says when I am not on the call? I can point at the public record and then leave the checking to you. A verification I narrate is not independent. Take the time. If the record is not enough, do not hire me.",
+      "elim_beats": [
+        "Verify me independently. You should.",
+        "What do you want to verify, the license, the brokerage, or what a past client says when I am not on the call?",
+        "I can point at the public record and then leave the checking to you. A verification I narrate is not independent.",
+        "Take the time. If the record is not enough, do not hire me."
+      ],
+      "follow_up_question": "Which public page would you believe more than anything I hand you?",
+      "coach_tip": "Point at the public page and leave. Do not narrate the verification.",
+      "best_rationale": "It endorses the check, locates license versus clients, illuminates a narrated verification, and allows not hiring.",
+      "wrong": [
+        {
+          "trap": "defensive",
+          "text": "You can verify me, and you will find I am legitimate, so let us not spend the afternoon on a search you could have done. I will send the links that show it cleanly. Independent does not have to mean suspicious. Hire the person in front of you. The internet will agree.",
+          "rationale": "It rushes the search and hands them links. The best answer asks which public page they would believe more than anything the agent hands them."
+        },
+        {
+          "trap": "pressure",
+          "text": "Verify tonight, and let us keep the showing because the house will not wait for a background check. I will text my license. You can look while we drive. Independent later is fine. The appointment is now. Get in. You can cancel me after.",
+          "rationale": "It keeps the appointment. The best answer says take the time and do not hire them if the record is not enough."
+        },
+        {
+          "trap": "over_explains",
+          "text": "I will send a dossier: license, insurance, testimonials, and a letter from my broker so the independent part is easy. You should not have to hunt. The packet is the verification. Read it and you will be done. I compiled it for this exact fear.",
+          "rationale": "It replaces the independent check with a packet. The best answer leaves the checking to them."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "general"
+      ],
+      "difficulty": 3,
+      "objection": "I don't trust anyone who gets paid when I say yes.",
+      "hidden_concern": "The incentive is the objection, and a denial of it will sound like a lie.",
+      "best_response": "I do get paid when you say yes. You should factor that in. What would you need so the incentive does not decide the recommendation, a second quote, a fee you pay either way, or a no I am willing to say? I can say no when the fit is wrong, and you can still check me against someone who is not paid by this yes. Which of those do you want? If none of them fix it, do not buy from me.",
+      "elim_beats": [
+        "I do get paid when you say yes. You should factor that in.",
+        "What would you need so the incentive does not decide the recommendation, a second quote, a fee you pay either way, or a no I am willing to say?",
+        "I can say no when the fit is wrong, and you can still check me against someone who is not paid by this yes.",
+        "Which of those do you want? If none of them fix it, do not buy from me."
+      ],
+      "follow_up_question": "When has a paid yes cost you, and what would have caught it?",
+      "coach_tip": "Admit the incentive. Offer a real no, a second quote, or a fee that does not depend on the yes.",
+      "best_rationale": "It admits the pay, locates a check on the incentive, illuminates a willing no, and allows not buying.",
+      "wrong": [
+        {
+          "trap": "defensive",
+          "text": "I am not paid to push a bad yes, and the way you said that assumes I would. Professionals get paid for decisions. That is not a conflict, it is a job. I would not recommend it if it were wrong. Trust the craft. The incentive is aligned with a happy client.",
+          "rationale": "It denies the conflict. The best answer admits they get paid when the buyer says yes and asks what would have caught a bad paid yes before."
+        },
+        {
+          "trap": "pressure",
+          "text": "Everyone you could buy from gets paid on the yes, so the objection bans the whole market. Pick the person in front of you and move. Waiting for an unpaid advisor is how you never decide. I am expensive because I am right. Say yes. The incentive is normal.",
+          "rationale": "It shrugs off the incentive. The best answer offers a second quote, a fee either way, or a no, and allows buying from none of them."
+        },
+        {
+          "trap": "generic",
+          "text": "I understand the concern. I try to be fair, and my clients stay. Compensation is part of every business. You can trust that I want a long relationship. Let us focus on the fit. The money is secondary.",
+          "rationale": "It calls the money secondary. The best answer puts the incentive on the table and asks which check they want."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "insurance"
+      ],
+      "difficulty": 3,
+      "objection": "Your kindness feels like a tactic.",
+      "hidden_concern": "Warmth is being read as the sales move, and more warmth will confirm it.",
+      "best_response": "Then I should be plainer and less warm. Thank you for saying it. What did I do that felt like a tactic, the sympathy, the pace, or a compliment? I will stop that. Kindness you did not ask for is not proof of anything. The proof is the page you can check with me quiet. Want the plain page, or do you want to end it here?",
+      "elim_beats": [
+        "Then I should be plainer and less warm. Thank you for saying it.",
+        "What did I do that felt like a tactic, the sympathy, the pace, or a compliment?",
+        "I will stop that. Kindness you did not ask for is not proof of anything. The proof is the page you can check with me quiet.",
+        "Want the plain page, or do you want to end it here?"
+      ],
+      "follow_up_question": "What tone would feel like information instead of a tactic?",
+      "coach_tip": "Drop the warmth they named. Ask what tone would feel like information. Do not add a warmer apology.",
+      "best_rationale": "It gets plainer, locates the tactic, illuminates unasked kindness as non-proof, and offers a plain page or an end.",
+      "wrong": [
+        {
+          "trap": "defensive",
+          "text": "It is not a tactic, it is how I treat people, and I am sorry it landed wrong. I am a kind person in a business that has burned you. Do not punish sincerity. I will keep being warm because anything else would be an act. Let us reset and stay human.",
+          "rationale": "It adds warmth. The best answer asks what tone would feel like information and stops the move they named."
+        },
+        {
+          "trap": "guilt_shame",
+          "text": "Calling kindness a tactic is a hard way to live, and it will keep you from anyone who is decent at this job. I was being polite. You can take the information without auditing my face. The suspicion is the expensive habit. Let a person be kind.",
+          "rationale": "It shames the read. The best answer thanks them and gets plainer."
+        },
+        {
+          "trap": "generic",
+          "text": "I hear you. I will be more straightforward. I still want you to feel comfortable, and I care about the outcome. Let us continue in a cleaner way. I am on your side. Tell me how to help.",
+          "rationale": "It stays on their side in a soft voice. The best answer offers the plain page or ending it."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "travel"
+      ],
+      "difficulty": 3,
+      "objection": "I trust you. I don't trust the company behind you.",
+      "hidden_concern": "The person is fine and the institution is the risk, and a personal promise cannot bind the company.",
+      "best_response": "That is a useful split. Liking me is not the same as being safe with the company. What has a company done, after a good salesperson left, that you are trying not to repeat? I should not ask you to trust the company because you trust me. The booking has to name who is responsible when I am not the one holding the problem. Want that named in the confirmation, or do you want to book somewhere whose company you already trust?",
+      "elim_beats": [
+        "That is a useful split. Liking me is not the same as being safe with the company.",
+        "What has a company done, after a good salesperson left, that you are trying not to repeat?",
+        "I should not ask you to trust the company because you trust me. The booking has to name who is responsible when I am not the one holding the problem.",
+        "Want that named in the confirmation, or do you want to book somewhere whose company you already trust?"
+      ],
+      "follow_up_question": "Who do you call when a trip breaks, and who has failed to answer?",
+      "coach_tip": "Do not spend personal trust on the company. Name who is responsible in the confirmation, or send them to a company they trust.",
+      "best_rationale": "It separates person and company, locates the past failure, illuminates a personal promise as insufficient, and offers a named responsibility or a different company.",
+      "wrong": [
+        {
+          "trap": "defensive",
+          "text": "The company is solid, and trusting me should be enough because I chose them. I would not work somewhere that disappears. My name is on the booking. You do not need to audit the logo. Book with me and the company comes along. I am the guarantee.",
+          "rationale": "It spends personal trust. The best answer asks who they call when a trip breaks and will not let liking the seller stand in for the company."
+        },
+        {
+          "trap": "overpromises",
+          "text": "If the company fails you, I will fix it myself, so the logo does not matter. You are booking me. I will not let you sit in a bad hotel while a call center thinks about it. That is the difference. Trust the person and ignore the brand. I will put that in a text.",
+          "rationale": "It promises a personal rescue the company may not allow. The best answer wants the responsible party named in the confirmation."
+        },
+        {
+          "trap": "pressure",
+          "text": "The company is the reason the price exists, and splitting hairs will lose the dates. You said you trust me. That is the decision. I will handle the company. Book it. You can research the logo after you are confirmed. I am not worried.",
+          "rationale": "It collapses the split. The best answer offers booking somewhere whose company they already trust."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "home"
+      ],
+      "difficulty": 3,
+      "objection": "Hold the money where I control it, or I won't start.",
+      "hidden_concern": "They want the leverage of unpaid or escrowed money, and a standard deposit feels like surrender.",
+      "best_response": "If you need to control the money, that is a term, not an insult. What control do you mean, paying after each piece, or a third party holding it? I can work with a schedule you control if the milestones are real. I cannot take a job where I never get paid for finished work. Both limits should be said out loud. Want to write that schedule, or is the control you want something I should decline?",
+      "elim_beats": [
+        "If you need to control the money, that is a term, not an insult.",
+        "What control do you mean, paying after each piece, or a third party holding it?",
+        "I can work with a schedule you control if the milestones are real. I cannot take a job where I never get paid for finished work. Both limits should be said out loud.",
+        "Want to write that schedule, or is the control you want something I should decline?"
+      ],
+      "follow_up_question": "What payment, if any, would you release before you had seen the work?",
+      "coach_tip": "Write a schedule they control. Decline a job that never pays for finished work. Ask what they would release before seeing anything.",
+      "best_rationale": "It treats control as a term, locates the mechanism, illuminates both limits, and allows declining the job.",
+      "wrong": [
+        {
+          "trap": "defensive",
+          "text": "I do not let customers hold the money hostage, and the request says you do not plan to pay. A deposit is the control I need. You can trust the milestones I already use. I am not rewriting the trade for one house. If you want the work, it starts the normal way.",
+          "rationale": "It refuses the term. The best answer writes a schedule they control or declines if the control makes the job unpayable."
+        },
+        {
+          "trap": "pressure",
+          "text": "Escrow and special schedules delay the start, and the ordinary deposit is what keeps the crew. I can be flexible on the amount and not on who holds it. Let us start. You will see the work before the last check. That is already control. Sign the normal page.",
+          "rationale": "It keeps the ordinary deposit. The best answer asks what they would release before they had seen the work."
+        },
+        {
+          "trap": "overpromises",
+          "text": "You can hold every dollar until you are thrilled, and I will still start tomorrow, so the control is yours completely. I am not worried about payment. Trust is the deposit. Write whatever terms you want. I will sign them. Let us go.",
+          "rationale": "It promises to start unpaid and thrilled. The best answer says it will not take a job where finished work never gets paid, and it writes real milestones."
+        }
+      ]
+    },
+    {
+      "industries": [
+        "network"
+      ],
+      "difficulty": 3,
+      "objection": "I will not be your testimonial.",
+      "hidden_concern": "They do not want their face, name, or story used, and a friendly seller will ask anyway.",
+      "best_response": "Then you will not be a testimonial. I will not ask again. Is the line about your name, your photo, or any story at all? You can look at a product without becoming marketing. If this only works because you become a story, it is not a fit. There is no income attached to being quoted. Do you want to stay a private customer, or stop?",
+      "elim_beats": [
+        "Then you will not be a testimonial. I will not ask again.",
+        "Is the line about your name, your photo, or any story at all?",
+        "You can look at a product without becoming marketing. If this only works because you become a story, it is not a fit. There is no income attached to being quoted.",
+        "Do you want to stay a private customer, or stop?"
+      ],
+      "follow_up_question": "What would you hate to see attached to your name?",
+      "coach_tip": "Do not ask for a quote, a photo, or a story. Offer private customer or a stop. No income.",
+      "best_rationale": "It retires the ask, locates name versus photo versus story, illuminates marketing as the cost, and allows a private customer or nothing.",
+      "wrong": [
+        {
+          "trap": "pressure",
+          "text": "Testimonials are how the next person trusts it, and you do not have to be loud. A first name and a sentence is enough. I will write it and you can approve. Everyone starts private and then helps. Send me one line. It will not feel like marketing once you see it.",
+          "rationale": "It asks again. The best answer will not ask again and leaves income out of being quoted."
+        },
+        {
+          "trap": "guilt_shame",
+          "text": "Refusing to tell the truth about a product you liked is a small selfishness, and the next person stays skeptical because people like you stay quiet. You can be private and still be decent. Give me an anonymous line. Silence is the thing that makes this look like a scheme.",
+          "rationale": "It shames the boundary. The best answer asks what they would hate to see attached to their name and still lets them stop."
+        },
+        {
+          "trap": "overpromises",
+          "text": "You will want to be a testimonial later, so we can leave the door open and I will not push. When the results show up you will ask me to share them. I will wait. The story will be obvious. Stay in the process and the quote will feel natural.",
+          "rationale": "It keeps the door open and promises a result. The best answer offers a private customer or a stop, with the ask retired."
+        }
+      ]
+    }
+  ]
+}

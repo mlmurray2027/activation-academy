@@ -1,0 +1,721 @@
+{
+  "family": {
+    "what_the_buyer_needs": "A reason this conversation is worth ten more seconds, plus an easy, no-cost exit so that staying feels like their choice.",
+    "elim_playbook": {
+      "empathize": "Agree with the reflex and shrink the ask: thank them, say you'll be brief, and never argue with the word no.",
+      "locate": "Ask one tiny relevance question that can be answered in a word, like 'has [a specific issue] been on your mind at all?', so they can sort themselves in or out.",
+      "illuminate": "Show in one sentence why the question matters to their own situation, or say you'd rather close the file than waste their time.",
+      "move_forward": "Offer one small, optional next step, such as a card, a short note, or a call only if they want it, and make leaving clean and easy."
+    },
+    "coach_tip": "Keep your first sentence under ten words, let your voice drop at the end instead of rising, and make the exit genuine. Buyers stay when they believe they can leave.",
+    "avoid": [
+      "Arguing with the word no or asking 'why not?'",
+      "Launching into the whole pitch before earning a single yes or no answer",
+      "Talking faster or louder as if you didn't hear the refusal",
+      "Guilt, sarcasm, or made-up deadlines after a clear no"
+    ]
+  },
+  "objections": [
+    {
+      "seed": true,
+      "industries": [
+        "home"
+      ],
+      "difficulty": 2,
+      "objection": "We're not interested, thanks.",
+      "hidden_concern": "A stranger at the door feels like a sales risk. They want to protect their time and avoid being talked into something before knowing what it is.",
+      "elim_beats": [
+        "No problem at all, I'll be quick and off your porch.",
+        "I'm in the neighborhood doing [service], and one question tells me if it's even relevant to you: has [a specific issue, like the roof or the gutters] been on your mind at all?",
+        "If not, have a great day.",
+        "If it has, I'll leave a card for a free [estimate] and you can call if you want."
+      ],
+      "follow_up_question": "Is there anything about the house you've been meaning to get looked at?",
+      "coach_tip": "Say the first line while already half a step back. Giving the buyer visible space makes the one relevance question feel safe to answer honestly.",
+      "best_rationale": "It empathizes by promising brevity, locates relevance with one yes or no question, illuminates by letting them sort themselves out, and leaves a card with no obligation.",
+      "wrong": [
+        {
+          "trap": "accepts_stall",
+          "text": "No problem, you folks have a good evening. If you ever need anything, just give us a call.",
+          "rationale": "It takes the blanket no at face value. The seller leaves without learning whether anything around the house was bothering them, so nobody gets helped."
+        },
+        {
+          "trap": "pressure",
+          "text": "We're only working this street this week, so it's really best to get on the schedule now before the openings are gone.",
+          "rationale": "Invented scarcity right after a no erodes trust. The best answer shrinks the ask and lets the homeowner decide on their own timeline."
+        },
+        {
+          "trap": "over_explains",
+          "text": "I understand, but let me just tell you what we do. We inspect, we clean, we repair, we replace, we do gutters, siding, and roofing, we're licensed and insured, we've served this county for years, and our crews are background checked, so it only takes a couple of minutes.",
+          "rationale": "A wall of services answers a question the homeowner never asked. It makes the stop longer, not safer, and never finds out if any of it matters to them."
+        }
+      ],
+      "best_response": "No problem at all, I'll be quick and off your porch. I'm in the neighborhood doing [service], and one question tells me if it's even relevant to you: has [a specific issue, like the roof or the gutters] been on your mind at all? If not, have a great day. If it has, I'll leave a card for a free [estimate] and you can call if you want."
+    },
+    {
+      "industries": [
+        "travel"
+      ],
+      "difficulty": 1,
+      "objection": "Sorry, not interested.",
+      "hidden_concern": "They assume it's a script and want to end the call before spending any energy. Nothing yet sounds relevant to them.",
+      "elim_beats": [
+        "Fair enough, I know I'm calling out of the blue.",
+        "I'm [your name], a travel advisor, and I'm only calling because you asked about [the trip they inquired about]. Is that still on your mind, or did it fall off the list?",
+        "If it fell off, that's useful for me to know, because then I'd rather close your file than keep bothering you.",
+        "If it's still on your mind, I can send a short email with two options, and you only reply if one looks right."
+      ],
+      "follow_up_question": "What made you look into that trip in the first place?",
+      "coach_tip": "Smile when you say the opening line and slow down. After the question, wait; a quiet 'actually, yes' often comes after a second of silence.",
+      "best_rationale": "It empathizes with the interruption, locates whether the trip is still alive, illuminates why a no is useful to you, and offers a low-pressure email or a closed file.",
+      "wrong": [
+        {
+          "trap": "ignores",
+          "text": "No worries! While I have you, we just got some amazing packages to [destination] that I think you'd love. Can I tell you about the top three?",
+          "rationale": "It brushes past the no and goes straight back to pitching. The buyer's reflex gets steamrolled instead of answered, so the guard stays up."
+        },
+        {
+          "trap": "defensive",
+          "text": "I'm not a telemarketer. I'm a licensed travel advisor and this is a legitimate call. Can you just give me a minute?",
+          "rationale": "It defends the seller's credibility, which nobody questioned, and the minute ask is still a push. The best answer stays on the buyer's own trip."
+        },
+        {
+          "trap": "generic",
+          "text": "Okay, no problem. If you ever change your mind about travel, please keep me in mind. Have a great day!",
+          "rationale": "Polite, but it asks nothing, so the seller never learns whether the trip is truly dead. The best answer asks one small question first."
+        }
+      ],
+      "best_response": "Fair enough, I know I'm calling out of the blue. I'm [your name], a travel advisor, and I'm only calling because you asked about [the trip they inquired about]. Is that still on your mind, or did it fall off the list? If it fell off, that's useful for me to know, because then I'd rather close your file than keep bothering you. If it's still on your mind, I can send a short email with two options, and you only reply if one looks right."
+    },
+    {
+      "industries": [
+        "insurance"
+      ],
+      "difficulty": 1,
+      "objection": "I'm not interested in insurance.",
+      "hidden_concern": "They link insurance with pressure and paperwork, and believe they've handled it already or can safely put it off.",
+      "elim_beats": [
+        "That's a common reaction, and I won't try to talk you out of it.",
+        "Can I ask one thing so I don't waste your time: has anyone walked through what would happen to your household if [a big loss, like a long illness] showed up?",
+        "If yes, you're set and I'll get out of your way. If not, that's the only gap worth a look, and it's usually a short conversation, not a stack of forms.",
+        "I can send a one-page summary and no call is needed. Want it, or should I leave you be?"
+      ],
+      "follow_up_question": "If your income stopped for a few months, who would feel it first?",
+      "coach_tip": "Treat the 'has anyone walked through' question as real curiosity, not a hook. Listen for a pause or a laugh, which usually signals a gap.",
+      "best_rationale": "It empathizes without arguing, locates whether the topic is already covered, illuminates that only one gap matters, and offers a one-page summary they can refuse.",
+      "wrong": [
+        {
+          "trap": "argues",
+          "text": "Everybody needs insurance, though. It's really not something you can say no to, and you'd be taking a big risk.",
+          "rationale": "Telling the buyer what they need starts a debate, and debates harden a no. The best answer asks about their situation instead."
+        },
+        {
+          "trap": "over_explains",
+          "text": "Well, there are several kinds. Term life is cheap and temporary, whole life builds cash value, disability replaces part of your paycheck, and umbrella adds liability protection. Which fits depends on your age, family, and assets, so I should walk you through all of them and compare.",
+          "rationale": "A flood of product detail answers a question nobody asked. The buyer said no to the topic, so more information only adds weight to the no."
+        },
+        {
+          "trap": "incomplete",
+          "text": "Understood. Out of curiosity, has anyone ever walked through what would happen to your family if your income stopped?",
+          "rationale": "Good empathy and a strong locating question, but it skips the Illuminate and Move forward beats. The buyer answers and then has nowhere to go with it."
+        }
+      ],
+      "best_response": "That's a common reaction, and I won't try to talk you out of it. Can I ask one thing so I don't waste your time: has anyone walked through what would happen to your household if [a big loss, like a long illness] showed up? If yes, you're set and I'll get out of your way. If not, that's the only gap worth a look, and it's usually a short conversation, not a stack of forms. I can send a one-page summary and no call is needed. Want it, or should I leave you be?"
+    },
+    {
+      "industries": [
+        "home"
+      ],
+      "difficulty": 1,
+      "objection": "No thanks, we don't need anything.",
+      "hidden_concern": "They want to protect their evening from a stranger's pitch and assume that anything you offer is something they don't need.",
+      "elim_beats": [
+        "Totally fair, and I'll keep this to ten seconds.",
+        "I'm [your name] with [company], and I'm asking neighbors one thing: have ants or mice been showing up around the house this season?",
+        "If not, you've just saved me a second knock, and I'm happy to cross your house off.",
+        "If so, I'll leave my card with my cell, and a [free inspection] is one call away whenever you want it."
+      ],
+      "follow_up_question": "Is there anything around the house you've noticed and just haven't had time to deal with?",
+      "coach_tip": "Keep your hands visible and your voice a bit quieter than the buyer's. A calm, low voice at a door says 'no threat' faster than any words.",
+      "best_rationale": "It empathizes by promising brevity, locates relevance with one yes or no question, illuminates that a no is useful to you, and leaves a card the homeowner controls.",
+      "wrong": [
+        {
+          "trap": "accepts_stall",
+          "text": "No problem, you have a good night. Here's a flyer in case anything comes up later.",
+          "rationale": "It takes the blanket no at face value and leaves a flyer that probably lands in the trash. Nobody learns whether anything was actually bothering them."
+        },
+        {
+          "trap": "pressure",
+          "text": "I'm only on your street today, so if you don't let me take a quick look now, you'll have to wait until we're back.",
+          "rationale": "A made-up deadline right after a no feels like a trap. The best answer keeps the next step in the homeowner's hands."
+        },
+        {
+          "trap": "discounts",
+          "text": "I can knock twenty percent off a first visit if you let me show you what we do. It's only for people I meet at the door.",
+          "rationale": "Cutting the price before knowing there's any need cheapens the offer and still ignores the no. The best answer finds out whether there's a problem first."
+        }
+      ],
+      "best_response": "Totally fair, and I'll keep this to ten seconds. I'm [your name] with [company], and I'm asking neighbors one thing: have ants or mice been showing up around the house this season? If not, you've just saved me a second knock, and I'm happy to cross your house off. If so, I'll leave my card with my cell, and a [free inspection] is one call away whenever you want it."
+    },
+    {
+      "industries": [
+        "general"
+      ],
+      "difficulty": 1,
+      "objection": "Oh, I'm not really looking for anything right now.",
+      "hidden_concern": "They fear being cornered at an event and expect a pitch. They want a friendly exit without committing to anything.",
+      "elim_beats": [
+        "That's perfectly fine, I'm not here to pitch you either.",
+        "I'm curious what brought you out tonight and who would make the evening worth your time.",
+        "People usually get more from these events by meeting two useful people than collecting twenty cards, and I'd rather be useful than be a pitch.",
+        "If someone I should meet comes to mind, point them out, and if something I do ever matters to someone you know, I'll gladly be the introduction."
+      ],
+      "follow_up_question": "Who would be the ideal person for you to meet tonight?",
+      "coach_tip": "Look around the room while you ask, as if you're already helping them scan it. Your body language should say 'I'm on your side', not 'I'm closing in'.",
+      "best_rationale": "It empathizes by dropping the pitch, locates what they want from the evening, illuminates that useful beats numerous, and offers an introduction instead of a sales ask.",
+      "wrong": [
+        {
+          "trap": "over_explains",
+          "text": "Let me just tell you quickly what I do. I help families with [service], and we handle A, B, and C, plus a [bonus]. I've been doing this [number] years, and most clients come after a referral, so there are a few ways we could work together.",
+          "rationale": "The buyer just said they weren't looking, and this answers with a resume. Information they didn't ask for makes the conversation longer and the exit harder."
+        },
+        {
+          "trap": "guilt_shame",
+          "text": "Come on, networking is supposed to be about helping each other. The least you can do is hear me out for a minute.",
+          "rationale": "It makes the buyer feel selfish for saying no. People who feel guilted at a mixer leave the conversation, and they remember the seller's name for the wrong reason."
+        },
+        {
+          "trap": "incomplete",
+          "text": "Totally fine, I'm not here to pitch you either. What brought you out tonight? Anyway, here's my card.",
+          "rationale": "It empathizes and locates, then skips the Illuminate beat and hands over a card without a reason to use it. The conversation ends without any purpose."
+        }
+      ],
+      "best_response": "That's perfectly fine, I'm not here to pitch you either. I'm curious what brought you out tonight and who would make the evening worth your time. People usually get more from these events by meeting two useful people than collecting twenty cards, and I'd rather be useful than be a pitch. If someone I should meet comes to mind, point them out, and if something I do ever matters to someone you know, I'll gladly be the introduction."
+    },
+    {
+      "industries": [
+        "network"
+      ],
+      "difficulty": 1,
+      "objection": "Not interested.",
+      "hidden_concern": "A message about a business from someone they know reads like a recruiting script. They want to decline quickly and keep the friendship.",
+      "elim_beats": [
+        "Totally fair, and thanks for being straight with me.",
+        "Before I drop it, was it the topic itself, or the way I reached out that missed? I'd rather learn from it than repeat it.",
+        "A cold message about a business is easy to ignore, and I'd rather be a person you know than a pitch in your inbox.",
+        "I'll leave it alone. If you ever get curious, ask and I'll answer straight about [what the role honestly involves], with no pressure either way."
+      ],
+      "follow_up_question": "What kind of messages from people you know do you actually like getting?",
+      "coach_tip": "In writing, shorter is warmer. Send two or three lines, no emojis pile-up, and no follow-up question that sounds like another pitch.",
+      "best_rationale": "It empathizes with thanks, locates whether the topic or the approach missed, illuminates why a cold message fails, and truly steps back while leaving an honest door open.",
+      "wrong": [
+        {
+          "trap": "overpromises",
+          "text": "You haven't even looked yet! People who get started with us see their lives change, and honestly you'd be great at this.",
+          "rationale": "It promises life-changing results, which nobody can honestly guarantee, and it talks over a clear no. The best answer respects the decision and offers straight answers."
+        },
+        {
+          "trap": "accepts_stall",
+          "text": "No worries! Maybe another time. I'll check back in a few weeks to see if you've changed your mind.",
+          "rationale": "It treats the no as a pause and promises to return, leaving the real reason unspoken. The best answer finds out what missed and then actually steps back."
+        },
+        {
+          "trap": "defensive",
+          "text": "It's not a scam or anything, I promise. I'm just sharing something that's been working for me, I'm not trying to be pushy.",
+          "rationale": "Hurrying to defend yourself confirms the suspicion that there's something to defend. The best answer stays curious and takes the no gracefully."
+        }
+      ],
+      "best_response": "Totally fair, and thanks for being straight with me. Before I drop it, was it the topic itself, or the way I reached out that missed? I'd rather learn from it than repeat it. A cold message about a business is easy to ignore, and I'd rather be a person you know than a pitch in your inbox. I'll leave it alone. If you ever get curious, ask and I'll answer straight about [what the role honestly involves], with no pressure either way."
+    },
+    {
+      "industries": [
+        "travel"
+      ],
+      "difficulty": 1,
+      "objection": "Thanks, but I'm not interested in cruises.",
+      "hidden_concern": "They've written off a whole category from one past experience or an assumption, and may be replying out of politeness.",
+      "elim_beats": [
+        "Got it, and thanks for telling me straight.",
+        "So I send you the right things from now on, is it cruises as a whole, or the crowds and the schedule that don't appeal?",
+        "Plenty of people who skip cruises still love a slow, well-planned trip from one home base, and I'd rather match how you like to travel than guess.",
+        "Tell me your style and I'll keep my messages to what fits, or I can stop writing altogether. Which would you prefer?"
+      ],
+      "follow_up_question": "What was your most memorable trip, and what made it work for you?",
+      "coach_tip": "Offer the 'stop writing altogether' choice and mean it. Buyers who feel free to opt out are the ones who stay on your list.",
+      "best_rationale": "It empathizes with thanks, locates whether the objection is the category or the style, illuminates a better match, and lets them choose fewer messages or none.",
+      "wrong": [
+        {
+          "trap": "argues",
+          "text": "Cruises are honestly the best value in travel, and most people who say that just haven't tried a good one.",
+          "rationale": "Telling the buyer they simply haven't tried it dismisses their experience. The best answer asks what shaped the opinion and works with it."
+        },
+        {
+          "trap": "incomplete",
+          "text": "Totally understand! Is it cruises as a whole, or something about the experience? Let me know and we'll go from there.",
+          "rationale": "It empathizes and locates, but offers no reframe and no concrete next step. The buyer is left to work out what happens next."
+        },
+        {
+          "trap": "pressure",
+          "text": "These fares are only held for forty-eight hours, so if you change your mind you'll want to tell me soon.",
+          "rationale": "An invented deadline after a clear no costs trust fast. The best answer lets the buyer set the pace and even opt out of messages."
+        }
+      ],
+      "best_response": "Got it, and thanks for telling me straight. So I send you the right things from now on, is it cruises as a whole, or the crowds and the schedule that don't appeal? Plenty of people who skip cruises still love a slow, well-planned trip from one home base, and I'd rather match how you like to travel than guess. Tell me your style and I'll keep my messages to what fits, or I can stop writing altogether. Which would you prefer?"
+    },
+    {
+      "industries": [
+        "realestate"
+      ],
+      "difficulty": 1,
+      "objection": "We're just browsing, not interested in working with an agent.",
+      "hidden_concern": "They fear being signed up or chased. They want to look at homes in peace without becoming a lead.",
+      "elim_beats": [
+        "Absolutely, look around as long as you like.",
+        "Can I ask what made you stop in, this house in particular, or getting a feel for the neighborhood?",
+        "Either way, seeing places in person is the best way to learn what you actually like, and I can answer questions about this one without strings.",
+        "Signing in is optional and I won't follow up unless you ask. If you'd like the [neighborhood sales summary], I'll email it, otherwise enjoy the tour."
+      ],
+      "follow_up_question": "What's the one thing you'd want a home to have that you don't have now?",
+      "coach_tip": "Stand back and let them walk first. Answer questions briefly, and let them come to you; an open-house visitor who feels watched leaves early.",
+      "best_rationale": "It empathizes by granting space, locates what brought them in, illuminates the value of browsing, and makes sign-in and follow-up fully optional.",
+      "wrong": [
+        {
+          "trap": "ignores",
+          "text": "That's fine! The kitchen was just redone and the sellers are motivated, so let me show you the primary suite first.",
+          "rationale": "It nods at the no and then pitches the house. A buyer who just asked for space gets guided, which confirms their fear of being herded."
+        },
+        {
+          "trap": "over_explains",
+          "text": "You should know that agents do very different things. I handle pricing analysis, negotiation, inspections, financing referrals, and closing coordination, and the seller usually pays commission, so working with me typically costs you nothing, and I can start a search for you tonight with a quick form.",
+          "rationale": "A detailed defense of the agent role answers a question nobody asked. The buyer said they're browsing, and this turns the visit into an onboarding."
+        },
+        {
+          "trap": "accepts_stall",
+          "text": "No problem at all. Here's my card in case you ever decide you want an agent.",
+          "rationale": "It takes the line at face value and walks away. The seller never learns what the visitor is looking for, so a future connection has nothing to build on."
+        }
+      ],
+      "best_response": "Absolutely, look around as long as you like. Can I ask what made you stop in, this house in particular, or getting a feel for the neighborhood? Either way, seeing places in person is the best way to learn what you actually like, and I can answer questions about this one without strings. Signing in is optional and I won't follow up unless you ask. If you'd like the [neighborhood sales summary], I'll email it, otherwise enjoy the tour."
+    },
+    {
+      "industries": [
+        "insurance"
+      ],
+      "difficulty": 2,
+      "objection": "Not interested. I get ten calls like this every day.",
+      "hidden_concern": "They're worn down by robocalls and scripts. The quick refusal is a reflex aimed at everyone, including you.",
+      "elim_beats": [
+        "I believe it, and I'm sorry that's your phone life right now.",
+        "Quick question and then I'll let you go: did you actually ask about [what they requested, like an online quote], or is this completely out of the blue?",
+        "If it's out of the blue, you're right to hang up, and I'd do the same. If you did ask, I'd like to be the one call that doesn't waste your time.",
+        "Which is it? Either way, I'll note your preference so you only hear from me again if you ask."
+      ],
+      "follow_up_question": "How would you want a company like mine to reach out, if at all?",
+      "coach_tip": "Agree with the spam complaint out loud before you do anything else. When you sound like the exception, buyers often give you the extra ten seconds.",
+      "best_rationale": "It empathizes with the call fatigue, locates whether the contact was requested, illuminates why a hang-up may be fair, and promises to respect their preference.",
+      "wrong": [
+        {
+          "trap": "defensive",
+          "text": "I'm not one of those robocalls. I'm a real person with a real license, and my company has been around [number] years.",
+          "rationale": "It defends the seller's credentials when the buyer's issue is call volume. The best answer agrees with the frustration and asks why this particular call happened."
+        },
+        {
+          "trap": "discounts",
+          "text": "I understand. Honestly I can usually beat anything you'd get from those calls, so it costs nothing to compare rates.",
+          "rationale": "Leading with a lower-price promise before knowing anything is just another script. The best answer finds out whether the call was wanted at all."
+        },
+        {
+          "trap": "generic",
+          "text": "I hear you, that must be annoying. Can I just take thirty seconds of your time to tell you what we offer?",
+          "rationale": "Sympathy followed by the same ask every other caller makes. It has no question that finds out why this call happened or what matters to the buyer."
+        }
+      ],
+      "best_response": "I believe it, and I'm sorry that's your phone life right now. Quick question and then I'll let you go: did you actually ask about [what they requested, like an online quote], or is this completely out of the blue? If it's out of the blue, you're right to hang up, and I'd do the same. If you did ask, I'd like to be the one call that doesn't waste your time. Which is it? Either way, I'll note your preference so you only hear from me again if you ask."
+    },
+    {
+      "industries": [
+        "home"
+      ],
+      "difficulty": 2,
+      "objection": "I already told the last guy from your company we weren't interested.",
+      "hidden_concern": "They're annoyed by repeat contact and doubt the company listens. They want to be left alone, not pitched a second time.",
+      "elim_beats": [
+        "You did, and I'm sorry that wasn't passed along to me.",
+        "Would you like me to take you off our list completely, or was it only the timing that was off with him?",
+        "Either answer is fine, and a company that asks twice isn't listening, so I'd rather fix that than add to it.",
+        "I'll note it on your file right now. If you ever want [a free estimate] on your own schedule, my direct line is [your number]."
+      ],
+      "follow_up_question": "What would make a call from us worth picking up, if anything?",
+      "coach_tip": "Own the company's mistake without excuses or blame. One plain apology, spoken slowly, is worth more than any explanation of how the system works.",
+      "best_rationale": "It empathizes by owning the miss, locates whether it's timing or a full stop, illuminates that listening matters more than a sale, and records their choice.",
+      "wrong": [
+        {
+          "trap": "argues",
+          "text": "Our records don't show a note about that, so it's probably worth hearing me out since I'm here now.",
+          "rationale": "Doubting the buyer's account turns an apology moment into an argument. The best answer believes them and fixes the process."
+        },
+        {
+          "trap": "pressure",
+          "text": "I understand, but our spring schedule is filling up fast, so it'd be a shame to wait and lose your spot.",
+          "rationale": "Scarcity after a stated refusal is false urgency and proves the buyer's point that nobody listens. The best answer stops and respects the record."
+        },
+        {
+          "trap": "incomplete",
+          "text": "I'm sorry about that. Do you want me to take you off our list, or was it just bad timing?",
+          "rationale": "It apologizes and asks a real locating question, but skips the reframe and a clear next step. The buyer doesn't know what will change or what they can do."
+        }
+      ],
+      "best_response": "You did, and I'm sorry that wasn't passed along to me. Would you like me to take you off our list completely, or was it only the timing that was off with him? Either answer is fine, and a company that asks twice isn't listening, so I'd rather fix that than add to it. I'll note it on your file right now. If you ever want [a free estimate] on your own schedule, my direct line is [your number]."
+    },
+    {
+      "industries": [
+        "network"
+      ],
+      "difficulty": 2,
+      "objection": "I'm not interested in network marketing. I've seen how that goes.",
+      "hidden_concern": "They've watched friends get pressured or lose money and assume this is another recruitment pitch aimed at their wallet and relationships.",
+      "elim_beats": [
+        "That's a fair thing to be wary of, and plenty of people have a bad story.",
+        "What did you see happen: the pressure on friends and family, the cost to get started, or something else?",
+        "Those are exactly the right things to check. Anything worth your time should hold up under straight questions about costs, like [the real startup costs], and the work involved.",
+        "I'd rather answer those than pitch. Ask me anything you like, and then decide, and a no is a perfectly fine ending."
+      ],
+      "follow_up_question": "What would you need to see to take a business like this seriously?",
+      "coach_tip": "Let them tell the whole bad story without nodding along too eagerly. Then answer the questions with facts, not enthusiasm; calm detail is credible.",
+      "best_rationale": "It empathizes with the wariness, locates which bad experience drives it, illuminates honest scrutiny as the right standard, and offers questions with no obligation.",
+      "wrong": [
+        {
+          "trap": "defensive",
+          "text": "We're not like those other companies. We're legitimate and completely different, and it's definitely not a pyramid scheme.",
+          "rationale": "Protesting your company's innocence sounds like every company that was guilty. The best answer asks what the buyer saw and invites tough questions."
+        },
+        {
+          "trap": "overpromises",
+          "text": "That's the old stereotype. With the right system you can build something real here, and it works for everyone who works it.",
+          "rationale": "It promises that results are guaranteed for anyone who tries, which no honest seller can say. It also skips the buyer's actual worry."
+        },
+        {
+          "trap": "over_explains",
+          "text": "Legally, a pyramid scheme pays only for recruiting, while we're a direct selling company with real products, regulated by the FTC. Our compensation plan has ranks, bonuses, and team volume that reward both sales and team building, and there's an inventory buyback policy as well.",
+          "rationale": "Legal definitions and plan mechanics bury an emotional objection. The buyer wanted to be heard, not given a compliance lecture."
+        }
+      ],
+      "best_response": "That's a fair thing to be wary of, and plenty of people have a bad story. What did you see happen: the pressure on friends and family, the cost to get started, or something else? Those are exactly the right things to check. Anything worth your time should hold up under straight questions about costs, like [the real startup costs], and the work involved. I'd rather answer those than pitch. Ask me anything you like, and then decide, and a no is a perfectly fine ending."
+    },
+    {
+      "industries": [
+        "insurance"
+      ],
+      "difficulty": 2,
+      "objection": "I'm here to meet people, not buy insurance. Not interested.",
+      "hidden_concern": "They want to keep the event social and avoid feeling like a lead. They may fear awkwardness if they say no later.",
+      "elim_beats": [
+        "Completely fair, I'm here for the same reason.",
+        "So what kind of people would make tonight worth your time?",
+        "The best conversations start with what someone is building, and insurance only comes up if it matters, which is rare over a drink.",
+        "I'd love to hear about [their work] first, and if a question about coverage ever comes up for you or someone you know, you'll know where to find me."
+      ],
+      "follow_up_question": "What are you working on right now that you're most excited about?",
+      "coach_tip": "Hold the business card until they ask for it. Your first five minutes should be indistinguishable from someone who sells nothing.",
+      "best_rationale": "It empathizes by sharing their goal, locates who they want to meet, illuminates that coverage is a rare topic, and invites a future conversation without pushing it.",
+      "wrong": [
+        {
+          "trap": "argues",
+          "text": "That's exactly why you should talk to me. Insurance is a relationship business too, and everyone here needs coverage.",
+          "rationale": "Reframing their refusal as a reason to talk is debating. It tells the buyer you didn't hear them. The best answer joins their goal instead."
+        },
+        {
+          "trap": "generic",
+          "text": "No problem, that makes sense. Here's my card if you ever need anything. Nice to meet you!",
+          "rationale": "Friendly, but it asks nothing and leaves no reason to remember you. The best answer finds out who they hope to meet and offers to help."
+        },
+        {
+          "trap": "pressure",
+          "text": "Sure, but the time to line up coverage is before something happens, so we should set a time to chat soon.",
+          "rationale": "Fear framing at a social event feels like a trap. It also pushes for a meeting after a clear no. The best answer lets the relationship come first."
+        }
+      ],
+      "best_response": "Completely fair, I'm here for the same reason. So what kind of people would make tonight worth your time? The best conversations start with what someone is building, and insurance only comes up if it matters, which is rare over a drink. I'd love to hear about [their work] first, and if a question about coverage ever comes up for you or someone you know, you'll know where to find me."
+    },
+    {
+      "industries": [
+        "travel"
+      ],
+      "difficulty": 2,
+      "objection": "I'm not interested in a travel agent. I book everything online myself.",
+      "hidden_concern": "They believe an agent adds a fee without adding value. Past online success makes the extra cost feel unnecessary.",
+      "elim_beats": [
+        "Plenty of people do, and you probably book well.",
+        "When something goes wrong on a trip, like a canceled flight or a hotel mix-up, who has fixed it for you so far, and how did that go?",
+        "That's really the only place an agent earns anything, and on simple trips you may not need one. On complicated ones, a person in your corner can matter.",
+        "If a trip ever gets tangled, I'll look it over for [your fee, or no fee] and tell you honestly whether you're better solo. Want my details?"
+      ],
+      "follow_up_question": "What's the most complicated trip you've ever booked on your own?",
+      "coach_tip": "Admit when an agent isn't needed. That honesty is the strongest signal you're not just trying to win the booking.",
+      "best_rationale": "It empathizes by respecting their skill, locates how problems get solved today, illuminates where an agent truly matters, and offers an honest, low-cost look.",
+      "wrong": [
+        {
+          "trap": "discounts",
+          "text": "I can match any price you find online, and I'll waive my planning fee on your first trip.",
+          "rationale": "Dropping fees before knowing a single need treats the objection as price when it's about value. The best answer finds where help would actually matter."
+        },
+        {
+          "trap": "over_explains",
+          "text": "Agents have access to supplier rates, group allotments, consortium perks, upgrades, and dedicated emergency lines, and we do the research, the booking, the visa checks, and the rebooking if something changes, all so you can focus on enjoying the trip instead of managing it.",
+          "rationale": "A long list of agent benefits is generic and ignores the buyer's own system. It sounds like a brochure, so the buyer hears the sales pitch, not an answer."
+        },
+        {
+          "trap": "incomplete",
+          "text": "That makes sense, you clearly have it handled. What do you do when something goes wrong on a trip? Mind if I keep your number?",
+          "rationale": "It empathizes and asks a good locating question, but skips the Illuminate beat. The buyer is asked for a number without hearing why it would help."
+        }
+      ],
+      "best_response": "Plenty of people do, and you probably book well. When something goes wrong on a trip, like a canceled flight or a hotel mix-up, who has fixed it for you so far, and how did that go? That's really the only place an agent earns anything, and on simple trips you may not need one. On complicated ones, a person in your corner can matter. If a trip ever gets tangled, I'll look it over for [your fee, or no fee] and tell you honestly whether you're better solo. Want my details?"
+    },
+    {
+      "industries": [
+        "auto"
+      ],
+      "difficulty": 2,
+      "objection": "Not interested in trading in, thanks. We're keeping the car until it dies.",
+      "hidden_concern": "They see upgrading as spending for its own sake, and may quietly fear surprise repair bills or a bigger monthly payment.",
+      "elim_beats": [
+        "That's a solid plan, a paid-off car is worth a lot.",
+        "Is there anything about it you're keeping an eye on, like repairs, mileage, or what it would cost if something big went wrong?",
+        "Knowing the number ahead of time lets you keep it with confidence, or tells you early if switching ever makes sense.",
+        "I can run a no-obligation value on it, per [your appraisal terms], so the number is in your pocket. Want that, or would you rather skip it?"
+      ],
+      "follow_up_question": "What would have to happen for you to start thinking about a replacement?",
+      "coach_tip": "Praise the paid-off car sincerely. Many owners expect a salesperson to belittle what they drive, and the sincere compliment breaks the pattern.",
+      "best_rationale": "It empathizes by honoring the plan, locates hidden worries about repairs, illuminates the value of knowing the number, and offers a no-obligation appraisal they can decline.",
+      "wrong": [
+        {
+          "trap": "ignores",
+          "text": "Understood. Meanwhile we just got the new [model] in and the financing is great, so you really should take a look.",
+          "rationale": "It nods at the no and pitches a new car. The buyer said they're keeping theirs, and this tells them you didn't listen."
+        },
+        {
+          "trap": "accepts_stall",
+          "text": "That's fine, keep it as long as it runs. I'll check in down the road.",
+          "rationale": "It accepts the plan without asking anything, so a hidden worry about repairs stays hidden. The best answer asks what they're watching for."
+        },
+        {
+          "trap": "guilt_shame",
+          "text": "A car that's been around that long gets expensive and risky, and you wouldn't want your kids in it when it breaks down.",
+          "rationale": "It uses fear about the family to make them feel irresponsible. Guilt can win a moment, but it costs the relationship and any future referral."
+        }
+      ],
+      "best_response": "That's a solid plan, a paid-off car is worth a lot. Is there anything about it you're keeping an eye on, like repairs, mileage, or what it would cost if something big went wrong? Knowing the number ahead of time lets you keep it with confidence, or tells you early if switching ever makes sense. I can run a no-obligation value on it, per [your appraisal terms], so the number is in your pocket. Want that, or would you rather skip it?"
+    },
+    {
+      "industries": [
+        "general"
+      ],
+      "difficulty": 2,
+      "objection": "Thanks for reaching out, but I'm not interested in a call.",
+      "hidden_concern": "They can't see what a call would give them and don't want their calendar used by a pitch. They barely remember the event.",
+      "elim_beats": [
+        "That's fair, and thanks for answering instead of leaving it unread.",
+        "Was it the call itself that doesn't fit, or was there nothing in my note that sounded useful?",
+        "My note probably leaned on me instead of you. I wrote only because [the topic you raised at the event] sounded worth ten minutes.",
+        "If it's still not helpful, no problem and I won't follow up. If you'd like, I can send two lines by email in place of a call."
+      ],
+      "follow_up_question": "What would a useful follow-up from someone you met at an event look like?",
+      "coach_tip": "Reference one specific thing from the conversation you actually had. A concrete detail proves this isn't a mass email and lowers resistance.",
+      "best_rationale": "It empathizes with thanks, locates whether the format or the content missed, illuminates by owning a weak note, and swaps the call for an easier email.",
+      "wrong": [
+        {
+          "trap": "overpromises",
+          "text": "I guarantee it'll be the most useful ten minutes of your week. People always say they wish they had talked to me sooner.",
+          "rationale": "A guarantee about something the buyer hasn't seen is empty and sounds like hype. The best answer asks what missed and offers a smaller step."
+        },
+        {
+          "trap": "accepts_stall",
+          "text": "No problem! I'll circle back in a month or two in case things change on your end.",
+          "rationale": "It assumes the no is temporary and schedules another interruption, without learning why the call felt unattractive. The best answer finds out and then respects the answer."
+        },
+        {
+          "trap": "over_explains",
+          "text": "Let me give you some background. My firm works with [type of clients], we've done [number] projects in your field, and our process has three stages that I could explain by email in detail, plus a case study that shows exactly what we did for a similar company.",
+          "rationale": "It piles on credentials and process for a reader who just declined. More detail raises the cost of reading, not the value of replying."
+        }
+      ],
+      "best_response": "That's fair, and thanks for answering instead of leaving it unread. Was it the call itself that doesn't fit, or was there nothing in my note that sounded useful? My note probably leaned on me instead of you. I wrote only because [the topic you raised at the event] sounded worth ten minutes. If it's still not helpful, no problem and I won't follow up. If you'd like, I can send two lines by email in place of a call."
+    },
+    {
+      "industries": [
+        "network"
+      ],
+      "difficulty": 3,
+      "objection": "Not interested. Honestly, it feels like you only message me when you want something.",
+      "hidden_concern": "They feel used. The friendship now seems conditional, and saying yes might change how you see them.",
+      "elim_beats": [
+        "That stings a little, and I think you're right to say it.",
+        "Can I ask what I got wrong: how long it's been since we talked, or that my first message was about business?",
+        "I should have reached out as a friend first, with no agenda. You matter more to me than a yes on this.",
+        "I'll drop the business talk entirely. Can we grab coffee with nothing to sell and catch up properly?"
+      ],
+      "follow_up_question": "What would a good catch-up with me look like for you?",
+      "coach_tip": "Own it in your first sentence, with no 'but'. If the friendship matters, show it by dropping the pitch before they ask you to.",
+      "best_rationale": "It empathizes by owning the hurt, locates what exactly felt wrong, illuminates that the friendship outranks the sale, and moves forward with no agenda.",
+      "wrong": [
+        {
+          "trap": "defensive",
+          "text": "That's not fair, I message lots of friends. I thought of you because I really believed it would suit you.",
+          "rationale": "Defending your motives when someone says they feel used proves their point. The best answer takes ownership of the hurt first."
+        },
+        {
+          "trap": "guilt_shame",
+          "text": "Wow, that's harsh. I thought we were closer than that. I was only trying to help you out.",
+          "rationale": "It turns their honesty into your wound and makes them responsible for your feelings. It damages the friendship more than a no ever could."
+        },
+        {
+          "trap": "argues",
+          "text": "That's not true, I messaged you at Christmas. And this could really help you, so I think you're missing the point.",
+          "rationale": "Fact-checking a feeling is a losing argument, and telling them they're missing the point stacks insult on top. The best answer listens and repairs."
+        }
+      ],
+      "best_response": "That stings a little, and I think you're right to say it. Can I ask what I got wrong: how long it's been since we talked, or that my first message was about business? I should have reached out as a friend first, with no agenda. You matter more to me than a yes on this. I'll drop the business talk entirely. Can we grab coffee with nothing to sell and catch up properly?"
+    },
+    {
+      "industries": [
+        "insurance"
+      ],
+      "difficulty": 3,
+      "objection": "Not interested. Take me off your list and don't call me again.",
+      "hidden_concern": "They've lost patience and want control over their own phone. Any attempt to continue the conversation will feel like proof you didn't listen.",
+      "elim_beats": [
+        "Understood, and I'm sorry for the interruption.",
+        "So I remove you correctly, should that be just your phone number, or your email and mail as well?",
+        "You shouldn't have to ask twice, and I'll make sure this is the last time you do.",
+        "I'll log it today under [your removal process]. If you ever want a quote, my number is [your number], and otherwise you won't hear from me."
+      ],
+      "follow_up_question": "Is there anything else I should note on your file so this doesn't happen again?",
+      "coach_tip": "Do not try to save this call. A graceful, complete exit is the last good impression you can leave, and people remember who respected a firm no.",
+      "best_rationale": "It empathizes with an apology, locates the exact scope of removal, illuminates that they shouldn't have to repeat themselves, and commits to a clear, final next step.",
+      "wrong": [
+        {
+          "trap": "guilt_shame",
+          "text": "I'm only calling because I'd hate to see your family unprotected. You really should think about them.",
+          "rationale": "It leans on guilt about the family to keep a caller on the line after a firm no. That's the exact behavior the buyer wants gone."
+        },
+        {
+          "trap": "pressure",
+          "text": "I can do that, but your rate is only good through the end of the week, so you might regret it.",
+          "rationale": "A made-up deadline after a do-not-call request is false urgency. It breaks trust and can also create compliance trouble."
+        },
+        {
+          "trap": "discounts",
+          "text": "Before I do, what if I could cut your premium by fifteen percent? Would that change your mind?",
+          "rationale": "Offering a discount to a person who asked to be removed ignores the request and treats a boundary as a bargaining position."
+        }
+      ],
+      "best_response": "Understood, and I'm sorry for the interruption. So I remove you correctly, should that be just your phone number, or your email and mail as well? You shouldn't have to ask twice, and I'll make sure this is the last time you do. I'll log it today under [your removal process]. If you ever want a quote, my number is [your number], and otherwise you won't hear from me."
+    },
+    {
+      "industries": [
+        "general"
+      ],
+      "difficulty": 3,
+      "objection": "He's not interested, and please don't bother sending anything.",
+      "hidden_concern": "The gatekeeper protects the boss's time, can't say yes anyway, and fears getting in trouble for letting a vendor through.",
+      "elim_beats": [
+        "Understood, and I appreciate you protecting his time.",
+        "So I don't waste yours either, who usually decides on [your service type]: is that him, or someone in [facilities or operations]?",
+        "If it isn't him, the best thing for everyone is that I stop contacting him. If it is, I'd rather hear a no from him than guess.",
+        "I'll leave him alone, and I can send one short email to whoever handles it, or step away completely. Which works better for you?"
+      ],
+      "follow_up_question": "Who handles decisions on [your service type] if it isn't him?",
+      "coach_tip": "Treat the gatekeeper as a colleague, not an obstacle. Use their name, thank them genuinely, and let them feel they made a good decision either way.",
+      "best_rationale": "It empathizes with the gatekeeper's role, locates the actual decision maker, illuminates that stopping contact helps both sides, and offers a clear choice.",
+      "wrong": [
+        {
+          "trap": "argues",
+          "text": "With respect, he hasn't seen what I'm offering, so he can't really say he isn't interested. Could I speak with him directly?",
+          "rationale": "Contradicting the boss's stated position through their assistant puts the gatekeeper in an awkward spot. It almost guarantees a block."
+        },
+        {
+          "trap": "accepts_stall",
+          "text": "Okay, thanks for letting me know. I'll try again next quarter, maybe the timing will be better.",
+          "rationale": "It accepts the no as a timing problem and promises more contact, without learning who decides or whether the buyer is right. The best answer finds the real path."
+        },
+        {
+          "trap": "generic",
+          "text": "I understand. Thank you for your time. Can I leave my number in case his needs change?",
+          "rationale": "Courteous but passive: no question about who decides, and a number left with a gatekeeper rarely goes anywhere. The best answer uses the call to find the right person."
+        }
+      ],
+      "best_response": "Understood, and I appreciate you protecting his time. So I don't waste yours either, who usually decides on [your service type]: is that him, or someone in [facilities or operations]? If it isn't him, the best thing for everyone is that I stop contacting him. If it is, I'd rather hear a no from him than guess. I'll leave him alone, and I can send one short email to whoever handles it, or step away completely. Which works better for you?"
+    },
+    {
+      "industries": [
+        "home"
+      ],
+      "difficulty": 3,
+      "objection": "I said not interested. You people are at my door every week.",
+      "hidden_concern": "They're tired of interruptions and lump every salesperson together. They may feel disrespected, even unsafe, at their own door.",
+      "elim_beats": [
+        "That sounds exhausting, and I'm sorry to add to it.",
+        "Is it the knocking in general, or has someone from [company] been pushy with you?",
+        "Your home is your own time, and a no should be enough.",
+        "I'll mark this address as no-knock today. If anything about the house ever comes up, my number is [your number], and you won't see me again."
+      ],
+      "follow_up_question": "What would make a visit tolerable for you, or should visits stop completely?",
+      "coach_tip": "Step back off the porch as you apologize. Physically leaving space is the fastest way to lower a raised voice, and you can say less because your body already said it.",
+      "best_rationale": "It empathizes with the fatigue, locates whether the company overstepped, illuminates that a no should be enough, and removes the address from visits.",
+      "wrong": [
+        {
+          "trap": "defensive",
+          "text": "I'm not like the others. I'm with a reputable company and I always respect people's time.",
+          "rationale": "It asks the buyer to treat you as the exception after they just said every visitor wears them out. The best answer apologizes and stops."
+        },
+        {
+          "trap": "over_explains",
+          "text": "Our company covers this whole neighborhood on rotating schedules, which is why different reps come at different times, and each of us works different lead lists, so it's hard to coordinate, but I assure you the offer is the same and it only takes a few minutes of your time.",
+          "rationale": "An explanation of internal logistics sounds like an excuse. The buyer doesn't care how the schedule works; they care that it stops."
+        },
+        {
+          "trap": "ignores",
+          "text": "Sorry about that! Since I'm here, I'll be really quick. Our [service] is a great fit for homes on this street.",
+          "rationale": "It apologizes and then pitches in the same breath. The buyer's complaint was about being interrupted, and this does it again."
+        }
+      ],
+      "best_response": "That sounds exhausting, and I'm sorry to add to it. Is it the knocking in general, or has someone from [company] been pushy with you? Your home is your own time, and a no should be enough. I'll mark this address as no-knock today. If anything about the house ever comes up, my number is [your number], and you won't see me again."
+    },
+    {
+      "industries": [
+        "realestate"
+      ],
+      "difficulty": 3,
+      "objection": "I'm not interested in selling. Stop sending me postcards.",
+      "hidden_concern": "Mailers feel intrusive and a bit desperate. They worry the agent knows too much about their home or situation.",
+      "elim_beats": [
+        "Got it, and I'll stop the postcards.",
+        "Was it the mailers themselves that bothered you, or being asked about selling at all?",
+        "Most people aren't selling this year, which is exactly why a postcard misses; it can't know your plans. I'd rather be ready if they change than keep nagging you.",
+        "I'll remove you today. If you ever want a no-pressure idea of what the house is worth, [your number] is yours to use."
+      ],
+      "follow_up_question": "What would a respectful way to stay in touch look like, if any?",
+      "coach_tip": "Concede the point about postcards before they finish it. Then say less, and let the removal confirmation do the work of rebuilding trust.",
+      "best_rationale": "It empathizes by acting on the request, locates whether the medium or the topic offended, illuminates why mailers miss most people, and removes them without conditions.",
+      "wrong": [
+        {
+          "trap": "argues",
+          "text": "Most owners in the neighborhood find those postcards helpful, and you might be missing out on what your home is worth now.",
+          "rationale": "Telling the buyer that others like them turns a complaint into a debate. It also dangles a fear of missing out instead of honoring a clear request."
+        },
+        {
+          "trap": "guilt_shame",
+          "text": "I'm a small agent just trying to do my job. A lot of people are glad I reach out, so it's a bit disappointing to hear.",
+          "rationale": "It makes the buyer responsible for your feelings. Guilt about a mailer is likely to turn irritation into a complaint."
+        },
+        {
+          "trap": "incomplete",
+          "text": "No problem, I'll take you off the list. Was it the mailers, or being asked about selling at all? Thanks for telling me.",
+          "rationale": "It empathizes and locates well but skips the Illuminate beat and a concrete next step. The buyer doesn't learn what happens next or how to reach you."
+        }
+      ],
+      "best_response": "Got it, and I'll stop the postcards. Was it the mailers themselves that bothered you, or being asked about selling at all? Most people aren't selling this year, which is exactly why a postcard misses; it can't know your plans. I'd rather be ready if they change than keep nagging you. I'll remove you today. If you ever want a no-pressure idea of what the house is worth, [your number] is yours to use."
+    }
+  ]
+}
