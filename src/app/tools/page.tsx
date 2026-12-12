@@ -46,7 +46,7 @@ const tools = [
     href: "/",
     title: "Activation Academy",
     role: "Mastery",
-    copy: "The boardroom. Two screens above the table. One hundred ways to recognize your next, one recorded action at a time.",
+    copy: "The boardroom. Two screens above the table. Every lesson plays a real story, then asks for one recorded action.",
     external: false,
   },
 ];

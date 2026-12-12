@@ -28,6 +28,7 @@ export const voices: Voice[] = [
     role: "entrepreneur and personal development speaker",
     theme: "working on yourself harder than on your job, and learning the seasons of a life",
     videos: [
+      video("jRS84AI2hVs", "5 Steps to Go From Average To Fortune", "Jim Rohn Real Seminars"),
       video("bnhf_YU3xZM", "Jim Rohn seminar: reinvent your future", "Jim Rohn Real Seminars"),
       video("3gMDpKMWB8A", "Jim Rohn seminar: rebuild yourself", "Jim Rohn Real Seminars"),
     ],
@@ -163,6 +164,13 @@ export const voices: Voice[] = [
       video("9Qr2EfQZ3dE", "Trust while you're waiting", "Joel Osteen"),
       video("dIFrpD8NGvo", "The strength of silence", "Joel Osteen"),
     ],
+  },
+  {
+    key: "harvey",
+    name: "Steve Harvey",
+    role: "comedian, host, and author",
+    theme: "jumping with the gift you already have, before the parachute opens",
+    videos: [video("8uPDyzeA1_w", "Every Successful Person Must Jump", "The Official Steve Harvey")],
   },
 ];
 

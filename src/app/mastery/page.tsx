@@ -6,7 +6,7 @@ import { slugify } from "@/lib/slug";
 
 export const metadata: Metadata = {
   title: "Entrepreneurial Mastery Center",
-  description: "Four levels, twenty pillars, one hundred lessons that move a builder from self-mastery to scale.",
+  description: "Four levels and twenty pillars. The boardroom plays only the lessons that have a story.",
 };
 
 export default function MasteryPage() {
@@ -15,7 +15,7 @@ export default function MasteryPage() {
       <p className="text-xs tracking-[0.22em] text-primary uppercase">Activation Academy</p>
       <h1 className="mt-2 font-heading text-4xl sm:text-5xl">Entrepreneurial Mastery Center</h1>
       <p className="mt-3 max-w-2xl text-muted-foreground">
-        The map for the full hundred lessons: {masteryLevels.length} levels, 20 pillars, {masteryLessonCount} lessons. Each lesson ends in one action you can measure. Pillars 6 to 15 are open in the boardroom as lessons 51 to 100. Pillars 1 to 5 and 16 to 20 are the map ahead.
+        {masteryLevels.length} levels, 20 pillars, {masteryLessonCount} actions. A title opens in the boardroom only when that lesson has a story on the screens. The rest of the map stays here as the work ahead.
       </p>
       <p className="mt-3 text-sm">
         <Link href="/modules" className="text-primary hover:underline">

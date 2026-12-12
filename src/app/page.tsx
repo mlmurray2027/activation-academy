@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { lessons } from "@/lib/curriculum";
 import { Boardroom } from "@/components/boardroom";
 import { buttonVariants } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
@@ -13,7 +14,7 @@ export default function EntrancePage() {
             100 Ways to Recognize Your Next
           </h1>
           <p className="mt-4 max-w-md text-sm text-zinc-300 sm:text-base">
-            One hundred lessons are open. Each one ends in a decision you can keep.
+            {lessons.length} lessons are open. Every one plays a real story, then asks for a decision you can keep.
           </p>
           <Link href="/orientation" className={cn(buttonVariants({ size: "lg" }), "mt-6 h-11 px-6")}>
             Enter the Activation Academy

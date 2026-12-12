@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { speakerIndex } from "@/lib/curriculum";
+import { lessons, speakerIndex } from "@/lib/curriculum";
 
 export const metadata: Metadata = {
   title: "Voices",
@@ -8,14 +8,16 @@ export const metadata: Metadata = {
 };
 
 export default function VoicesPage() {
-  const everyone = speakerIndex().sort((a, b) => a.name.localeCompare(b.name));
+  const everyone = speakerIndex()
+    .filter((person) => person.lessons.length > 0)
+    .sort((a, b) => a.name.localeCompare(b.name));
 
   return (
     <main className="mx-auto max-w-5xl px-4 py-10">
       <p className="text-xs tracking-[0.22em] text-primary uppercase">Activation Academy</p>
       <h1 className="mt-2 font-heading text-4xl sm:text-5xl">The voices in the room</h1>
       <p className="mt-3 max-w-2xl text-muted-foreground">
-        {everyone.length} speakers anchor the one hundred lessons, from Earl Nightingale and Jim Rohn to Oprah Winfrey and Joel Osteen. Every talk below is a public upload on its original channel. The Academy links to it and does not host it. The lessons are written by the Academy, and a speaker is named as the voice of a lesson, not as the author of its wording.
+        {everyone.length} speakers have lessons on the screens, across {lessons.length} stories. Steve Harvey, Oprah Winfrey, and Jim Rohn carry the lessons that used to have no footage. Every talk is a public upload on its original channel. The Academy links to it and does not host it. A speaker is named because that passage is the story, not because they wrote the lesson.
       </p>
       <div className="mt-8 grid gap-4 md:grid-cols-2">
         {everyone.map((person) => (

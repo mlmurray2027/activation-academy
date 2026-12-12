@@ -20,7 +20,7 @@ export function ModuleMap() {
           const card = (
             <>
               <p className="text-xs tracking-[0.18em] text-primary uppercase">
-                {String(track.number).padStart(2, "0")} · {done}/5
+                {String(track.number).padStart(2, "0")} · {done}/{items.length}
               </p>
               <h2 className="mt-2 font-heading text-2xl">{track.title}</h2>
               <p className="mt-2 text-sm text-muted-foreground">{track.promise}</p>

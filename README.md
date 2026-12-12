@@ -5,25 +5,23 @@ The Activation Academy is the boardroom: two overhead screens, a story, and one 
 - `/` Academy entrance
 - `/tools` the five instruments, each able to stand alone
 - `/growth` Organizational Growth Simulator
-- `/mastery` Entrepreneurial Mastery Center map: 4 levels, 20 pillars, 100 lessons with actions (pillars 6 to 15 are open as Academy lessons 51 to 100)
+- `/mastery` Entrepreneurial Mastery Center map: 4 levels, 20 pillars, 100 actions. A title opens in the boardroom only when that lesson has a story.
 
 The simulator’s default scenario is 5 people, 2 new members per active builder, 40% active, 90% monthly retention, 12 months. It lands on 42, 349, and 2,913. That illustration is not a forecast and not an earnings claim.
 
 # Activation Academy
 
-A lesson library for [No Time to Waste](https://notimetowastepodcast.com). The entrance is **100 Ways to Recognize Your Next**. The Academy now holds one hundred lessons. The first fifty are story clips. Lessons 51 to 100 each feature a named voice and a source talk, and play an excerpt once its cut is added to `src/lib/cuts.ts`.
+A lesson library for [No Time to Waste](https://notimetowastepodcast.com). The entrance is **100 Ways to Recognize Your Next**. Every open lesson has a story on the screens. Lessons that had no corroborating footage were removed. The missing Zig Ziglar upload was replaced with timed passages from Steve Harvey, Oprah Winfrey, and Jim Rohn.
 
-Every lesson is open from the start, so people can take the modules they choose in the order they choose. Recording an action counts the lesson toward the total of 100. Progress stays in the browser.
+Every lesson is open from the start, so people can take the modules they choose in the order they choose. Recording an action counts the lesson. Progress stays in the browser.
 
 ## How a lesson works
 
-1. The story, when a clip is ready, starts at a marked time and runs between 30 seconds and 3 minutes.
+1. The story starts at a marked time and runs between 30 seconds and 6 minutes.
 2. At the stop time the YouTube player is removed and the screen goes black. The takeaway is never placed on that screen.
 3. Under the screen: the Activation takeaway, the pillar, one best practice, and the action the participant writes down.
 
-Forty-three lessons play a clip. The seven Zig Ziglar lessons have no clip because YouTube reports the supplied upload (`AbsGvYcL-Po`) as not found. They keep the takeaway and action. Add a verified replacement by removing it from `unavailableVideos` in `src/lib/curriculum.ts` once the start and stop times are checked against the new upload.
-
-The rest of this section describes the clips that play. Each one starts at the supplied review window and runs twice as long (`CLIP_STRETCH` in `src/lib/curriculum.ts`), capped at the end of the video, and unloads the YouTube player at the stop time so the screen goes black. The takeaway and the action sit under the player.
+The original story clips start at the supplied review window and run twice as long (`CLIP_STRETCH` in `src/lib/curriculum.ts`), capped at the end of the video. The Harvey, Oprah, and Rohn passages are exact windows taken from the public captions, and they are not stretched. The player unloads at the stop time so the screen goes black. The takeaway and the action sit under the player.
 
 Three windows follow the editorial cut, not only the shorter review marker:
 
@@ -33,7 +31,7 @@ Three windows follow the editorial cut, not only the shorter review marker:
 | The teacher who saw his potential | Les Brown | 17:21–19:16, ending as the next story begins |
 | How giving grew from a personal act | Tony Robbins | 16:31–17:30 |
 
-The other forty-seven use the in and out points from the collection. A frame check in playback can still move `start` and `end` in `src/lib/curriculum.ts` if a sentence lands a moment later.
+The other original stories use the in and out points from the collection. A frame check in playback can still move `start` and `end` in `src/lib/curriculum.ts` if a sentence lands a moment later. Stephen Covey is not in this set: a timed caption for a talk of his own did not come back, and no lesson was attached without one. John C. Maxwell remains on the short lesson already in the first modules.
 
 ## Run it
 

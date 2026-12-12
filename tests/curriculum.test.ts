@@ -1,14 +1,14 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { lessons, lessonsInModule, modules } from "../src/lib/curriculum.ts";
-import * as await_cuts from "../src/lib/cuts.ts";
 import { clipLength, emptyProgress, markComplete } from "../src/lib/progress.ts";
 
-test("one hundred lessons sit in twenty modules of five", () => {
-  assert.equal(lessons.length, 100);
-  assert.equal(modules.length, 20);
+test("every open lesson sits in a module and has a story", () => {
+  assert.equal(lessons.length, 65);
+  assert.equal(modules.length, 13);
   for (const group of modules) {
-    assert.equal(lessonsInModule(group.slug).length, 5);
+    const count = lessonsInModule(group.slug).length;
+    assert.ok(count >= 5, `${group.slug} has ${count}`);
   }
   lessons.forEach((lesson, index) => {
     assert.equal(lesson.number, index + 1);
@@ -24,14 +24,34 @@ test("every lesson has a takeaway and a concrete action", () => {
   }
 });
 
-test("ready clips run twice their review window, within 30 seconds and 6 minutes", () => {
-  const clips = lessons.filter((lesson) => lesson.clip);
-  assert.equal(clips.length, 43);
-  assert.equal(lessons.filter((lesson) => lesson.clip === undefined).length, 57);
-  for (const lesson of clips) {
+test("every lesson plays a clip between 30 seconds and 6 minutes", () => {
+  assert.equal(lessons.filter((lesson) => lesson.clip).length, lessons.length);
+  for (const lesson of lessons) {
     const length = clipLength(lesson.clip!.start, lesson.clip!.end);
     assert.ok(length >= 30 && length <= 360, `${lesson.slug} is ${length}s`);
     assert.ok(lesson.clip!.end > lesson.clip!.start);
+  }
+});
+
+test("Harvey, Oprah, and Rohn windows do not overlap or run past the talk", () => {
+  const limits: Record<string, number> = { "8uPDyzeA1_w": 395, GMWFieBGR7c: 1738, jRS84AI2hVs: 659 };
+  const byVideo = new Map<string, { slug: string; start: number; end: number }[]>();
+  for (const lesson of lessons) {
+    const id = lesson.clip!.youtubeId;
+    if (!limits[id]) continue;
+    const list = byVideo.get(id) ?? [];
+    list.push({ slug: lesson.slug, start: lesson.clip!.start, end: lesson.clip!.end });
+    byVideo.set(id, list);
+  }
+  for (const [id, clips] of byVideo) {
+    clips.sort((a, b) => a.start - b.start);
+    clips.forEach((clip, index) => {
+      assert.ok(clip.end <= limits[id], `${clip.slug} passes the end of ${id}`);
+      if (index > 0) assert.ok(clip.start >= clips[index - 1].end, `${clip.slug} overlaps ${clips[index - 1].slug}`);
+    });
+  }
+  for (const name of ["Steve Harvey", "Oprah Winfrey", "Jim Rohn", "John C. Maxwell"]) {
+    assert.ok(lessons.some((lesson) => lesson.clip?.speaker === name), name);
   }
 });
 
@@ -40,28 +60,6 @@ test("lesson slugs are unique and every lesson belongs to a module", () => {
   assert.equal(slugs.size, lessons.length);
   const moduleSlugs = new Set(modules.map((module) => module.slug));
   for (const lesson of lessons) assert.ok(moduleSlugs.has(lesson.moduleSlug), lesson.slug);
-});
-
-test("lessons 51 to 100 feature a voice with a source talk, and play only with a verified cut", () => {
-  const { verifiedCuts } = await_cuts;
-  const voiceLessons = lessons.slice(50);
-  assert.equal(voiceLessons.length, 50);
-  for (const lesson of voiceLessons) {
-    assert.ok(lesson.featured, lesson.slug);
-    assert.match(lesson.featured!.sourceUrl, /^https:\/\/www\.youtube\.com\/watch\?v=/);
-    assert.equal(Boolean(lesson.clip), lesson.slug in verifiedCuts, lesson.slug);
-  }
-});
-
-test("every requested voice anchors at least one lesson", () => {
-  const names = new Set(lessons.map((lesson) => lesson.featured?.name));
-  for (const name of [
-    "Earl Nightingale", "Jim Rohn", "Brian Tracy", "Norman Vincent Peale", "Dale Carnegie",
-    "Magic Johnson", "Kobe Bryant", "Oprah Winfrey", "Bill Gates", "Malcolm Gladwell",
-    "John C. Maxwell", "Jimmy Evans", "Tudor Bismark", "Myles Munroe", "Jentezen Franklin", "Joel Osteen",
-  ]) {
-    assert.ok(names.has(name), `${name} has no lesson`);
-  }
 });
 
 test("any lesson can be recorded first, in any order, and each counts once toward 100", () => {

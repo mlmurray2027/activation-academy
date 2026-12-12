@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { lessons, modules } from "@/lib/curriculum";
 import { buttonVariants } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 
@@ -10,11 +11,11 @@ export const metadata: Metadata = {
 const steps = [
   {
     title: "Select a development module",
-    copy: "Twenty modules, five lessons each. All are open, so start anywhere. The suggested path runs from noticing it is time to change through to a thirty-day plan.",
+    copy: `${modules.length} modules. All are open, so start anywhere. The suggested path runs from noticing it is time to change through to a practice you can keep.`,
   },
   {
     title: "Watch the story",
-    copy: "When a clip is ready, it runs between thirty seconds and three minutes. At the landing point the player leaves the screen and the frame goes black.",
+    copy: "Every lesson plays. The story runs between thirty seconds and six minutes. At the landing point the player leaves the screen and the frame goes black.",
   },
   {
     title: "Read the Activation takeaway",
@@ -22,7 +23,7 @@ const steps = [
   },
   {
     title: "Activate your next",
-    copy: "Write the action in your own words. Recording it counts the lesson toward your 100 on this device.",
+    copy: `Write the action in your own words. Recording it counts the lesson toward your ${lessons.length} on this device.`,
   },
 ];
 
